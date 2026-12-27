@@ -54,3 +54,14 @@ message = "Makes this requirement concrete"
 link-add = [
     "refines wyspqxmrqqkkntqx",
 ]
+
+[[entry]]
+id = "59ece0f30dc3bc83da50df55c29cca6c9bc0dbfdfacf3220c9a59a2731eebed9"
+prev = [
+    "bfe7972c7d798d3f06649a7c55248f270465ef782d9515d94869b2013345572a",
+]
+version = "b283f042ad8c231684c6632946762cd4b36d584ec40d569370329ff7c6265915"
+date = 2026-12-27T17:37:43Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Damaged terms of partners were left out without a word"
