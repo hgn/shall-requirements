@@ -6,3 +6,7 @@ rationale = "Larger sets are possible, but nothing is optimized for them."
 
 [content]
 text = "The page of shall graph is made for 50 to 1000 requirements. With 1000 requirements it is drawn in less than one second on a common computer."
+
+[[link]]
+type = "refines"
+target = "pzhstpwmnsjzshnk"
