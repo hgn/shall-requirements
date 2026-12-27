@@ -8,5 +8,9 @@ rationale = "Code can refer to a requirement of a partner that shall show finds.
 text = "shall outdated also examines anchors of requirements of partners. The commit of the partner that the compared state records counts."
 
 [[link]]
+type = "depends-on"
+target = "nzwwxskzvzzqvwjz"
+
+[[link]]
 type = "refines"
 target = "kpqtwnhhqxsvyzkg"
