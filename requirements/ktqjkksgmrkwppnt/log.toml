@@ -1,0 +1,14 @@
+[[entry]]
+id = "5825dc46e00535dc4095e9a2a45da14b8c61bb5a7834439ba7210bc63389c616"
+prev = []
+version = "da09b195606e02871f99cdae7cb254aae12f327e294a9fc21204e2ee51af52c9"
+date = 2026-12-27T19:51:33Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen approved: an interruption in both implementations left half a change behind"
+
+[entry.set]
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "llr", "safety"]
+rationale = "Ctrl-C is an ordinary way to end a command. Half a change would block every following write command."
