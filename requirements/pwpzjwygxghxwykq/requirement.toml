@@ -1,0 +1,8 @@
+id = "pwpzjwygxghxwykq"
+status = "active"
+group = ["commands", "graph"]
+labels = ["cli", "llr", "safety"]
+rationale = "Requirements can come from other people and from partners."
+
+[content]
+text = "The page of shall graph shows the contents of requirements as text and never interprets them as HTML or as a script."
