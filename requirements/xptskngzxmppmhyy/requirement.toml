@@ -6,3 +6,7 @@ rationale = "origin/ in front always means the branch of the origin, so no comma
 
 [content]
 text = "shall plumbing branch refuses a name that starts with origin/."
+
+[[link]]
+type = "refines"
+target = "qkmmvzjjppyxksvg"
