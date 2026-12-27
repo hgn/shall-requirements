@@ -8,5 +8,9 @@ rationale = "The requirements whose change has the greatest effect are visible w
 text = "In the map, the shade of a rectangle shows how many of the shown requirements refine the requirement or depend on it, directly or indirectly. More of them make it stand out more."
 
 [[link]]
+type = "depends-on"
+target = "pmqkrvpwxwgnmnwh"
+
+[[link]]
 type = "refines"
 target = "pzhstpwmnsjzshnk"
