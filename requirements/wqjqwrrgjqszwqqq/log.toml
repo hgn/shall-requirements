@@ -12,3 +12,17 @@ status = "active"
 group = ["commands", "graph"]
 labels = ["cli", "llr"]
 rationale = "Drawn as a net of arrows, several hundred links cannot be read. IDs are random letters and tell people nothing."
+
+[[entry]]
+id = "feb65107893bdfb35199151a79424c80aaa8c1990a21fb720388d0c975ce4ef1"
+prev = [
+    "c012636b2bed3f1f9bc4f1932877420a97eae64bb3ee69e780793137b2a2980c",
+]
+version = "92da209144e2ef6ef31443e9e60f1a3a7ef2e1996f17a091473735a2edc18b12"
+date = 2026-12-27T19:12:49Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Part of what shall graph has to do"
+link-add = [
+    "refines pzhstpwmnsjzshnk",
+]
