@@ -1,0 +1,8 @@
+id = "kqzpjxkwtjhxxwjm"
+status = "active"
+group = ["commands", "graph"]
+labels = ["cli", "llr"]
+rationale = "Nobody has to learn a second way to select requirements."
+
+[content]
+text = "shall graph selects requirements with the options --filter, --group, --labels, --snapshot and --all, which mean the same as for shall list."

@@ -1,0 +1,14 @@
+[[entry]]
+id = "b289ae2bee4c14a0be5fe8208bc9a3423d2a8377e66ec80c1e19bb30917fdd6d"
+prev = []
+version = "a779c1fdacb168354ec7c5f868de91a065aa5140ab4df74231dd402ca9821707"
+date = 2026-12-27T19:12:48Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen approved the same options as shall list"
+
+[entry.set]
+status = "active"
+group = ["commands", "graph"]
+labels = ["cli", "llr"]
+rationale = "Nobody has to learn a second way to select requirements."
