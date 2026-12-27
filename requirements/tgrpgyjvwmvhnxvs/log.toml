@@ -12,3 +12,17 @@ status = "active"
 group = ["commands", "graph"]
 labels = ["cli", "llr"]
 rationale = "Otherwise a requirement would look less connected than it is."
+
+[[entry]]
+id = "16846dae68ab15492ea7afa1112bff00b5361aa7d851ae9c78469a4770a2341c"
+prev = [
+    "1e7c0e95642b47cc183db3d38ccbb551d0cb4db8e17537f6a98d5f43703ba03b",
+]
+version = "cde4719b448940b4812dae66abd7d20efef14e0f20323ad90437c1f5173b90b7"
+date = 2026-12-27T19:12:52Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Part of what shall graph has to do"
+link-add = [
+    "refines pzhstpwmnsjzshnk",
+]
