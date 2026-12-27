@@ -12,3 +12,17 @@ status = "active"
 group = ["commands", "graph"]
 labels = ["cli", "llr", "safety"]
 rationale = "Requirements can come from other people and from partners."
+
+[[entry]]
+id = "20df83ca8373b9e093a369ebbdf7911dd2b831898ffc3c494dc6673eceee79b5"
+prev = [
+    "116e8124a690230e1d9e35852c464536d241a9f7bf4a182dc1448cd54c26ad03",
+]
+version = "69ec05c9a27fcac43f80042c600ca6c6d2dd7bf197918faaa22d5d24370c4eb1"
+date = 2026-12-27T19:12:52Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Part of what shall graph has to do"
+link-add = [
+    "refines pzhstpwmnsjzshnk",
+]
