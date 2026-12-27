@@ -1,0 +1,14 @@
+[[entry]]
+id = "065f13b41c80cd92c03e532057a4730454e797d35fc6ad0f4dc1559cb2460d9d"
+prev = []
+version = "b64368f204d683ec11c75a4126e6134bf8b121fccd9b3e1db7afd7d6e1a90a0f"
+date = 2026-12-27T19:12:53Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen named 50 to 1000 as the range to optimize for"
+
+[entry.set]
+status = "active"
+group = ["commands", "graph"]
+labels = ["cli", "llr"]
+rationale = "Larger sets are possible, but nothing is optimized for them."
