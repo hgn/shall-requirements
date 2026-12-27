@@ -12,3 +12,17 @@ status = "active"
 group = ["commands", "graph"]
 labels = ["cli", "json", "llr"]
 rationale = "Agents get the same data with shall list --full --json."
+
+[[entry]]
+id = "18a0f6af38da4e2090679b78b4a8bcd12a2c26d708e49db7afd8de522dd2b1a0"
+prev = [
+    "2161b929b5333af7b2e1cdc0223fb5da45751613a13248fbc8a064650b68d2f8",
+]
+version = "8ee6a740fdf6e337d9df63a7d95644dac7b2d2da36ed017e493804ae634e38d4"
+date = 2026-12-27T19:12:53Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Part of what shall graph has to do"
+link-add = [
+    "refines pzhstpwmnsjzshnk",
+]

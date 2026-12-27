@@ -6,3 +6,7 @@ rationale = "Agents get the same data with shall list --full --json."
 
 [content]
 text = "shall graph always writes HTML. Together with --json it fails."
+
+[[link]]
+type = "refines"
+target = "pzhstpwmnsjzshnk"
