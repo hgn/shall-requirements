@@ -12,3 +12,17 @@ status = "active"
 group = ["commands", "graph"]
 labels = ["cli", "llr"]
 rationale = "It can be sent, archived and opened anywhere, without a server."
+
+[[entry]]
+id = "79a088621a9b9b9e4b7a3fb7bde97b95f01f3b3800111f3c4dc8ebb3e41cede0"
+prev = [
+    "03590b022e8cb1f1c4272bf9836310959d847a4211bb8a3de8e707f012b371c4",
+]
+version = "b82e951aa5b19701eb32b5eec6ec34ddec6dd83ee327979981fd196e7cfe3be9"
+date = 2026-12-27T19:12:47Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Part of what shall graph has to do"
+link-add = [
+    "refines pzhstpwmnsjzshnk",
+]
