@@ -26,3 +26,17 @@ message = "Part of what shall graph has to do"
 link-add = [
     "refines pzhstpwmnsjzshnk",
 ]
+
+[[entry]]
+id = "5dd6c9a95ad0f87dc8c93b1172cd92ed796b71a3d7ca96bd905393f0ec549a6c"
+prev = [
+    "7192f4febd2ffe17dfc1de6c43d6d0c065f90892d21491bf68d65904a60b6711",
+]
+version = "39856c4be11b111f68eec1047b852c8fc375f91f25becb9a57d67dbbb5a19fd9"
+date = 2026-12-27T19:25:24Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Uses this meaning of building on"
+link-add = [
+    "depends-on pmqkrvpwxwgnmnwh",
+]

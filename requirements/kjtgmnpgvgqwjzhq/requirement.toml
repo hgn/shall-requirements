@@ -8,5 +8,9 @@ rationale = "Reading a requirement and its surroundings takes no click."
 text = "Pointing at a requirement in the map shows its full text, ID, group, status and labels. It also highlights the requirements it builds on and those that build on it, directly or indirectly, and distinguishes the two directions."
 
 [[link]]
+type = "depends-on"
+target = "pmqkrvpwxwgnmnwh"
+
+[[link]]
 type = "refines"
 target = "pzhstpwmnsjzshnk"
