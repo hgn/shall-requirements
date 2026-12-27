@@ -1,0 +1,14 @@
+[[entry]]
+id = "c012636b2bed3f1f9bc4f1932877420a97eae64bb3ee69e780793137b2a2980c"
+prev = []
+version = "92da209144e2ef6ef31443e9e60f1a3a7ef2e1996f17a091473735a2edc18b12"
+date = 2026-12-27T19:12:48Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen approved the map by groups as the first view"
+
+[entry.set]
+status = "active"
+group = ["commands", "graph"]
+labels = ["cli", "llr"]
+rationale = "Drawn as a net of arrows, several hundred links cannot be read. IDs are random letters and tell people nothing."

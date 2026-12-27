@@ -1,0 +1,8 @@
+id = "wqjqwrrgjqszwqqq"
+status = "active"
+group = ["commands", "graph"]
+labels = ["cli", "llr"]
+rationale = "Drawn as a net of arrows, several hundred links cannot be read. IDs are random letters and tell people nothing."
+
+[content]
+text = "The page of shall graph first shows a map: all selected requirements at once, each one as a rectangle in its group with the beginning of its text."
