@@ -1,0 +1,8 @@
+id = "xptskngzxmppmhyy"
+status = "active"
+group = ["commands", "plumbing"]
+labels = ["cli", "git", "llr"]
+rationale = "origin/ in front always means the branch of the origin, so no command could find such a local branch by its name."
+
+[content]
+text = "shall plumbing branch refuses a name that starts with origin/."

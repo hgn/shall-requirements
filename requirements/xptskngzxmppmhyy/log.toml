@@ -1,0 +1,14 @@
+[[entry]]
+id = "69ab064eaeb022c0331873f5701f66f67e54eac29b53057467cfd02ac6d27797"
+prev = []
+version = "a76a85baa061016a4aff9ff2b6d0e9ac1cebdf123f184fbc6efe32132c00395b"
+date = 2026-12-27T17:37:43Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Such a branch could be created but not used"
+
+[entry.set]
+status = "active"
+group = ["commands", "plumbing"]
+labels = ["cli", "git", "llr"]
+rationale = "origin/ in front always means the branch of the origin, so no command could find such a local branch by its name."
