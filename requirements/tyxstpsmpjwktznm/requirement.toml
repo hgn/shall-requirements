@@ -1,0 +1,8 @@
+id = "tyxstpsmpjwktznm"
+status = "active"
+group = ["commands", "graph"]
+labels = ["cli", "llr"]
+rationale = "It can be sent, archived and opened anywhere, without a server."
+
+[content]
+text = "The page of shall graph is a single HTML file that needs neither a network nor other files. It works in the current versions of common browsers."
