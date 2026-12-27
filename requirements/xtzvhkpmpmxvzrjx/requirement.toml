@@ -1,0 +1,8 @@
+id = "xtzvhkpmpmxvzrjx"
+status = "active"
+group = ["links"]
+labels = ["hlr"]
+rationale = "The links are the core of Shall, but show and list only present them one requirement at a time."
+
+[content]
+text = "People can see how the requirements of a repository build on each other."

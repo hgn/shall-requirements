@@ -1,0 +1,14 @@
+[[entry]]
+id = "b49f85be95f6a341e9e6118d67e1efeb840404befc22cb28c48d1ab41d72e184"
+prev = []
+version = "68b745f460bbf07d23c17655550f730354f3c4fe01468eded556946253f82e81"
+date = 2026-12-27T19:12:47Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen wants to see the connections between requirements"
+
+[entry.set]
+status = "active"
+group = ["links"]
+labels = ["hlr"]
+rationale = "The links are the core of Shall, but show and list only present them one requirement at a time."
