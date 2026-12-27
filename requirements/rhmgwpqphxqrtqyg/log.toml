@@ -12,3 +12,17 @@ status = "active"
 group = ["commands", "graph"]
 labels = ["cli", "llr"]
 rationale = "One can follow the links from requirement to requirement."
+
+[[entry]]
+id = "091004df5033457a9bcc887002b54ef75399ce908f012c2415a42011e93687ea"
+prev = [
+    "5dea51ee744ec85bd2e9b765d6e52485d5f0d391c816635b607552263efa9beb",
+]
+version = "a086a60ec21f9e5b1f7733029ac8b4fbe01efb2a6629ffaf897b789b69f74be9"
+date = 2026-12-27T19:12:51Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Part of what shall graph has to do"
+link-add = [
+    "refines pzhstpwmnsjzshnk",
+]
