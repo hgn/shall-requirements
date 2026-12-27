@@ -12,3 +12,17 @@ status = "active"
 group = ["commands", "graph"]
 labels = ["cli", "llr"]
 rationale = "Nobody has to learn a second way to select requirements."
+
+[[entry]]
+id = "95d7e6c03faddd2cdd66ba11962c25c280a66e3060d72abca4b13518f032d1c8"
+prev = [
+    "b289ae2bee4c14a0be5fe8208bc9a3423d2a8377e66ec80c1e19bb30917fdd6d",
+]
+version = "a779c1fdacb168354ec7c5f868de91a065aa5140ab4df74231dd402ca9821707"
+date = 2026-12-27T19:12:48Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Part of what shall graph has to do"
+link-add = [
+    "refines pzhstpwmnsjzshnk",
+]
