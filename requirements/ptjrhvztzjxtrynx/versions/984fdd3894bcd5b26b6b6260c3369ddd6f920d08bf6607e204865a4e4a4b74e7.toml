@@ -1,0 +1,2 @@
+[content]
+text = "The message of a merge commit starts with the value of -m. Without it, it starts with the messages of the decisions, or with sync if there were none."

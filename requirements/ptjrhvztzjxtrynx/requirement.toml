@@ -5,7 +5,7 @@ labels = ["cli", "git", "llr"]
 rationale = ""
 
 [content]
-text = "The message of a merge commit starts with the value of -m. Without it, it starts with the messages of the decisions, or with sync if there were none."
+text = "The message of a merge commit starts with the value of -m. Without it, it starts with the messages of the decisions, or, if there were none, with the command, which is sync or plumbing merge with the name of the branch."
 
 [[link]]
 type = "refines"
