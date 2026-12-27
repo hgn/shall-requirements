@@ -12,3 +12,17 @@ status = "active"
 group = ["commands", "write"]
 labels = ["cli", "llr", "safety"]
 rationale = "A swallowed error would leave the user with a changed repository and no hint what to do."
+
+[[entry]]
+id = "18958620b1be5b633cda480403bbe6f2bec6bcd10f4dfa3dc3f6ba32cadb2031"
+prev = [
+    "2cdd6b15bffb90be4a7c0512588780365d189ff79dfc141d2d87d5291d2031e4",
+]
+version = "9cb7fa4f08517ad5d8e456df193c2410442df8069813b69507a93d0669536b24"
+date = 2026-12-27T19:51:34Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Says what happens if undoing the change fails too"
+link-add = [
+    "refines gknnrshnyqtjqqkp",
+]

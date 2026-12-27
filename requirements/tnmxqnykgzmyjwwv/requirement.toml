@@ -6,3 +6,7 @@ rationale = "A swallowed error would leave the user with a changed repository an
 
 [content]
 text = "If a write command fails and cannot restore the previous state, it reports this and names shall recover."
+
+[[link]]
+type = "refines"
+target = "gknnrshnyqtjqqkp"
