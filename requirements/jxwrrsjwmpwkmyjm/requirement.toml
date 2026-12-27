@@ -6,3 +6,7 @@ rationale = "What does not hold should not look as if it did."
 
 [content]
 text = "In the map, draft, rejected and retired requirements can be told apart from active ones."
+
+[[link]]
+type = "refines"
+target = "pzhstpwmnsjzshnk"

@@ -12,3 +12,17 @@ status = "active"
 group = ["commands", "graph"]
 labels = ["cli", "llr"]
 rationale = "What does not hold should not look as if it did."
+
+[[entry]]
+id = "9b64df7795065cb9fe4855e9a1e6911436fc6c0036de3498b5bb5824f81a0e21"
+prev = [
+    "346af9ec5008dda68c51f597b2d98c5fef9abc31edde0317be2124eb7516a76f",
+]
+version = "6397438d15509b49690bee80ceff674578b65f094bef264f23830dda87510c41"
+date = 2026-12-27T19:12:49Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Part of what shall graph has to do"
+link-add = [
+    "refines pzhstpwmnsjzshnk",
+]
