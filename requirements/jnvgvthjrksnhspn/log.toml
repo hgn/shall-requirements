@@ -12,3 +12,17 @@ status = "active"
 group = ["commands", "graph"]
 labels = ["cli", "llr"]
 rationale = "In a map of hundreds of rectangles one cannot search by eye."
+
+[[entry]]
+id = "f75418cea0fbba12e3efba0f43c546fa0b63da5212d7d513b49e516eebbd71a3"
+prev = [
+    "55b3bb08b697443f59a5370e3e3e6e1e62a56029a6c8096ef03c8041bd42396f",
+]
+version = "ff0d535e5aba632d1944ab5a74dafbb8b6672b5780d3f95e758c32e2fbd9b9a4"
+date = 2026-12-27T19:12:51Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Part of what shall graph has to do"
+link-add = [
+    "refines pzhstpwmnsjzshnk",
+]

@@ -6,3 +6,7 @@ rationale = "In a map of hundreds of rectangles one cannot search by eye."
 
 [content]
 text = "On the page of shall graph, requirements can be found by their text, ID and label. The map then highlights the matches."
+
+[[link]]
+type = "refines"
+target = "pzhstpwmnsjzshnk"
