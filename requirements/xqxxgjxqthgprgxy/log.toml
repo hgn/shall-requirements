@@ -41,3 +41,14 @@ message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules 
 
 [entry.set]
 status = "active"
+
+[[entry]]
+id = "736d16446cf97f656b0e6e32a0e90b06d6d97d585b31c38cda1735391f321d3b"
+prev = [
+    "30bcd83d78d750273ed7a53b429fc0eb6bf17d988d8a324661e948a7096ce3cb",
+]
+version = "985200e799f8eb03682cb9e27d2c05d2d673f3c3ec361878e7e0d00b11ce7b4f"
+date = 2026-12-27T17:37:44Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Some commands looked in the files instead, others in the commit"

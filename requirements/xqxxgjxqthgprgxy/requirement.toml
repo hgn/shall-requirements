@@ -5,7 +5,7 @@ labels = ["cli", "llr"]
 rationale = ""
 
 [content]
-text = "A snapshot is given by its name, by the name of its directory or by its ID. A complete name takes precedence. If several snapshots have the name, the command fails and lists them."
+text = "A snapshot is given by its name, by the name of its directory or by its ID. A complete name takes precedence. If several snapshots have the name, the command fails and lists them. All commands look for snapshots in the commit that is checked out."
 
 [[link]]
 type = "refines"
