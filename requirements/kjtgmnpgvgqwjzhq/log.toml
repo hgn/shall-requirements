@@ -1,0 +1,14 @@
+[[entry]]
+id = "cf252b986c287ccd728e89001767d64d54a084e5f3b6d613b4862cccd8259145"
+prev = []
+version = "39856c4be11b111f68eec1047b852c8fc375f91f25becb9a57d67dbbb5a19fd9"
+date = 2026-12-27T19:12:50Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen asked to see text and connections when hovering"
+
+[entry.set]
+status = "active"
+group = ["commands", "graph"]
+labels = ["cli", "llr"]
+rationale = "Reading a requirement and its surroundings takes no click."

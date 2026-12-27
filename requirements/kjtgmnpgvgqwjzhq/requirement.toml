@@ -1,0 +1,8 @@
+id = "kjtgmnpgvgqwjzhq"
+status = "active"
+group = ["commands", "graph"]
+labels = ["cli", "llr"]
+rationale = "Reading a requirement and its surroundings takes no click."
+
+[content]
+text = "Pointing at a requirement in the map shows its full text, ID, group, status and labels. It also highlights the requirements it builds on and those that build on it, directly or indirectly, and distinguishes the two directions."
