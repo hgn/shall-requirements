@@ -12,3 +12,17 @@ status = "active"
 group = ["commands", "graph"]
 labels = ["cli", "llr"]
 rationale = "What people can see and do matters, not every color."
+
+[[entry]]
+id = "0a3e66b07c7cdbbf75eb952c130c59c7bbf9818e9568c5e7eed769d187b209a7"
+prev = [
+    "43bcecc12e33691b04856ed17cc6f7f7b7cb85dc003e5d63970df70e03f87bc9",
+]
+version = "bccdf28e6e94ee304334e118a14d5c5bb5fb2d7a459a55dd90b73e23acf74abf"
+date = 2026-12-27T19:12:54Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Part of what shall graph has to do"
+link-add = [
+    "refines pzhstpwmnsjzshnk",
+]

@@ -6,3 +6,7 @@ rationale = "What people can see and do matters, not every color."
 
 [content]
 text = "The appearance of the page of shall graph is up to the implementation, as far as no requirement defines it."
+
+[[link]]
+type = "refines"
+target = "pzhstpwmnsjzshnk"
