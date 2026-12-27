@@ -12,3 +12,17 @@ status = "active"
 group = ["commands", "graph"]
 labels = ["cli", "llr"]
 rationale = "The requirements whose change has the greatest effect are visible without any action."
+
+[[entry]]
+id = "aca58ca09988f1d07760aa8fdb1a0d32fb478af64068929a974cf96efd7c2496"
+prev = [
+    "f400b0d2ae33a993e2e8543f38f1d031fa3dd4dd3364113f24122b7653dde027",
+]
+version = "94ac12020bdbdb61748dac622df2347d15894aa80299f4c3b9850b551ca2c713"
+date = 2026-12-27T19:12:49Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Part of what shall graph has to do"
+link-add = [
+    "refines pzhstpwmnsjzshnk",
+]
