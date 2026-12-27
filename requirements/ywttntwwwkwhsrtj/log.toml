@@ -1,0 +1,14 @@
+[[entry]]
+id = "43bcecc12e33691b04856ed17cc6f7f7b7cb85dc003e5d63970df70e03f87bc9"
+prev = []
+version = "bccdf28e6e94ee304334e118a14d5c5bb5fb2d7a459a55dd90b73e23acf74abf"
+date = 2026-12-27T19:12:53Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen agreed that only the functions are fixed"
+
+[entry.set]
+status = "active"
+group = ["commands", "graph"]
+labels = ["cli", "llr"]
+rationale = "What people can see and do matters, not every color."
