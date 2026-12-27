@@ -41,3 +41,14 @@ message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules 
 
 [entry.set]
 status = "active"
+
+[[entry]]
+id = "e88810b0208a51f91b8fbcc04048971afec68af31c4f3bf68f3620fcffc0cff6"
+prev = [
+    "6dc052778a725d178f892e4d9da47fb713816c2f937f187d74d15c1a4744c249",
+]
+version = "ba9871ed7cc888a4c5a75331e99081063f9c6435ba9234ed7be2968756cb5b85"
+date = 2026-12-27T17:37:44Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hooks are not part of the repository's content, and every write command renews them"

@@ -5,7 +5,7 @@ labels = ["cli", "llr", "safety"]
 rationale = ""
 
 [content]
-text = "shall init changes nothing in an existing Shall repository, and fails if --object-format contradicts its format."
+text = "shall init changes no file and creates no commit in an existing Shall repository, and fails if --object-format contradicts its format. It can renew outdated Git hooks."
 
 [[link]]
 type = "refines"

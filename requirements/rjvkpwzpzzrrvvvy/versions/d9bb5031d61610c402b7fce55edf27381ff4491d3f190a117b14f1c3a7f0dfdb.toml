@@ -1,0 +1,2 @@
+[content]
+text = "shall init changes nothing in an existing Shall repository, and fails if --object-format contradicts its format."
