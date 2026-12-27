@@ -1,0 +1,14 @@
+[[entry]]
+id = "346af9ec5008dda68c51f597b2d98c5fef9abc31edde0317be2124eb7516a76f"
+prev = []
+version = "6397438d15509b49690bee80ceff674578b65f094bef264f23830dda87510c41"
+date = 2026-12-27T19:12:49Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Part of the metadata that Hagen wants to see in the overview"
+
+[entry.set]
+status = "active"
+group = ["commands", "graph"]
+labels = ["cli", "llr"]
+rationale = "What does not hold should not look as if it did."
