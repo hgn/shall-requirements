@@ -1,0 +1,2 @@
+[content]
+text = "A branch is given on the command line by its name. Local branches count, and the branches of the origin as they were fetched last. If a name matches several of them with different commits, the command fails and lists them. With origin/ in front, only the branch of the origin is meant, for example origin/main."
