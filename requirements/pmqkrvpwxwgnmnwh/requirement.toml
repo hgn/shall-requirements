@@ -6,3 +6,7 @@ rationale = "A requirement that takes the place of another one does not need it 
 
 [content]
 text = "On the page of shall graph, a requirement builds on another one if it refines it or depends on it. Links of the type replaces are shown too, but separately."
+
+[[link]]
+type = "refines"
+target = "pzhstpwmnsjzshnk"
