@@ -6,3 +6,7 @@ rationale = "Ctrl-C is an ordinary way to end a command. Half a change would blo
 
 [content]
 text = "A write command that is interrupted by SIGINT or SIGTERM either completes its change or leaves the repository the way a failed write command does."
+
+[[link]]
+type = "refines"
+target = "gknnrshnyqtjqqkp"
