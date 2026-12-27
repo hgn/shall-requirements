@@ -48,3 +48,17 @@ date = 2026-12-27T17:37:44Z
 author = "Hagen Paul Pfeifer <hagen@jauu.net>"
 agent = "claude-code"
 message = "It was open whether a state fetched with Git counts"
+
+[[entry]]
+id = "0003396a1d4aee7aa7125462bdd09a205f133a8d63920da779d8da73dc969f3b"
+prev = [
+    "a9d438ee3da11bcd9f6c9f85b9b3f10388fbcce52a425b735b9d1a404b3f4266",
+]
+version = "f4de2c77bc68ccd80356e4c42366974259a62a2110966a09f092db4194b2d584"
+date = 2026-12-27T18:31:14Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen: main always means the local branch, origin/main always the one at the origin"
+
+[entry.set]
+rationale = "The local branch is ahead whenever something has not been sent yet, so an error for different commits would be the normal case."
