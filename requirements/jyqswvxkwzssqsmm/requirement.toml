@@ -1,0 +1,20 @@
+id = "jyqswvxkwzssqsmm"
+status = "active"
+group = ["terms"]
+labels = ["format", "llr"]
+rationale = "A term can contain a slash or be longer than a name of a file may be. SPS and sps get the same file, so nobody can define both. Rejected: a readable name, because the conversion of special characters would have to be defined."
+
+[content]
+text = "A term is stored in the file terms/<hash>.toml. The hash is the SHA-256 of the UTF-8 bytes of the term, with every character replaced by its simple lowercase mapping in Unicode, written as 64 lowercase hexadecimal digits. The file of the term Linkes Hauptsystem is terms/dccf3ec0e25743f77243d99cefe45e39d8fc9411124583c6aa4cdc638e834e05.toml."
+
+[[link]]
+type = "refines"
+target = "kknnxhswsqxzgqjz"
+
+[[link]]
+type = "refines"
+target = "qgwthqvyxwhkpxnv"
+
+[[link]]
+type = "refines"
+target = "qjmzhkvvkgjrqpxg"

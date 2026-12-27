@@ -1,0 +1,16 @@
+id = "xggnxvtgnwmtntzg"
+status = "active"
+group = ["config"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "A file or directory below requirements, snapshots or terms that this standard does not define is an error."
+
+[[link]]
+type = "refines"
+target = "pqnphtwxrwvpztny"
+
+[[link]]
+type = "refines"
+target = "qjmzhkvvkgjrqpxg"

@@ -1,0 +1,12 @@
+id = "tjkktkgxqmxjksqk"
+status = "active"
+group = ["log"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "A command that changes nothing adds no log entry."
+
+[[link]]
+type = "refines"
+target = "mmrjtmwzzyxyhnzr"

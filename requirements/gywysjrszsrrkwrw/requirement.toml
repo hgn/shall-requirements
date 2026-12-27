@@ -1,0 +1,16 @@
+id = "gywysjrszsrrkwrw"
+status = "active"
+group = ["log"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "version is the version of the requirement after the change."
+
+[[link]]
+type = "refines"
+target = "sqjhygyjzytrwxpr"
+
+[[link]]
+type = "refines"
+target = "sqttjzkkntphqvvq"

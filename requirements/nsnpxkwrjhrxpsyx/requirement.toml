@@ -1,0 +1,12 @@
+id = "nsnpxkwrjhrxpsyx"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "git", "llr"]
+rationale = ""
+
+[content]
+text = "shall init uses the object format sha1 unless --object-format says otherwise, regardless of the configuration of Git."
+
+[[link]]
+type = "refines"
+target = "mqvjzsyyzwwwxywp"

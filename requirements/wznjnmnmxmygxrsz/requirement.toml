@@ -1,0 +1,12 @@
+id = "wznjnmnmxmygxrsz"
+status = "active"
+group = ["commands", "plumbing"]
+labels = ["cli", "git", "llr"]
+rationale = ""
+
+[content]
+text = "shall plumbing fetch only fetches news from the origin, for all branches, and from the partners."
+
+[[link]]
+type = "refines"
+target = "wvtvvyvmszkzjsph"

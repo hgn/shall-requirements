@@ -1,0 +1,43 @@
+[[entry]]
+id = "660244bbc6cb1a37c1f359df75e17da5da31480063a898dd01d0676c6ad73b49"
+prev = []
+version = "a59b5bcbc0eeba461fa4f1ba2ee2003517b6f8c5138e7369a59523ba3e2aad7e"
+date = 2026-12-26T14:19:12Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the specification"
+
+[entry.set]
+status = "draft"
+group = ["fields"]
+labels = ["cli", "llr"]
+rationale = "Existing requirements and logs stay valid."
+
+[[entry]]
+id = "b050a027afacec20d4daf899f8c90414ca2931beaa15088d01b11c455e915294"
+prev = [
+    "660244bbc6cb1a37c1f359df75e17da5da31480063a898dd01d0676c6ad73b49",
+]
+version = "a59b5bcbc0eeba461fa4f1ba2ee2003517b6f8c5138e7369a59523ba3e2aad7e"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "refines gyrtgnqkpnrwhwmv",
+    "refines mpnsyzkthwpmtjwy",
+]
+
+[[entry]]
+id = "dd7b8114d7cf06f396f62bedf85a19af4ec65b69f7fbf522acad88949d9e1d22"
+prev = [
+    "b050a027afacec20d4daf899f8c90414ca2931beaa15088d01b11c455e915294",
+]
+version = "a59b5bcbc0eeba461fa4f1ba2ee2003517b6f8c5138e7369a59523ba3e2aad7e"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"

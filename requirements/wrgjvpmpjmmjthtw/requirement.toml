@@ -1,0 +1,12 @@
+id = "wrgjvpmpjmmjthtw"
+status = "active"
+group = ["integrity", "history"]
+labels = ["check", "git", "llr", "safety"]
+rationale = ""
+
+[content]
+text = "Replacement objects of Git are ignored when the history is examined."
+
+[[link]]
+type = "refines"
+target = "mtxmnwqpnpjjnsmv"

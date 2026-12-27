@@ -1,0 +1,16 @@
+id = "pzprgqgzxnqjmnvm"
+status = "active"
+group = ["exchange", "sync"]
+labels = ["cli", "llr", "safety"]
+rationale = ""
+
+[content]
+text = "shall sync never overwrites anything at the origin."
+
+[[link]]
+type = "refines"
+target = "kvhhmtngxnrqhvgn"
+
+[[link]]
+type = "refines"
+target = "vvmtmygnmxvgpqnq"

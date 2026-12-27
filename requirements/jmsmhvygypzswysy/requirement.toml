@@ -1,0 +1,12 @@
+id = "jmsmhvygypzswysy"
+status = "active"
+group = ["config"]
+labels = ["check", "format", "git", "llr"]
+rationale = ""
+
+[content]
+text = "It is an error if a line in .gitattributes that matches a possible path of a Shall file gives text, eol, filter, ident or working-tree-encoding any other state than unset."
+
+[[link]]
+type = "refines"
+target = "rnjmtwkrnwzpvsjt"

@@ -1,0 +1,20 @@
+id = "yqqhpyttzmrvqmgz"
+status = "active"
+group = ["commands", "compare"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "The arguments of shall diff are two anchors. As everywhere, an ID without a version means the current version. They cannot be combined with the options for states."
+
+[[link]]
+type = "refines"
+target = "rgvqsnyjjmptkvxh"
+
+[[link]]
+type = "refines"
+target = "yprmyrmnvvsgntqw"
+
+[[link]]
+type = "replaces"
+target = "rzzknqspkjhtsspt"

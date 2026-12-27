@@ -1,0 +1,42 @@
+[[entry]]
+id = "2415e4d367927068a0c3e07f8f263ee08c9c7519d6639245dec5de5072a16923"
+prev = []
+version = "0ee12e73ea0686c24f84e2c8b973952e8cfe5ebd4613fa913b0028eb0a002fbf"
+date = 2026-12-27T16:38:06Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Follows from the term being the key"
+
+[entry.set]
+status = "active"
+group = ["commands", "terms"]
+labels = ["cli", "llr"]
+rationale = "The term is the key of the entry and decides the name of its file."
+
+[[entry]]
+id = "1b69d4cff4de2aea8bbb2deca4d606bb90fa2c303f3c42eb8d3dc05d6517121e"
+prev = [
+    "2415e4d367927068a0c3e07f8f263ee08c9c7519d6639245dec5de5072a16923",
+]
+version = "0ee12e73ea0686c24f84e2c8b973952e8cfe5ebd4613fa913b0028eb0a002fbf"
+date = 2026-12-27T16:38:06Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines qgwthqvyxwhkpxnv",
+]
+
+[[entry]]
+id = "b193346b6364b131c0d48defdf9fdce4cee19dfc1e79759db26fb83dbf751a83"
+prev = [
+    "1b69d4cff4de2aea8bbb2deca4d606bb90fa2c303f3c42eb8d3dc05d6517121e",
+]
+version = "0ee12e73ea0686c24f84e2c8b973952e8cfe5ebd4613fa913b0028eb0a002fbf"
+date = 2026-12-27T16:38:06Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines rnjhyggkrkhkswnj",
+]

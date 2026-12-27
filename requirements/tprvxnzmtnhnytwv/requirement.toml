@@ -1,0 +1,12 @@
+id = "tprvxnzmtnhnytwv"
+status = "active"
+group = ["identity"]
+labels = ["format", "llr"]
+rationale = "Both text and formal have to say the same thing. This cannot be checked mechanically. If they differ, the requirement is faulty and neither of them wins."
+
+[content]
+text = "The keys formal and formal-language are strings that are not empty and only occur together."
+
+[[link]]
+type = "refines"
+target = "kknnxhswsqxzgqjz"

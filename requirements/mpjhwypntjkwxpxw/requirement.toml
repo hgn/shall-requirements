@@ -1,0 +1,16 @@
+id = "mpjhwypntjkwxpxw"
+status = "active"
+group = ["commands", "prime"]
+labels = ["cli", "llr"]
+rationale = "Agents like to write down rules in documents and comments, where nobody finds them when the requirement changes."
+
+[content]
+text = "shall prime tells agents that the Shall repository is the only source for what has to hold: a new rule, or an answer to an open question, becomes a requirement, and other places only refer to it by its anchor."
+
+[[link]]
+type = "refines"
+target = "krqpszjmvphskqnk"
+
+[[link]]
+type = "refines"
+target = "xyjwpwgmshkvmgrt"

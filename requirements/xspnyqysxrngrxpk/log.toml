@@ -1,0 +1,43 @@
+[[entry]]
+id = "ebc67d0ecd3b37fb2148aa479493fcde0570e3a2505eb81a3205530929920ab2"
+prev = []
+version = "bc8b3fbee08b2992189f32cd6ebf357469199b371c16a1a347ebfeb0f6587e7f"
+date = 2026-12-26T14:19:08Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Decision made while designing the standard"
+
+[entry.set]
+status = "draft"
+group = ["log"]
+labels = ["adr", "git"]
+rationale = "Everyone who uses Git has it set already."
+
+[[entry]]
+id = "1b097d63709f8a8c656ecffbec72055c4ce73bb2e5ea8f2998da9de227486bac"
+prev = [
+    "ebc67d0ecd3b37fb2148aa479493fcde0570e3a2505eb81a3205530929920ab2",
+]
+version = "bc8b3fbee08b2992189f32cd6ebf357469199b371c16a1a347ebfeb0f6587e7f"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "refines jzzhmhrtqkjrswwt",
+    "refines zqjntttkygpwjnhs",
+]
+
+[[entry]]
+id = "80b54f1e952087324291d192e2221b4d2eb983702eee737e1ae0085f0e22288d"
+prev = [
+    "1b097d63709f8a8c656ecffbec72055c4ce73bb2e5ea8f2998da9de227486bac",
+]
+version = "bc8b3fbee08b2992189f32cd6ebf357469199b371c16a1a347ebfeb0f6587e7f"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"

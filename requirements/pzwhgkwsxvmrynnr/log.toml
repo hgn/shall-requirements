@@ -1,0 +1,53 @@
+[[entry]]
+id = "06284718cd6de762b72e692f51210a8341cd45bb07d2fbd06f83d2431d40fb8a"
+prev = []
+version = "ab992b31fab6d1569a39a29104fc36b22632e36a1498947997a289f1da348f33"
+date = 2026-12-27T16:38:42Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The log has to keep the entries of both sides"
+
+[entry.set]
+status = "active"
+group = ["exchange", "merge"]
+labels = ["format", "llr"]
+rationale = ""
+
+[[entry]]
+id = "35cbe882b2f626a34cd53bd2eee9f1a67ba3dafa6c434603993e9d6dd06fde6b"
+prev = [
+    "06284718cd6de762b72e692f51210a8341cd45bb07d2fbd06f83d2431d40fb8a",
+]
+version = "ab992b31fab6d1569a39a29104fc36b22632e36a1498947997a289f1da348f33"
+date = 2026-12-27T16:38:42Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines tygqhgxqnmzhsjjv",
+]
+
+[[entry]]
+id = "5cb91bdbe769915480c1c474ada6519eef97d363c085919abbc1958da0e4c8f0"
+prev = [
+    "35cbe882b2f626a34cd53bd2eee9f1a67ba3dafa6c434603993e9d6dd06fde6b",
+]
+version = "ab992b31fab6d1569a39a29104fc36b22632e36a1498947997a289f1da348f33"
+date = 2026-12-27T16:38:43Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines kvtmjwnwtvjwknxq",
+]
+
+[[entry]]
+id = "cff607b05651355f4f25ac5e258f16a011858bdcc0cac36b20fe8087959f8255"
+prev = [
+    "5cb91bdbe769915480c1c474ada6519eef97d363c085919abbc1958da0e4c8f0",
+]
+version = "5d2ce2f6d8a1461df7a0ba7a88c525e15b21067fe74d7fc38445992480d3577c"
+date = 2026-12-27T17:00:25Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "It was not defined what happens to entries that both sides already have"

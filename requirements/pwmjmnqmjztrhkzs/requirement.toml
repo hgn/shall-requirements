@@ -1,0 +1,16 @@
+id = "pwmjmnqmjztrhkzs"
+status = "active"
+group = ["commands", "general"]
+labels = ["cli", "llr"]
+rationale = "Git would otherwise guess, for example if the name of a branch looks like a shortened ID."
+
+[content]
+text = "A commit is given on the command line only by its ID, which can be shortened. Other forms that Git understands, such as HEAD~3, a tag or the name of a branch, are refused."
+
+[[link]]
+type = "refines"
+target = "yjzrnjwjhmyhvmkv"
+
+[[link]]
+type = "refines"
+target = "yprmyrmnvvsgntqw"

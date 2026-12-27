@@ -1,0 +1,53 @@
+[[entry]]
+id = "3d887ce6f090e5acf71a400aa571d14bcad8aa034e20b138ae65728f58532dcf"
+prev = []
+version = "e47dfbbff5bcb7e03e06db62315defdcecab2a9df5cb0487648612766c87a18c"
+date = 2026-12-26T14:19:38Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the specification"
+
+[entry.set]
+status = "draft"
+group = ["commands", "compare"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[[entry]]
+id = "7c02abd9efd7e822cd9f6210218ef2c9c021b07bddd27b6dadcfcafc7eccbe7c"
+prev = [
+    "3d887ce6f090e5acf71a400aa571d14bcad8aa034e20b138ae65728f58532dcf",
+]
+version = "e47dfbbff5bcb7e03e06db62315defdcecab2a9df5cb0487648612766c87a18c"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "refines mysvssjtspntjzsh",
+]
+
+[[entry]]
+id = "56c63916b07beacf4b8482bb2b1cbf831682cde49d9bf3c8925888553e3ea2f3"
+prev = [
+    "7c02abd9efd7e822cd9f6210218ef2c9c021b07bddd27b6dadcfcafc7eccbe7c",
+]
+version = "e47dfbbff5bcb7e03e06db62315defdcecab2a9df5cb0487648612766c87a18c"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"
+
+[[entry]]
+id = "eeb3316e6cf32a99290bf64d5e41ef94cdc044acb47dd38897d56922b87f65f6"
+prev = [
+    "56c63916b07beacf4b8482bb2b1cbf831682cde49d9bf3c8925888553e3ea2f3",
+]
+version = "228b2e475d75837f414b24fbbf1ab04630b5ddeecdc1939666af721d454fa6af"
+date = 2026-12-27T16:04:50Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Applies to commits as well as to snapshots"

@@ -1,0 +1,16 @@
+id = "rnzrzrpsxskwnhpn"
+status = "active"
+group = ["commands", "read"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall list --snapshot <snapshot> outputs the requirements in the state of the snapshot."
+
+[[link]]
+type = "refines"
+target = "kzrmstwxtwyqygps"
+
+[[link]]
+type = "refines"
+target = "whmwzxxrvzjxrgqk"

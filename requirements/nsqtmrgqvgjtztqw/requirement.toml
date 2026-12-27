@@ -1,0 +1,12 @@
+id = "nsqtmrgqvgjtztqw"
+status = "active"
+group = ["commands", "plumbing"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "In shall plumbing apply, words are separated by spaces and can be quoted with ' or \". Inside double quotes a backslash escapes \" and \\. A quoted word can span several lines. Empty lines and lines that start with # are ignored."
+
+[[link]]
+type = "refines"
+target = "hjsrwkwkqhthszxz"

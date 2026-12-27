@@ -1,0 +1,12 @@
+id = "vgxyrgsyhpqkjnqs"
+status = "active"
+group = ["commands", "plumbing"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "Every operation of shall plumbing apply sees the effects of the preceding ones, but can only refer to IDs that existed before the call."
+
+[[link]]
+type = "refines"
+target = "hjsrwkwkqhthszxz"

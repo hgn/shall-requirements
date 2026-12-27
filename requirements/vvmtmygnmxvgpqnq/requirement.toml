@@ -1,0 +1,8 @@
+id = "vvmtmygnmxvgpqnq"
+status = "active"
+group = ["integrity"]
+labels = ["hlr", "safety"]
+rationale = "Trust in a tool is gone after the first loss."
+
+[content]
+text = "No command loses work without being told to."

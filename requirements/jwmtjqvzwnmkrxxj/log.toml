@@ -1,0 +1,28 @@
+[[entry]]
+id = "09f637348b27d28a343884cd6b9782265203f61702406f8a04c968d9ded35a59"
+prev = []
+version = "ee92a7b559bbc1b15e5c6761b3c5fac7e3611daa1df94a81a57def13380a9116"
+date = 2026-12-26T19:12:25Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The first implementation needed more than a minute for 700 commits, and nothing forbade it"
+
+[entry.set]
+status = "active"
+group = ["integrity", "history"]
+labels = ["check", "llr"]
+rationale = "shall clone and shall sync depend on this comparison. It has to stay usable when the history grows."
+
+[[entry]]
+id = "f13fc9ffe945eb73f48e7976bd433c296d316635fc58fa0bce1fee11ca736a4b"
+prev = [
+    "09f637348b27d28a343884cd6b9782265203f61702406f8a04c968d9ded35a59",
+]
+version = "ee92a7b559bbc1b15e5c6761b3c5fac7e3611daa1df94a81a57def13380a9116"
+date = 2026-12-26T19:12:25Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The rule makes this requirement concrete"
+link-add = [
+    "refines mtxmnwqpnpjjnsmv",
+]

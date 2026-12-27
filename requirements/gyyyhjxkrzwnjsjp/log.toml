@@ -1,0 +1,42 @@
+[[entry]]
+id = "183b4b3c934a16f054d7f6866c6334de7664775247331148f37b34970d57599d"
+prev = []
+version = "e77db0d2e59717c2deb442ad72bf77aad2f60c6d49184fa8158ef51465ca0497"
+date = 2026-12-26T14:19:33Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the specification"
+
+[entry.set]
+status = "draft"
+group = ["commands", "read"]
+labels = ["check", "cli", "llr"]
+rationale = "Reading has to work in an invalid repository, or nobody could find the problem."
+
+[[entry]]
+id = "36371a6e74f117a1e246670d1fe326a26a089a502ab2223a25381ca56d3468a8"
+prev = [
+    "183b4b3c934a16f054d7f6866c6334de7664775247331148f37b34970d57599d",
+]
+version = "e77db0d2e59717c2deb442ad72bf77aad2f60c6d49184fa8158ef51465ca0497"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "refines pqnphtwxrwvpztny",
+]
+
+[[entry]]
+id = "340aa5ea3c19bc49753ed16d74b811c92adc89eba5211dee491566cd4e3c079b"
+prev = [
+    "36371a6e74f117a1e246670d1fe326a26a089a502ab2223a25381ca56d3468a8",
+]
+version = "e77db0d2e59717c2deb442ad72bf77aad2f60c6d49184fa8158ef51465ca0497"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"

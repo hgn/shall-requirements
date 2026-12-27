@@ -1,0 +1,12 @@
+id = "ysmzkmxjwnjhmxyr"
+status = "active"
+group = ["log"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "prev is the list of the IDs of the preceding entries. It is empty in the first entry, names two different entries in a merge, and one otherwise."
+
+[[link]]
+type = "refines"
+target = "sqjhygyjzytrwxpr"

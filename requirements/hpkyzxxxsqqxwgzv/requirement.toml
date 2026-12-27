@@ -1,0 +1,16 @@
+id = "hpkyzxxxsqqxwgzv"
+status = "active"
+group = ["commands", "general"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "Where an anchor is allowed, an ID without a version means the current version."
+
+[[link]]
+type = "refines"
+target = "sgkwkpnswxnkyzsw"
+
+[[link]]
+type = "refines"
+target = "zqjntttkygpwjnhs"

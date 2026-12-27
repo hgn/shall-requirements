@@ -1,0 +1,20 @@
+id = "vsjwkmmtxthjymxx"
+status = "active"
+group = ["exchange", "merge"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "The decision of a conflict is a log entry with two predecessors: the head of the current branch first, the head of the other side second. The log keeps the entries of both sides."
+
+[[link]]
+type = "refines"
+target = "jzzhmhrtqkjrswwt"
+
+[[link]]
+type = "refines"
+target = "vnmvyqrqthyxnvnz"
+
+[[link]]
+type = "refines"
+target = "ysmzkmxjwnjhmxyr"

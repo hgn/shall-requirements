@@ -1,0 +1,32 @@
+id = "sqhmrtjjszsnzjgs"
+status = "active"
+group = ["integrity", "checks"]
+labels = ["check", "llr"]
+rationale = ""
+
+[content]
+text = "The error format is reported if a file is not valid TOML, has an unknown or missing key, a wrong type or a string that is not normalized, or if a file is there that is not needed."
+
+[[link]]
+type = "refines"
+target = "hvpnvhnyzsyvnkwn"
+
+[[link]]
+type = "refines"
+target = "jmnxkjzjjjgmhxtw"
+
+[[link]]
+type = "refines"
+target = "kknnxhswsqxzgqjz"
+
+[[link]]
+type = "refines"
+target = "mnsjyshrxrvwtrxg"
+
+[[link]]
+type = "refines"
+target = "pxvmjxzhmskxhpxm"
+
+[[link]]
+type = "refines"
+target = "xggnxvtgnwmtntzg"

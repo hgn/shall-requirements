@@ -1,0 +1,12 @@
+id = "vnmvyqrqthyxnvnz"
+status = "active"
+group = ["exchange"]
+labels = ["adr"]
+rationale = "The result would be a requirement that nobody has seen. The case is rare, so the effort is small."
+
+[content]
+text = "If two copies changed the same requirement, shall asks for a decision and never mixes the changes on its own."
+
+[[link]]
+type = "refines"
+target = "vpwnvmvshshxtrmn"

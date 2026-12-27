@@ -1,0 +1,38 @@
+id = "zpjywrjzpzrpwsvh"
+status = "active"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = ""
+
+[content]
+text = "The JSON output of shall remote follows the attached schema."
+
+[[content.attachment]]
+name = "remote"
+type = "application/json"
+hash = "4365d9dd17f6b0e8f2e60f6f8c75734baeb265a3a93e2d2f377f8bf9f111ad19"
+description = "JSON Schema (draft 2020-12). References to common.json mean the schema with the shared definitions."
+
+[[link]]
+type = "depends-on"
+target = "mghmqtgrypmwhqwt"
+
+[[link]]
+type = "refines"
+target = "hmmpnxmrgpwgqszm"
+
+[[link]]
+type = "refines"
+target = "jswwpvgytvryghjj"
+
+[[link]]
+type = "refines"
+target = "mrsgjtnjjnvjmgvg"
+
+[[link]]
+type = "refines"
+target = "rgvmtqrkjwgwnvhw"
+
+[[link]]
+type = "refines"
+target = "wtystjpmywvkyqhk"

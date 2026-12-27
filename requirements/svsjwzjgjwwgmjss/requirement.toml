@@ -1,0 +1,12 @@
+id = "svsjwzjgjwwgmjss"
+status = "active"
+group = ["integrity", "recovery"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "In a valid repository without uncommitted changes, shall recover changes nothing and succeeds."
+
+[[link]]
+type = "refines"
+target = "jknjqqqhpvhvvnyw"

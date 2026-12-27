@@ -1,0 +1,12 @@
+id = "grkmnnqnjwrnmmpy"
+status = "active"
+group = ["commands", "prime"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall prime names the commands to start with, to find, to change and to exchange requirements."
+
+[[link]]
+type = "refines"
+target = "xyjwpwgmshkvmgrt"

@@ -1,0 +1,12 @@
+id = "ryqzvnrzjqsnjshj"
+status = "active"
+group = ["scope"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall runs on Linux. Other systems are not required."
+
+[[link]]
+type = "refines"
+target = "qjvrmhjkxzxghkmg"

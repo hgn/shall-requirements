@@ -1,0 +1,16 @@
+id = "gxmrmvgjqvrgqspy"
+status = "active"
+group = ["integrity", "recovery"]
+labels = ["git", "llr", "safety"]
+rationale = "Older copies otherwise do not protect files that were added to the standard later, such as terms. A hook that someone extended must not be lost."
+
+[content]
+text = "Every write command renews a Git hook that shall installed earlier if it is out of date. shall only does this if the file is byte for byte the same as a hook that an earlier version of the program installed. All other hooks stay unchanged."
+
+[[link]]
+type = "refines"
+target = "vpsvrnkznzystgxr"
+
+[[link]]
+type = "refines"
+target = "vvmtmygnmxvgpqnq"

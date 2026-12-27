@@ -1,0 +1,12 @@
+id = "hgmmktpswkpvvthk"
+status = "active"
+group = ["fields"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "status is one of draft, active, rejected and retired."
+
+[[link]]
+type = "refines"
+target = "ywktvtmqjrkvjxmj"

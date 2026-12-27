@@ -1,0 +1,16 @@
+id = "yznnkxttmhsmwqrs"
+status = "active"
+group = ["integrity", "recovery"]
+labels = ["cli", "llr", "safety"]
+rationale = "An old program must not take back the work of a newer one."
+
+[content]
+text = "shall recover skips earlier commits with an unknown spec-version. If the current commit has one, the command fails."
+
+[[link]]
+type = "refines"
+target = "grsngpmnmktsqstg"
+
+[[link]]
+type = "refines"
+target = "jknjqqqhpvhvvnyw"

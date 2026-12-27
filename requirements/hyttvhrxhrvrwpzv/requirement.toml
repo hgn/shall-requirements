@@ -1,0 +1,16 @@
+id = "hyttvhrxhrvrwpzv"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall modify <id> <field option>... -m <message> changes one or more fields of a requirement."
+
+[[link]]
+type = "refines"
+target = "jzzhmhrtqkjrswwt"
+
+[[link]]
+type = "refines"
+target = "mswgsjkygspnkmvw"

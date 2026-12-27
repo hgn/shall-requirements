@@ -1,0 +1,20 @@
+id = "wnjmrwjhjvgtzmjk"
+status = "active"
+group = ["integrity", "checks"]
+labels = ["check", "llr"]
+rationale = ""
+
+[content]
+text = "The notice remote-rewritten is reported if shall sync finds that the newest commit of a partner does not descend from the recorded one."
+
+[[link]]
+type = "refines"
+target = "hvpnvhnyzsyvnkwn"
+
+[[link]]
+type = "refines"
+target = "nzwwxskzvzzqvwjz"
+
+[[link]]
+type = "refines"
+target = "pqnphtwxrwvpztny"

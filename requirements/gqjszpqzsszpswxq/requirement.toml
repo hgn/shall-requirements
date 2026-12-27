@@ -1,0 +1,16 @@
+id = "gqjszpqzsszpswxq"
+status = "active"
+group = ["exchange", "conflicts"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "Other write commands do not wait while shall sync waits for an answer. If one of them changes a requirement in conflict, the decisions do not count and shall sync fails."
+
+[[link]]
+type = "refines"
+target = "kmyktspqtzhghjhr"
+
+[[link]]
+type = "refines"
+target = "pswqwyyhyyntthys"

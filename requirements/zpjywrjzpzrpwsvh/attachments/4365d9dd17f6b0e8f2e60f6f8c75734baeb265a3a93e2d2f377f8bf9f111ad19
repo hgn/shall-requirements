@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Output of shall remote --json",
+  "type": "object",
+  "properties": {
+    "remotes": {
+      "type": "array",
+      "items": {
+        "$ref": "common.json#/$defs/remote"
+      }
+    },
+    "commit": {
+      "anyOf": [
+        {
+          "$ref": "common.json#/$defs/commit"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "notices": {
+      "$ref": "common.json#/$defs/findings"
+    },
+    "errors": {
+      "$ref": "common.json#/$defs/findings"
+    },
+    "sync-needed": {
+      "$ref": "common.json#/$defs/sync-needed"
+    }
+  },
+  "required": [
+    "remotes"
+  ]
+}

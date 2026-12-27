@@ -1,0 +1,12 @@
+id = "sgkwkpnswxnkyzsw"
+status = "active"
+group = ["identity"]
+labels = ["format", "llr"]
+rationale = "Other systems store anchors to notice when a requirement has changed."
+
+[content]
+text = "An anchor has the form <id>:<version> and means exactly this content. An ID alone means the current state of the requirement."
+
+[[link]]
+type = "refines"
+target = "qmtwtzrjyrnwvpnp"

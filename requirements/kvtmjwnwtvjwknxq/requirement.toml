@@ -1,0 +1,16 @@
+id = "kvtmjwnwtvjwknxq"
+status = "active"
+group = ["terms"]
+labels = ["format", "llr"]
+rationale = "The entry contains the complete state after the change. IDs and predecessors are not needed, since no anchor refers to a term."
+
+[content]
+text = "An entry in the log of a term has the keys date, author, message, term, status and description, and, only if they are not empty, agent and abbreviation. Any other key is an error. date, author, agent and message have the same form and origin as in the log of a requirement."
+
+[[link]]
+type = "refines"
+target = "jzzhmhrtqkjrswwt"
+
+[[link]]
+type = "refines"
+target = "sttgjpxpxrstmyzh"

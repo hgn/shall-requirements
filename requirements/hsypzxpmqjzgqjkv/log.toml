@@ -1,0 +1,42 @@
+[[entry]]
+id = "e47683305a6641904f830886993d2484d4a0a2278d4e118024216cfbc5f75b2d"
+prev = []
+version = "82f52ad3c2d1d2b2eabe3009d78c3d32e45b1f7000967d402d98803b316ca5e2"
+date = 2026-12-26T14:19:41Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the specification"
+
+[entry.set]
+status = "draft"
+group = ["commands", "prime"]
+labels = ["cli", "llr"]
+rationale = "It takes up part of the context in every session."
+
+[[entry]]
+id = "8bbd5d69cd93085542d8f8e2fd3f7f365274d7d369ce396c512f864303723bad"
+prev = [
+    "e47683305a6641904f830886993d2484d4a0a2278d4e118024216cfbc5f75b2d",
+]
+version = "82f52ad3c2d1d2b2eabe3009d78c3d32e45b1f7000967d402d98803b316ca5e2"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "refines xyjwpwgmshkvmgrt",
+]
+
+[[entry]]
+id = "fd6d840d7146a08eb6161bda234714637d7a44853c337b1b18c301182ca0eb01"
+prev = [
+    "8bbd5d69cd93085542d8f8e2fd3f7f365274d7d369ce396c512f864303723bad",
+]
+version = "82f52ad3c2d1d2b2eabe3009d78c3d32e45b1f7000967d402d98803b316ca5e2"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"

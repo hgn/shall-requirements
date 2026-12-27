@@ -1,0 +1,12 @@
+id = "vttzzxqpkgvypyqh"
+status = "active"
+group = ["commands", "prime"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "Outside of a Shall repository, shall prime prints only the part that does not depend on it, says so, and succeeds."
+
+[[link]]
+type = "refines"
+target = "xyjwpwgmshkvmgrt"

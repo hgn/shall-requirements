@@ -1,0 +1,42 @@
+[[entry]]
+id = "1a2145c9920f278452988aa74d86390178825a3300ca24f97524f4f2c116c0df"
+prev = []
+version = "ffe566ee1ac20ad892c779fd77fe325d1ee10c99070ad0529266447583bea98a"
+date = 2026-12-27T16:38:44Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "conflicts contains requirements with an ID, which terms do not have"
+
+[entry.set]
+status = "active"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = ""
+
+[[entry]]
+id = "77ca38734c73c9bddff6ef4a6a98c154a9497a7e3f9321d1a209f49f4663fd0a"
+prev = [
+    "1a2145c9920f278452988aa74d86390178825a3300ca24f97524f4f2c116c0df",
+]
+version = "ffe566ee1ac20ad892c779fd77fe325d1ee10c99070ad0529266447583bea98a"
+date = 2026-12-27T16:38:45Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines tygqhgxqnmzhsjjv",
+]
+
+[[entry]]
+id = "d5c92b630ffeef2715a091d3d494e3811fb3ea30e80d81ff179a1417d043a990"
+prev = [
+    "77ca38734c73c9bddff6ef4a6a98c154a9497a7e3f9321d1a209f49f4663fd0a",
+]
+version = "ffe566ee1ac20ad892c779fd77fe325d1ee10c99070ad0529266447583bea98a"
+date = 2026-12-27T16:38:45Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines pvwnwpxngpvksqnr",
+]

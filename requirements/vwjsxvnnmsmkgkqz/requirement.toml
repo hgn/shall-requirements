@@ -1,0 +1,20 @@
+id = "vwjsxvnnmsmkgkqz"
+status = "active"
+group = ["scope"]
+labels = ["adr", "git"]
+rationale = "History, distribution and hosting exist already. Rejected: a server or a database of our own."
+
+[content]
+text = "A Shall repository is a Git repository, and shall uses Git to store, exchange and compare states."
+
+[[link]]
+type = "refines"
+target = "jzzhmhrtqkjrswwt"
+
+[[link]]
+type = "refines"
+target = "vpwnvmvshshxtrmn"
+
+[[link]]
+type = "refines"
+target = "ynpqjvsmjkjsynzr"

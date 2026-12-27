@@ -1,0 +1,28 @@
+[[entry]]
+id = "62f1156716fd491b2f323908aacf5705d609b8da56c38ed2b185db1c6f6cdde3"
+prev = []
+version = "960209383d4ca13990a945df7a7a4301327f937ee1b3f8c3f6fa1ebc7e66b4bb"
+date = 2026-12-26T13:29:55Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the principles in the README"
+
+[entry.set]
+status = "draft"
+group = ["integrity"]
+labels = ["hlr"]
+rationale = "Agents and other tools need a basis they can rely on."
+
+[[entry]]
+id = "6dc6894928e053958a071f7ec65d0b1e30b32c8a8c07be27ac53f412c742acbd"
+prev = [
+    "62f1156716fd491b2f323908aacf5705d609b8da56c38ed2b185db1c6f6cdde3",
+]
+version = "960209383d4ca13990a945df7a7a4301327f937ee1b3f8c3f6fa1ebc7e66b4bb"
+date = 2026-12-26T14:14:16Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26"
+
+[entry.set]
+status = "active"

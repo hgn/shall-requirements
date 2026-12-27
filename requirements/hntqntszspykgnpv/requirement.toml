@@ -1,0 +1,12 @@
+id = "hntqntszspykgnpv"
+status = "active"
+group = ["links"]
+labels = ["check", "llr"]
+rationale = ""
+
+[content]
+text = "For cycles, the links of all types count together."
+
+[[link]]
+type = "refines"
+target = "srktqxxjtqprqzmg"

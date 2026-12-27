@@ -1,0 +1,78 @@
+[[entry]]
+id = "e833a381bbdfb2dd5463b87b49c11c9d617b40ffbca17fed070efb996758b987"
+prev = []
+version = "152dd4c1e8e9f09fcde92953a04f81abd83bda619e7f30ed01b4a3ea9df33a0a"
+date = 2026-12-26T14:36:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Gap found when comparing the requirements with the specification"
+
+[entry.set]
+status = "draft"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = ""
+
+[[entry]]
+id = "a5fe1cfdc8ee048b0c6eb3fb3b60d60fd40df460dfd1852eabca320d44febde1"
+prev = [
+    "e833a381bbdfb2dd5463b87b49c11c9d617b40ffbca17fed070efb996758b987",
+]
+version = "152dd4c1e8e9f09fcde92953a04f81abd83bda619e7f30ed01b4a3ea9df33a0a"
+date = 2026-12-26T14:37:00Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with what it makes concrete"
+link-add = [
+    "refines mjvytzrrqtvxsqhp",
+]
+
+[[entry]]
+id = "491bf269ef9a72ffdeb57b48fcc6dee3ce91020c84c2078ce493b34c915439e9"
+prev = [
+    "a5fe1cfdc8ee048b0c6eb3fb3b60d60fd40df460dfd1852eabca320d44febde1",
+]
+version = "152dd4c1e8e9f09fcde92953a04f81abd83bda619e7f30ed01b4a3ea9df33a0a"
+date = 2026-12-26T14:38:17Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen approved the additions from the comparison with the specification"
+
+[entry.set]
+status = "active"
+
+[[entry]]
+id = "9cdf30a95376ede3afc51882c3296be62764be6ef514d1359dfdf405140ddc43"
+prev = [
+    "491bf269ef9a72ffdeb57b48fcc6dee3ce91020c84c2078ce493b34c915439e9",
+]
+version = "fe4773a6833cf93c27e4b6cd263b490c12717cc94a9f2f083690a27348080103"
+date = 2026-12-27T16:04:50Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "A hash alone does not tell whether it is a snapshot or a commit"
+
+[[entry]]
+id = "ced1aa9dc531cd7b19838e44e5cae0a63869388f806cd5ea346fd3d2a5ecea62"
+prev = [
+    "9cdf30a95376ede3afc51882c3296be62764be6ef514d1359dfdf405140ddc43",
+]
+version = "fe4773a6833cf93c27e4b6cd263b490c12717cc94a9f2f083690a27348080103"
+date = 2026-12-27T16:04:51Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Applies the decision to the JSON output"
+link-add = [
+    "refines yprmyrmnvvsgntqw",
+]
+
+[[entry]]
+id = "e72248cbb5e6d3679c4ca09015792f166d78cef394fb1f1325287a879c6be9fd"
+prev = [
+    "ced1aa9dc531cd7b19838e44e5cae0a63869388f806cd5ea346fd3d2a5ecea62",
+]
+version = "7016e931e0038b890e57a90d0ea75465066b85c95a4041f503aee99408b613e4"
+date = 2026-12-27T16:16:19Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Branches can be compared now, and null has to stay unambiguous"

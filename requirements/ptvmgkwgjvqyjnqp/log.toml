@@ -1,0 +1,39 @@
+[[entry]]
+id = "30094cb5b77b81378ec853eb6073603403c094d618e69df07bb84db08b4e59ab"
+prev = []
+version = "32a35a8a9d3052d01c2cf42a3ef5a732dbdbd1c1ef4e8acb82b8f4cbcdef70d9"
+date = 2026-12-27T16:16:19Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "It was not defined which branches count"
+
+[entry.set]
+status = "active"
+group = ["commands", "general"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[[entry]]
+id = "5ec1cb8a7cdd8e0fa6b51220823cc371679df358533039d2e3e387ca53b17e06"
+prev = [
+    "30094cb5b77b81378ec853eb6073603403c094d618e69df07bb84db08b4e59ab",
+]
+version = "32a35a8a9d3052d01c2cf42a3ef5a732dbdbd1c1ef4e8acb82b8f4cbcdef70d9"
+date = 2026-12-27T16:16:19Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines yprmyrmnvvsgntqw",
+]
+
+[[entry]]
+id = "339749ca0e76542d5b38778d2df7d9dfd6d0a2742243fc374ec900cd321f04df"
+prev = [
+    "5ec1cb8a7cdd8e0fa6b51220823cc371679df358533039d2e3e387ca53b17e06",
+]
+version = "3007bd4267695387b04379479bd7ad4f42ae8ef72953e8c6e7fe4251444ac7fc"
+date = 2026-12-27T17:00:25Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "It was not possible to choose the branch of the origin if both exist"

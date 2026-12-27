@@ -1,0 +1,16 @@
+id = "nywhqnyqhsjsyhmt"
+status = "active"
+group = ["interface", "text"]
+labels = ["llr"]
+rationale = ""
+
+[content]
+text = "The form of text output is not specified, except where a requirement says so."
+
+[[link]]
+type = "refines"
+target = "pxwqhryxrnzvnsgv"
+
+[[link]]
+type = "refines"
+target = "stnxnwqpmpnqykjv"

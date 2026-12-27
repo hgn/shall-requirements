@@ -1,0 +1,12 @@
+id = "xhxnnmhwhmhmpthj"
+status = "active"
+group = ["terms"]
+labels = ["check", "json", "llr"]
+rationale = ""
+
+[content]
+text = "A finding about terms names them in the key terms, a list sorted in ascending order. ids is then empty, unless requirements are concerned too."
+
+[[link]]
+type = "refines"
+target = "sgpwzvkvqxqqqggj"

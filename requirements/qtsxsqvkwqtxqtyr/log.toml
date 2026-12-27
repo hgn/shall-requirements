@@ -1,0 +1,42 @@
+[[entry]]
+id = "3aac075ff2bd4c41b914b435444785afd47fac3aae02407b07a7ee4dfa9e31e0"
+prev = []
+version = "2a8288cbda11c780e9df716b80b8c1f4a7fd938860edeece6cc115e3e23c124e"
+date = 2026-12-27T16:38:47Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen: how does an AI learn that there is a glossary?"
+
+[entry.set]
+status = "active"
+group = ["commands", "prime"]
+labels = ["cli", "llr"]
+rationale = "An agent only knows about the glossary if it is told."
+
+[[entry]]
+id = "3e60429f7a17f4fa6f764651dbeca198eba4dc0da81470ad460dc575ba8c36fc"
+prev = [
+    "3aac075ff2bd4c41b914b435444785afd47fac3aae02407b07a7ee4dfa9e31e0",
+]
+version = "2a8288cbda11c780e9df716b80b8c1f4a7fd938860edeece6cc115e3e23c124e"
+date = 2026-12-27T16:38:47Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines nnrvskjzyqrkpzmr",
+]
+
+[[entry]]
+id = "002ccc912da0490ed6fc7433f713888ac264463b5f2a9267b8b93ab60f8843e6"
+prev = [
+    "3e60429f7a17f4fa6f764651dbeca198eba4dc0da81470ad460dc575ba8c36fc",
+]
+version = "2a8288cbda11c780e9df716b80b8c1f4a7fd938860edeece6cc115e3e23c124e"
+date = 2026-12-27T16:38:47Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines xyjwpwgmshkvmgrt",
+]

@@ -1,0 +1,26 @@
+id = "trvxjpmywzkytzkq"
+status = "active"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = ""
+
+[content]
+text = "The JSON output of shall snapshot new follows the attached schema."
+
+[[content.attachment]]
+name = "snapshot-new"
+type = "application/json"
+hash = "1985662c56369d6dc5bfc9622e379e170e577c07551c8255fc1c592677768ff4"
+description = "JSON Schema (draft 2020-12). References to common.json mean the schema with the shared definitions."
+
+[[link]]
+type = "depends-on"
+target = "mghmqtgrypmwhqwt"
+
+[[link]]
+type = "refines"
+target = "hmmpnxmrgpwgqszm"
+
+[[link]]
+type = "refines"
+target = "zgjjqqnxypkxtgzn"

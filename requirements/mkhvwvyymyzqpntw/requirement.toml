@@ -1,0 +1,12 @@
+id = "mkhvwvyymyzqpntw"
+status = "active"
+group = ["commands", "terms"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall term add <term> --description <text> [--abbreviation <text>] -m <message> adds a term. It fails if the term is already active."
+
+[[link]]
+type = "refines"
+target = "nnrvskjzyqrkpzmr"

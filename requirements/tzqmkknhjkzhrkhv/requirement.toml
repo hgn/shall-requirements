@@ -1,0 +1,16 @@
+id = "tzqmkknhjkzhrkhv"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall snapshot new fails if a snapshot with this name exists."
+
+[[link]]
+type = "refines"
+target = "pkzpythjqgwktzrv"
+
+[[link]]
+type = "refines"
+target = "zgjjqqnxypkxtgzn"

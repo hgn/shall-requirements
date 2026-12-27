@@ -1,0 +1,2 @@
+[content]
+text = "When the logs of a term are merged, the entries that both logs have in common at the beginning come first, then the remaining ones of the current branch, then the remaining ones of the other side. The decision of a conflict is one further entry at the end."

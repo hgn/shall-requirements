@@ -1,0 +1,12 @@
+id = "qqxgvqvmngtspmrw"
+status = "active"
+group = ["exchange", "merge"]
+labels = ["llr"]
+rationale = ""
+
+[content]
+text = "If both sides declared the same field or partner differently in any other way, the merge fails and names the declaration."
+
+[[link]]
+type = "refines"
+target = "vnmvyqrqthyxnvnz"

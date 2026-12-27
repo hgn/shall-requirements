@@ -1,0 +1,68 @@
+[[entry]]
+id = "a75c9284abed4ee1fa48df8893f511e839a8454cc01a248034c6641779f6404e"
+prev = []
+version = "0aecce87bbeec47185d072699248f03c5e70a814c96a3e68b371c3750f701667"
+date = 2026-12-26T14:19:23Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the specification"
+
+[entry.set]
+status = "draft"
+group = ["integrity", "history"]
+labels = ["check", "llr"]
+rationale = ""
+
+[[entry]]
+id = "27441aea1f17c7a81db381e4c86e68341cf8cc056bcf4d45408ae3efac35dc21"
+prev = [
+    "a75c9284abed4ee1fa48df8893f511e839a8454cc01a248034c6641779f6404e",
+]
+version = "0aecce87bbeec47185d072699248f03c5e70a814c96a3e68b371c3750f701667"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "refines hvpnvhnyzsyvnkwn",
+    "refines mtxmnwqpnpjjnsmv",
+]
+
+[[entry]]
+id = "b61c72919cdb08984844b36d6c2e6f0313f9f302fe6dec5c6a5180b4555704e4"
+prev = [
+    "27441aea1f17c7a81db381e4c86e68341cf8cc056bcf4d45408ae3efac35dc21",
+]
+version = "0aecce87bbeec47185d072699248f03c5e70a814c96a3e68b371c3750f701667"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"
+
+[[entry]]
+id = "de83069f268f637299b686b53a428b34f0e0ae6929ef6b5df306e6a72a5386dd"
+prev = [
+    "b61c72919cdb08984844b36d6c2e6f0313f9f302fe6dec5c6a5180b4555704e4",
+]
+version = "6511ab4b721ff49c82bf570cbcc09d9e947893001c464323508566fb6074b8f0"
+date = 2026-12-27T15:51:04Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "It contradicted the rule that a cause is reported once"
+
+[entry.set]
+rationale = "If the current commit is not sound for another reason, that error is reported already. A second finding would only follow from it."
+
+[[entry]]
+id = "781d6f7ff67f3a67e118fb2ace1cc10d1c14748747cc1c8c16f4d4262a8a2680"
+prev = [
+    "de83069f268f637299b686b53a428b34f0e0ae6929ef6b5df306e6a72a5386dd",
+]
+version = "7c6251d7db4ef55b2f1e2009c7ecf80baccc8f9ba8344dd82dd561ad0ae2837b"
+date = 2026-12-27T16:38:51Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "A term must not disappear without notice either"

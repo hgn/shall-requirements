@@ -1,0 +1,16 @@
+id = "qjqhjyzkxtpnjhrw"
+status = "active"
+group = ["integrity", "checks"]
+labels = ["check", "llr"]
+rationale = ""
+
+[content]
+text = "The error index is reported if shall.index names a requirement that does not exist, lacks one, names a different head, or does not have the required form."
+
+[[link]]
+type = "refines"
+target = "hvpnvhnyzsyvnkwn"
+
+[[link]]
+type = "refines"
+target = "nvjhqkmtmzswrqnp"

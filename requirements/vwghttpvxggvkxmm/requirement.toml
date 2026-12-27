@@ -1,0 +1,12 @@
+id = "vwghttpvxggvkxmm"
+status = "active"
+group = ["fields"]
+labels = ["adr"]
+rationale = "A title repeats the text in short and starts to contradict it at some point."
+
+[content]
+text = "A requirement has no title. Its text states what is required, and the rationale says why."
+
+[[link]]
+type = "refines"
+target = "qjvrmhjkxzxghkmg"

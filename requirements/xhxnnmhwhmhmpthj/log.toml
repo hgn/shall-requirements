@@ -1,0 +1,28 @@
+[[entry]]
+id = "abbd6895967c311f253ca17936d411654723080c08ee44231a166284e27eb6b3"
+prev = []
+version = "7ee35acd437bc42d69e094b13d8f4c1c0db04dbbc0058e1288cde94b7cd501c5"
+date = 2026-12-27T16:38:02Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "A term has no ID that could be named"
+
+[entry.set]
+status = "active"
+group = ["terms"]
+labels = ["check", "json", "llr"]
+rationale = ""
+
+[[entry]]
+id = "d603355645f5e4a1323e855730e45008cd357d65a308a30aa95947e70e359bdd"
+prev = [
+    "abbd6895967c311f253ca17936d411654723080c08ee44231a166284e27eb6b3",
+]
+version = "7ee35acd437bc42d69e094b13d8f4c1c0db04dbbc0058e1288cde94b7cd501c5"
+date = 2026-12-27T16:38:02Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines sgpwzvkvqxqqqggj",
+]

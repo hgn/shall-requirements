@@ -1,0 +1,12 @@
+id = "vpsvrnkznzystgxr"
+status = "active"
+group = ["integrity", "recovery"]
+labels = ["git", "llr", "safety"]
+rationale = "Git can bypass hooks. They only help against mistakes. As a submodule, the requirements are only read, and they are changed in their own repository."
+
+[content]
+text = "shall init and shall clone install Git hooks that reject commits and merges made without shall if they change Shall files. Existing hooks are kept. In a Git submodule no hooks are installed."
+
+[[link]]
+type = "refines"
+target = "hrqntysgmvpqmjwt"

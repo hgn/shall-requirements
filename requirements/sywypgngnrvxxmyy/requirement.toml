@@ -1,0 +1,16 @@
+id = "sywypgngnrvxxmyy"
+status = "active"
+group = ["scope"]
+labels = ["cli", "llr"]
+rationale = "It can be installed by copying it."
+
+[content]
+text = "shall is a single executable file and needs no other program than Git."
+
+[[link]]
+type = "refines"
+target = "nzhhzhtxrvsghmgk"
+
+[[link]]
+type = "refines"
+target = "zqjntttkygpwjnhs"

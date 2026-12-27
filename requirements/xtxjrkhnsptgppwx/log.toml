@@ -1,0 +1,120 @@
+[[entry]]
+id = "3cade72d3933007928f325e14887d5142a71d08a1e8ca1ce3d2bab4c0cd71e2c"
+prev = []
+version = "68848095753c52225d9b44e334117445d795977a95585576e1d5f9a25d5a9587"
+date = 2026-12-26T14:19:18Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the specification"
+
+[entry.set]
+status = "draft"
+group = ["snapshots"]
+labels = ["format", "llr"]
+rationale = ""
+
+[[entry]]
+id = "b56b3aefb8d7eaa22720bb6b4dc19b5faa244f63e6bd6875afc84e519ed72d1f"
+prev = [
+    "3cade72d3933007928f325e14887d5142a71d08a1e8ca1ce3d2bab4c0cd71e2c",
+]
+version = "68848095753c52225d9b44e334117445d795977a95585576e1d5f9a25d5a9587"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "refines kjqksvhxqrjkrqqj",
+    "refines tzwqgvkngjpkyhvk",
+]
+
+[[entry]]
+id = "a177b34d75f5a038ce6774a9393d218908b3d3ff1e6ddfb6e90e45faa88c69a2"
+prev = [
+    "b56b3aefb8d7eaa22720bb6b4dc19b5faa244f63e6bd6875afc84e519ed72d1f",
+]
+version = "28e9cd8ea901da1c4c173b3120f64db4ac58adab1fb6cc5914f52b17aa789de4"
+date = 2026-12-26T14:20:04Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Exact form to check an implementation against"
+
+[[entry]]
+id = "81770aeb726c49b6ee2d0fef4798e2c626050913efefe5bf4864db816ab0c1d8"
+prev = [
+    "a177b34d75f5a038ce6774a9393d218908b3d3ff1e6ddfb6e90e45faa88c69a2",
+]
+version = "2d074613562187c6b7b20818185f43dc7e64da74a10344f7b466402b96b68c6e"
+date = 2026-12-26T14:20:05Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Exact form to check an implementation against"
+
+[[entry]]
+id = "e2be6251d61cc6d1c2f67565a1538eac98bd0fb56024c8372b417f400868c3eb"
+prev = [
+    "81770aeb726c49b6ee2d0fef4798e2c626050913efefe5bf4864db816ab0c1d8",
+]
+version = "7de85521aad9c1cc8b3ff7f375ec67abc993ffc95f73a72ff955409967632d33"
+date = 2026-12-26T14:20:05Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Exact form to check an implementation against"
+
+[[entry]]
+id = "5a05d1b7d5a353eb31d9442815d082717f715aaa4e89a7b3b784ab04cfa4b8bf"
+prev = [
+    "e2be6251d61cc6d1c2f67565a1538eac98bd0fb56024c8372b417f400868c3eb",
+]
+version = "4c983c20b6d6e471ea81cbe24ebcd37898f06c4a943fb69e601279f7dac7b82e"
+date = 2026-12-26T14:20:05Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Exact form to check an implementation against"
+
+[[entry]]
+id = "39ed880c98aec7b8ea664467d6d496c949305f5b2a86b0d20ccf20385eef995e"
+prev = [
+    "5a05d1b7d5a353eb31d9442815d082717f715aaa4e89a7b3b784ab04cfa4b8bf",
+]
+version = "4c983c20b6d6e471ea81cbe24ebcd37898f06c4a943fb69e601279f7dac7b82e"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"
+
+[[entry]]
+id = "25e9441a30a1cbca31c90848f2105a5fdf8189cde4bb49326ccd9e37780c776a"
+prev = [
+    "39ed880c98aec7b8ea664467d6d496c949305f5b2a86b0d20ccf20385eef995e",
+]
+version = "dedb3e60f9ba5071da6457f62923b72f2644849bc89978f2797a622f6bc91ff6"
+date = 2026-12-27T17:16:21Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "IDs have the new form"
+
+[[entry]]
+id = "067de69747671b01d7cc894eed6ca80099baf8da0282bcb03caafdaac5b65d1d"
+prev = [
+    "25e9441a30a1cbca31c90848f2105a5fdf8189cde4bb49326ccd9e37780c776a",
+]
+version = "96b7ab987d53f8a4e836cbe78a2642584817068f9c268327a277dbeb41c5f890"
+date = 2026-12-27T17:16:21Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "IDs have the new form"
+
+[[entry]]
+id = "b638e41caaf5b250144085246787ce4fc0e0eebf17955664fb9e02a817e8746f"
+prev = [
+    "067de69747671b01d7cc894eed6ca80099baf8da0282bcb03caafdaac5b65d1d",
+]
+version = "f45b569625ba5f443f0f405c34c9b3e523059a1330a9c107954420e12c8c7c1a"
+date = 2026-12-27T17:16:22Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "IDs have the new form"

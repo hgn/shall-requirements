@@ -1,0 +1,67 @@
+[[entry]]
+id = "24d2feac2bf23a719649bf8c2b8bae10973b746c9479668088b4550992e5bc3c"
+prev = []
+version = "c42c8da53c2c381652faa3e95560f323a820114a14256c2a8db171c9fe0339fc"
+date = 2026-12-27T16:04:47Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Replaces the order in which an argument was tried as several kinds"
+
+[entry.set]
+status = "active"
+group = ["commands", "compare"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[[entry]]
+id = "613ae08281917fdfcf03272c426ac84d9e94fcbdc592b40725c7a99286793336"
+prev = [
+    "24d2feac2bf23a719649bf8c2b8bae10973b746c9479668088b4550992e5bc3c",
+]
+version = "c42c8da53c2c381652faa3e95560f323a820114a14256c2a8db171c9fe0339fc"
+date = 2026-12-27T16:04:48Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines yprmyrmnvvsgntqw",
+]
+
+[[entry]]
+id = "8da0c1ac3b12f7a1990090bb812669f7d95345e078f7e9ff628561758a8d7f47"
+prev = [
+    "613ae08281917fdfcf03272c426ac84d9e94fcbdc592b40725c7a99286793336",
+]
+version = "c42c8da53c2c381652faa3e95560f323a820114a14256c2a8db171c9fe0339fc"
+date = 2026-12-27T16:04:48Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines rgvqsnyjjmptkvxh",
+]
+
+[[entry]]
+id = "e9da4b167e0c01527b9f0e36f780b06219abb65688c5e393a28ee24343850692"
+prev = [
+    "8da0c1ac3b12f7a1990090bb812669f7d95345e078f7e9ff628561758a8d7f47",
+]
+version = "c42c8da53c2c381652faa3e95560f323a820114a14256c2a8db171c9fe0339fc"
+date = 2026-12-27T16:04:48Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The order of attempts is not needed any more"
+link-add = [
+    "replaces rzzknqspkjhtsspt",
+]
+
+[[entry]]
+id = "a83415863882c48bb2e570a2da7b1a5e2558fed8824510479e140a13526bbd19"
+prev = [
+    "e9da4b167e0c01527b9f0e36f780b06219abb65688c5e393a28ee24343850692",
+]
+version = "76c7a8c8222bcb1e2f19f8750f08e6821389330a9901519c7878c5e8890a4163"
+date = 2026-12-27T16:16:20Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "It was not clear whether an ID is enough"

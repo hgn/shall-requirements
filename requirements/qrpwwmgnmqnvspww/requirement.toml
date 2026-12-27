@@ -1,0 +1,12 @@
+id = "qrpwwmgnmqnvspww"
+status = "active"
+group = ["snapshots"]
+labels = ["llr"]
+rationale = ""
+
+[content]
+text = "With a snapshot, groups, labels, custom fields and their defaults, and the commits of partners follow the configuration in the snapshot."
+
+[[link]]
+type = "refines"
+target = "gpkyztrxxrksmzwq"

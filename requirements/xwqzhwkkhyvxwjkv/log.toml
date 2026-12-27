@@ -1,0 +1,42 @@
+[[entry]]
+id = "4529eca67c5e49c355579b3e479019dd06f544c38ddc2e842a0604842a9325ff"
+prev = []
+version = "aefc1d388b72a7adffbb1f1b7c7ee088dfde1a3a21027677ec798e3e593c24e6"
+date = 2026-12-27T16:37:55Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen: it cannot be recognized anyway"
+
+[entry.set]
+status = "active"
+group = ["terms"]
+labels = ["adr"]
+rationale = "A search would miss inflected forms and find other uses of the word, so its result would be misleading."
+
+[[entry]]
+id = "e99291eaa2728379eb2ea73086af96f13595d8cacb4b5234fbeecdf26ebdf506"
+prev = [
+    "4529eca67c5e49c355579b3e479019dd06f544c38ddc2e842a0604842a9325ff",
+]
+version = "aefc1d388b72a7adffbb1f1b7c7ee088dfde1a3a21027677ec798e3e593c24e6"
+date = 2026-12-27T16:37:55Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines xpznkmsnhmqjvnjx",
+]
+
+[[entry]]
+id = "646242f4205c85683778d3830df708cdac2c88f652f2375b096bded47fc071fb"
+prev = [
+    "e99291eaa2728379eb2ea73086af96f13595d8cacb4b5234fbeecdf26ebdf506",
+]
+version = "aefc1d388b72a7adffbb1f1b7c7ee088dfde1a3a21027677ec798e3e593c24e6"
+date = 2026-12-27T16:37:55Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines wzzjhzntsqgqqwrp",
+]

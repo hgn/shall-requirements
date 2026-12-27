@@ -1,0 +1,64 @@
+[[entry]]
+id = "224999e3828f4001372b9a713dec3a8e752a438fd0fdf66b8185d292e4526ce8"
+prev = []
+version = "06e881f54ca94ceef448d3e3f496a238c2335cfbb93bc929236c471c60f6a3e1"
+date = 2026-12-26T14:36:56Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Gap found when comparing the requirements with the specification"
+
+[entry.set]
+status = "draft"
+group = ["commands", "write"]
+labels = ["cli", "llr"]
+rationale = "Other requirements use this term."
+
+[[entry]]
+id = "8a1a757f50cb2562f75316718c5068f1a437eef6fb69f02e3a8c3b832b289710"
+prev = [
+    "224999e3828f4001372b9a713dec3a8e752a438fd0fdf66b8185d292e4526ce8",
+]
+version = "06e881f54ca94ceef448d3e3f496a238c2335cfbb93bc929236c471c60f6a3e1"
+date = 2026-12-26T14:37:00Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with what it makes concrete"
+link-add = [
+    "refines hrqntysgmvpqmjwt",
+]
+
+[[entry]]
+id = "fcd934089a387e4c0542596cc78f430c6684396b41266619350ebb53514e777c"
+prev = [
+    "8a1a757f50cb2562f75316718c5068f1a437eef6fb69f02e3a8c3b832b289710",
+]
+version = "06e881f54ca94ceef448d3e3f496a238c2335cfbb93bc929236c471c60f6a3e1"
+date = 2026-12-26T14:38:17Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen approved the additions from the comparison with the specification"
+
+[entry.set]
+status = "active"
+
+[[entry]]
+id = "7c7a1fcc98a1887b60df992755b5be7dda9cdd05514685054053ccdf080254b3"
+prev = [
+    "fcd934089a387e4c0542596cc78f430c6684396b41266619350ebb53514e777c",
+]
+version = "80ead8fc446d5c313b86588f7cc8b5db0e74fc26d364661b35bd8b527df1b86e"
+date = 2026-12-26T17:48:07Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Question 12 of the first implementation: listing branches has to work in an invalid repository"
+
+[[entry]]
+id = "edbc22745fa081e879eca5157f9c02816eeaeba022f27a995d619bbd6e68857b"
+prev = [
+    "7c7a1fcc98a1887b60df992755b5be7dda9cdd05514685054053ccdf080254b3",
+]
+version = "2b9b92045784cbcbe2be1e85026bfb1d3182aefb5cdb93f58499969fedc112d5"
+date = 2026-12-27T16:38:49Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The commands for terms change files too"

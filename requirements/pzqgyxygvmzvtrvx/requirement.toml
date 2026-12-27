@@ -1,0 +1,12 @@
+id = "pzqgyxygvmzvtrvx"
+status = "active"
+group = ["commands", "prime"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall prime says what to do about attachments, affected requirements and conflicts."
+
+[[link]]
+type = "refines"
+target = "xyjwpwgmshkvmgrt"

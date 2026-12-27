@@ -1,0 +1,12 @@
+id = "ktzgsqqwmgqgjrqr"
+status = "active"
+group = ["commands", "prime"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall prime explains every status, every type of link, the fields, versions, anchors and snapshots."
+
+[[link]]
+type = "refines"
+target = "xyjwpwgmshkvmgrt"

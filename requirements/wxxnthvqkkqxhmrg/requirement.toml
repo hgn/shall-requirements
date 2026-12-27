@@ -1,0 +1,12 @@
+id = "wxxnthvqkkqxhmrg"
+status = "active"
+group = ["exchange", "sync"]
+labels = ["cli", "llr"]
+rationale = "Agents read often, and the reminder would cost context every time."
+
+[content]
+text = "Commands that only read do not output the reminder, with shall check as the only exception."
+
+[[link]]
+type = "refines"
+target = "xsyxyyvppgqvptzm"

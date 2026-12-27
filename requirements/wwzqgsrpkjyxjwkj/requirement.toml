@@ -1,0 +1,12 @@
+id = "wwzqgsrpkjyxjwkj"
+status = "active"
+group = ["identity"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "The table content contains the key text, a string that is not empty. It can also contain formal, formal-language, attachment and those custom fields that are declared as content. Any other key is an error."
+
+[[link]]
+type = "refines"
+target = "kknnxhswsqxzgqjz"

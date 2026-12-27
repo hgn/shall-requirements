@@ -1,0 +1,12 @@
+id = "qgqsrhjssxnrjhkz"
+status = "active"
+group = ["exchange", "merge"]
+labels = ["git", "llr"]
+rationale = ""
+
+[content]
+text = "Files that are not Shall files are merged by Git. If they conflict, shall sync fails and names them."
+
+[[link]]
+type = "refines"
+target = "vwjsxvnnmsmkgkqz"

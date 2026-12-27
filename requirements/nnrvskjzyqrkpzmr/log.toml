@@ -1,0 +1,28 @@
+[[entry]]
+id = "ca0ae38e74abc20baf88cf9da4d5e4fca104a49c8458a161c6417dd5a0c2310f"
+prev = []
+version = "4964e216a1e803f7a8131e61dd35b05af22cb77bcdc8db001ad967fa202367dd"
+date = 2026-12-27T16:37:53Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen: terms, abbreviations and keywords should be defined in one place"
+
+[entry.set]
+status = "active"
+group = ["terms"]
+labels = ["hlr"]
+rationale = "The same word otherwise means different things to different readers, and an AI agent picks a meaning without saying so."
+
+[[entry]]
+id = "5ad00657517ec9eac5f15cbc19364224eb4fd649428b110b878b024f605b6eba"
+prev = [
+    "ca0ae38e74abc20baf88cf9da4d5e4fca104a49c8458a161c6417dd5a0c2310f",
+]
+version = "4964e216a1e803f7a8131e61dd35b05af22cb77bcdc8db001ad967fa202367dd"
+date = 2026-12-27T16:37:53Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines qjvrmhjkxzxghkmg",
+]

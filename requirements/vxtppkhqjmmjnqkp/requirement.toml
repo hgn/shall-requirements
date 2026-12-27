@@ -1,0 +1,24 @@
+id = "vxtppkhqjmmjnqkp"
+status = "active"
+group = ["integrity", "checks"]
+labels = ["check", "llr"]
+rationale = ""
+
+[content]
+text = "The error log-structure is reported if the entries of a log are not connected as required."
+
+[[link]]
+type = "refines"
+target = "gqgjqvjgvyjzkgzt"
+
+[[link]]
+type = "refines"
+target = "hvpnvhnyzsyvnkwn"
+
+[[link]]
+type = "refines"
+target = "qvvpzgptzkpjzyys"
+
+[[link]]
+type = "refines"
+target = "ysmzkmxjwnjhmxyr"

@@ -1,0 +1,12 @@
+id = "sttgjpxpxrstmyzh"
+status = "active"
+group = ["terms"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "The file of a term contains the keys term, status and description, optionally abbreviation, and its log as tables with the heading [[entry]]. Any other key is an error."
+
+[[link]]
+type = "refines"
+target = "jyqswvxkwzssqsmm"

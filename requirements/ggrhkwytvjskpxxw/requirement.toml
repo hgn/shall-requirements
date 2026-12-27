@@ -1,0 +1,16 @@
+id = "ggrhkwytvjskpxxw"
+status = "active"
+group = ["integrity", "checks"]
+labels = ["check", "llr"]
+rationale = ""
+
+[content]
+text = "A violation of the format that has no code of its own is reported as format, for example an ID that differs from the name of the directory, a list that is not sorted, a name of an attachment that is used twice, or a declared group without its parent."
+
+[[link]]
+type = "refines"
+target = "sqhmrtjjszsnzjgs"
+
+[[link]]
+type = "refines"
+target = "wnkhxztgnhrqrswt"

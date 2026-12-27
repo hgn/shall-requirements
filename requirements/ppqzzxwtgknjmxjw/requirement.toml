@@ -1,0 +1,12 @@
+id = "ppqzzxwtgknjmxjw"
+status = "active"
+group = ["config"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "shall.toml contains spec-version, groups, labels, field and remote, and nothing else. Only spec-version is required."
+
+[[link]]
+type = "refines"
+target = "qjmzhkvvkgjrqpxg"

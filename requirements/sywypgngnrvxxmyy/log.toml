@@ -1,0 +1,43 @@
+[[entry]]
+id = "1f2b869238536c100fd800a1ae496800ec2b91888338b46b40b8568b6c15cc91"
+prev = []
+version = "2d71bece4992fda5f67bc11ce70d8381bed5780fd2b3125f53eea713318a4da3"
+date = 2026-12-26T14:37:00Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Proposal: not settled anywhere so far"
+
+[entry.set]
+status = "draft"
+group = ["scope"]
+labels = ["cli", "llr"]
+rationale = "It can be installed by copying it."
+
+[[entry]]
+id = "8310c1720a976b887e9b1e4519268f8a2c098590c8f1b34a4943368c90e897cf"
+prev = [
+    "1f2b869238536c100fd800a1ae496800ec2b91888338b46b40b8568b6c15cc91",
+]
+version = "2d71bece4992fda5f67bc11ce70d8381bed5780fd2b3125f53eea713318a4da3"
+date = 2026-12-26T14:37:00Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with what it makes concrete"
+link-add = [
+    "refines nzhhzhtxrvsghmgk",
+    "refines zqjntttkygpwjnhs",
+]
+
+[[entry]]
+id = "57283e41408b654681e6b8ff7f88488a6aac86e6a80d48d5936900f5af36fe90"
+prev = [
+    "8310c1720a976b887e9b1e4519268f8a2c098590c8f1b34a4943368c90e897cf",
+]
+version = "2d71bece4992fda5f67bc11ce70d8381bed5780fd2b3125f53eea713318a4da3"
+date = 2026-12-26T14:38:16Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen agreed: shall has to be easy to install, one file and Git are enough"
+
+[entry.set]
+status = "active"

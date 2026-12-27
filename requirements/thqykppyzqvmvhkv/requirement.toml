@@ -1,0 +1,12 @@
+id = "thqykppyzqvmvhkv"
+status = "active"
+group = ["exchange", "sync"]
+labels = ["cli", "git", "llr"]
+rationale = ""
+
+[content]
+text = "shall sync fails if no branch is checked out."
+
+[[link]]
+type = "refines"
+target = "kvhhmtngxnrqhvgn"

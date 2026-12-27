@@ -1,0 +1,8 @@
+[content]
+text = "The attached schema contains the definitions that the schemas of all commands share. They refer to it as common.json."
+
+[[content.attachment]]
+name = "common"
+type = "application/json"
+hash = "2648871dd52070e67c34e4d1ac1cff6ac5a308df4c5db4f6a031269c8936f84e"
+description = "JSON Schema (draft 2020-12) with the shared definitions."

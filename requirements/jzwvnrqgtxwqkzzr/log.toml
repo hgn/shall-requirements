@@ -1,0 +1,28 @@
+[[entry]]
+id = "37eac45cc46347ee63b743efed9739c063c330ce8445e2bc8cccaa1fa4252548"
+prev = []
+version = "e6a861b0d870985d02ba5fe4e34e93108bb07b8dd7fc11d676a4e23d18974d7d"
+date = 2026-12-27T16:37:57Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Limits given by Hagen, with one for abbreviations"
+
+[entry.set]
+status = "active"
+group = ["terms"]
+labels = ["format", "llr"]
+rationale = "Whoever needs more room is about to write a requirement."
+
+[[entry]]
+id = "a53cb43fdda540763efa926957cd6182c9404f09a606b4c45a4a974e117708fb"
+prev = [
+    "37eac45cc46347ee63b743efed9739c063c330ce8445e2bc8cccaa1fa4252548",
+]
+version = "e6a861b0d870985d02ba5fe4e34e93108bb07b8dd7fc11d676a4e23d18974d7d"
+date = 2026-12-27T16:37:57Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines sttgjpxpxrstmyzh",
+]

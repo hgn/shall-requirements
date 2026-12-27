@@ -1,0 +1,12 @@
+id = "qqqtnwttmyntxnvq"
+status = "active"
+group = ["exchange", "sync"]
+labels = ["cli", "llr"]
+rationale = "On a new branch, the commits that it shares with another one have been sent already."
+
+[content]
+text = "The reminder counts as not sent only commits that are in no branch of the origin, as far as they were fetched last."
+
+[[link]]
+type = "refines"
+target = "xsyxyyvppgqvptzm"

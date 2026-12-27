@@ -1,0 +1,28 @@
+[[entry]]
+id = "0df2fa241211b86e239822a392ba85e8e73ddc23e16113b8fa7e248ffaddca0a"
+prev = []
+version = "81ae0f543190ee3b673fc66cd45c80e7f4f8cc375d7b8786e3ebf77951f68652"
+date = 2026-12-26T13:29:56Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the principles in the README"
+
+[entry.set]
+status = "draft"
+group = ["links"]
+labels = ["hlr"]
+rationale = "Requirements that silently no longer fit together are worse than none."
+
+[[entry]]
+id = "f2c65fb470228f00d12f8727af41d40fb58f1a1dd97b18f2577957459d9de242"
+prev = [
+    "0df2fa241211b86e239822a392ba85e8e73ddc23e16113b8fa7e248ffaddca0a",
+]
+version = "81ae0f543190ee3b673fc66cd45c80e7f4f8cc375d7b8786e3ebf77951f68652"
+date = 2026-12-26T14:14:17Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26"
+
+[entry.set]
+status = "active"

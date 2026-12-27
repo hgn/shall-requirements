@@ -1,0 +1,12 @@
+id = "kvkkwvkwzsnqhvkp"
+status = "active"
+group = ["commands", "prime"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall prime prints plain text. Together with --json it fails."
+
+[[link]]
+type = "refines"
+target = "xyjwpwgmshkvmgrt"

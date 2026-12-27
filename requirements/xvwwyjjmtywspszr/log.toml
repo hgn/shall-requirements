@@ -1,0 +1,28 @@
+[[entry]]
+id = "d00138b3877b44d8b8e7ac8506fa13f4658fadfbff3e68cfb006236ff66e1a8e"
+prev = []
+version = "8d89471a479da6d9450db44252e92a86165ac3e921c0c0d2e7e503c0c41d9014"
+date = 2026-12-26T17:48:03Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Question 8 of the first implementation: the name was not defined anywhere"
+
+[entry.set]
+status = "active"
+group = ["integrity", "recovery"]
+labels = ["git", "llr"]
+rationale = "Different implementations then work in the same copy. Otherwise the hook of one would reject the commits of the other."
+
+[[entry]]
+id = "86902454a594dca713241c91bbe68380343ba49cf52a21eebc7305b74a36aedb"
+prev = [
+    "d00138b3877b44d8b8e7ac8506fa13f4658fadfbff3e68cfb006236ff66e1a8e",
+]
+version = "8d89471a479da6d9450db44252e92a86165ac3e921c0c0d2e7e503c0c41d9014"
+date = 2026-12-26T17:48:03Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The rule makes this requirement concrete"
+link-add = [
+    "refines vpsvrnkznzystgxr",
+]

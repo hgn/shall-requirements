@@ -1,0 +1,16 @@
+id = "tzmjsqxtkhwqmnwm"
+status = "active"
+group = ["log"]
+labels = ["llr"]
+rationale = ""
+
+[content]
+text = "After a merge the order of log entries can differ between copies. No result except the order of the entries themselves depends on it."
+
+[[link]]
+type = "refines"
+target = "hpqvnzwzjvqvxkst"
+
+[[link]]
+type = "refines"
+target = "vpwnvmvshshxtrmn"

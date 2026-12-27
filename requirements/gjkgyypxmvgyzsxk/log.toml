@@ -1,0 +1,43 @@
+[[entry]]
+id = "ce262625f1fa18846615334fff0da6a26b8afb9d2dc4da83d98cd2c5ef2c40ea"
+prev = []
+version = "619ed683574c89ec3da7af2d1c6f6d7117f281081d5ba62a92a765ce3f05dee2"
+date = 2026-12-26T14:37:00Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Proposal: not settled anywhere so far"
+
+[entry.set]
+status = "draft"
+group = ["scope"]
+labels = ["cli", "llr"]
+rationale = "Agents call shall very often. shall check --history is not included, since it reads the whole history."
+
+[[entry]]
+id = "372f59f38795c745228349d824fe08d7ddbf742305038e5dda62cbde16a6fe35"
+prev = [
+    "ce262625f1fa18846615334fff0da6a26b8afb9d2dc4da83d98cd2c5ef2c40ea",
+]
+version = "619ed683574c89ec3da7af2d1c6f6d7117f281081d5ba62a92a765ce3f05dee2"
+date = 2026-12-26T14:37:00Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with what it makes concrete"
+link-add = [
+    "refines pjtnzhhzznkvsmwq",
+    "refines zqjntttkygpwjnhs",
+]
+
+[[entry]]
+id = "28721bb871d30ee561dfbf402758f3d201a8cb7253b91871b055816cff129915"
+prev = [
+    "372f59f38795c745228349d824fe08d7ddbf742305038e5dda62cbde16a6fe35",
+]
+version = "619ed683574c89ec3da7af2d1c6f6d7117f281081d5ba62a92a765ce3f05dee2"
+date = 2026-12-26T14:38:17Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen agreed: one second is the limit, the pilot needs 0.1 to 0.2"
+
+[entry.set]
+status = "active"

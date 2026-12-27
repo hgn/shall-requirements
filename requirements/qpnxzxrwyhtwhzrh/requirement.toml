@@ -1,0 +1,16 @@
+id = "qpnxzxrwyhtwhzrh"
+status = "active"
+group = ["commands", "terms"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall term modify and shall term remove fail if the term does not exist or is removed."
+
+[[link]]
+type = "refines"
+target = "nyqzvnqwrhpntptv"
+
+[[link]]
+type = "refines"
+target = "rnjhyggkrkhkswnj"

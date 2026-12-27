@@ -1,0 +1,8 @@
+id = "qjvrmhjkxzxghkmg"
+status = "active"
+group = ["scope"]
+labels = ["hlr"]
+rationale = "A system that is too specific excludes uses that nobody thought of."
+
+[content]
+text = "Shall only fixes what is needed to identify, connect and trace requirements. Everything else is up to the project."

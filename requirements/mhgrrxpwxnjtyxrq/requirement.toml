@@ -1,0 +1,16 @@
+id = "mhgrrxpwxnjtyxrq"
+status = "active"
+group = ["integrity", "recovery"]
+labels = ["cli", "llr", "safety"]
+rationale = ""
+
+[content]
+text = "shall recover fails if there are uncommitted changes, unless --discard allows it to throw them away."
+
+[[link]]
+type = "refines"
+target = "jknjqqqhpvhvvnyw"
+
+[[link]]
+type = "refines"
+target = "vvmtmygnmxvgpqnq"

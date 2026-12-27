@@ -1,0 +1,16 @@
+id = "nhtgmvjqpthnwzxv"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "Without --type, the type of an attachment follows from the extension of the file: png image/png, jpg and jpeg image/jpeg, gif image/gif, webp image/webp, svg image/svg+xml, pdf application/pdf, txt text/plain, md text/markdown, csv text/csv, html text/html, json application/json, mp4 video/mp4, webm video/webm, mp3 audio/mpeg, wav audio/wav, xml application/xml, zip application/zip. For any other extension the command fails."
+
+[[link]]
+type = "refines"
+target = "hsrtwsshnvqkskrn"
+
+[[link]]
+type = "refines"
+target = "qmnrxykqtnvtnrkp"

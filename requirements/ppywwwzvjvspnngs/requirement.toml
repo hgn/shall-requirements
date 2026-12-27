@@ -1,0 +1,16 @@
+id = "ppywwwzvjvspnngs"
+status = "active"
+group = ["terms"]
+labels = ["check", "llr"]
+rationale = ""
+
+[content]
+text = "The last entry in the log of a term agrees with the state of the term. Otherwise the error log-replay is reported."
+
+[[link]]
+type = "refines"
+target = "kvtmjwnwtvjwknxq"
+
+[[link]]
+type = "refines"
+target = "pqnphtwxrwvpztny"

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Output of shall snapshot new --json",
+  "type": "object",
+  "properties": {
+    "commit": {
+      "$ref": "common.json#/$defs/commit"
+    },
+    "snapshot": {
+      "$ref": "common.json#/$defs/snapshot"
+    },
+    "notices": {
+      "$ref": "common.json#/$defs/findings"
+    },
+    "errors": {
+      "$ref": "common.json#/$defs/findings"
+    },
+    "sync-needed": {
+      "$ref": "common.json#/$defs/sync-needed"
+    }
+  },
+  "required": [
+    "commit",
+    "snapshot"
+  ]
+}

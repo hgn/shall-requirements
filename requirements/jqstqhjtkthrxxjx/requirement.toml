@@ -1,0 +1,20 @@
+id = "jqstqhjtkthrxxjx"
+status = "active"
+group = ["integrity", "checks"]
+labels = ["check", "llr"]
+rationale = ""
+
+[content]
+text = "The error link-cycle is reported if links form a cycle."
+
+[[link]]
+type = "refines"
+target = "hntqntszspykgnpv"
+
+[[link]]
+type = "refines"
+target = "hvpnvhnyzsyvnkwn"
+
+[[link]]
+type = "refines"
+target = "srktqxxjtqprqzmg"

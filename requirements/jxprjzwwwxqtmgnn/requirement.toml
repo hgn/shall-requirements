@@ -1,0 +1,16 @@
+id = "jxprjzwwwxqtmgnn"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "Taking a snapshot of a state that has not changed since the last one is allowed."
+
+[[link]]
+type = "refines"
+target = "yttwxzttvytnsqsx"
+
+[[link]]
+type = "refines"
+target = "zgjjqqnxypkxtgzn"

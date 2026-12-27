@@ -1,0 +1,12 @@
+id = "grqrjkhmjxmxswxg"
+status = "active"
+group = ["fields"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall new writes every declared custom field that is not retired explicitly, with its default if no value is given."
+
+[[link]]
+type = "refines"
+target = "mpnsyzkthwpmtjwy"

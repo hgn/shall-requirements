@@ -1,0 +1,70 @@
+[[entry]]
+id = "dd111b174844d5753545169ed758f61ebb9929e8e875eebf0c7474c388292959"
+prev = []
+version = "b6db6c5406121ef3a5b51505a918cbf49cdcc983f853031143d557f5b24f90eb"
+date = 2026-12-26T14:10:28Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the specification, sections 1 to 3"
+
+[entry.set]
+status = "draft"
+group = ["identity"]
+labels = ["llr"]
+rationale = "It ends with the status rejected or retired. Whoever refers to it can still look it up."
+
+[[entry]]
+id = "c6ea1239f6d01d20a700f624686da86844888cf76fad0677c6db814242c2e51e"
+prev = [
+    "dd111b174844d5753545169ed758f61ebb9929e8e875eebf0c7474c388292959",
+]
+version = "b6db6c5406121ef3a5b51505a918cbf49cdcc983f853031143d557f5b24f90eb"
+date = 2026-12-26T14:10:28Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes it concrete"
+link-add = [
+    "refines jzzhmhrtqkjrswwt",
+]
+
+[[entry]]
+id = "66f74fc2b35713cff212ebb299fb8fa851a88c27184dc049c4bc68614079723d"
+prev = [
+    "c6ea1239f6d01d20a700f624686da86844888cf76fad0677c6db814242c2e51e",
+]
+version = "b6db6c5406121ef3a5b51505a918cbf49cdcc983f853031143d557f5b24f90eb"
+date = 2026-12-26T14:10:28Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes it concrete"
+link-add = [
+    "refines qyqjmrjkkgpkzjzn",
+]
+
+[[entry]]
+id = "9da442e9cbb0d22e1694ac280fb031c5e38610a53c177fdd5b45d80119e13ab9"
+prev = [
+    "66f74fc2b35713cff212ebb299fb8fa851a88c27184dc049c4bc68614079723d",
+]
+version = "b6db6c5406121ef3a5b51505a918cbf49cdcc983f853031143d557f5b24f90eb"
+date = 2026-12-26T14:14:14Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26"
+
+[entry.set]
+status = "active"
+
+[[entry]]
+id = "deffbf844b140d20bcbb91131858e2201b6656945c5112bbbd7b1c56c6bc8a90"
+prev = [
+    "9da442e9cbb0d22e1694ac280fb031c5e38610a53c177fdd5b45d80119e13ab9",
+]
+version = "b6db6c5406121ef3a5b51505a918cbf49cdcc983f853031143d557f5b24f90eb"
+date = 2026-12-26T14:20:05Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Sort the requirement into the extended groups and labels"
+
+[entry.set]
+labels = ["llr", "safety"]

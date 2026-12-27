@@ -1,0 +1,42 @@
+[[entry]]
+id = "b808be027975a4efc91d76c166ca861fd937ccb6943111b6f4b4f84f3024757c"
+prev = []
+version = "bfc0b26eb0b5aa9483b84dd3cd96301777ef9c39bf6e86c82a75d69c4f8f49c0"
+date = 2026-12-26T14:37:00Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Proposal: not settled anywhere so far"
+
+[entry.set]
+status = "draft"
+group = ["scope"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[[entry]]
+id = "4fa0c0a36f97d48a4decd0933f268436fc9fec16de5073726066476e98a214ba"
+prev = [
+    "b808be027975a4efc91d76c166ca861fd937ccb6943111b6f4b4f84f3024757c",
+]
+version = "bfc0b26eb0b5aa9483b84dd3cd96301777ef9c39bf6e86c82a75d69c4f8f49c0"
+date = 2026-12-26T14:37:00Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with what it makes concrete"
+link-add = [
+    "refines qjvrmhjkxzxghkmg",
+]
+
+[[entry]]
+id = "5484eff0653f5d12435ed811e8d2569e30dc76ec6f85079b683922100c222cfa"
+prev = [
+    "4fa0c0a36f97d48a4decd0933f268436fc9fec16de5073726066476e98a214ba",
+]
+version = "bfc0b26eb0b5aa9483b84dd3cd96301777ef9c39bf6e86c82a75d69c4f8f49c0"
+date = 2026-12-26T14:38:17Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen agreed: Linux is enough for now"
+
+[entry.set]
+status = "active"

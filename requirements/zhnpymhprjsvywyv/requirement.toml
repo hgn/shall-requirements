@@ -1,0 +1,16 @@
+id = "zhnpymhprjsvywyv"
+status = "active"
+group = ["integrity", "checks"]
+labels = ["check", "llr"]
+rationale = ""
+
+[content]
+text = "The error attachment-hash is reported if the hash of a file in attachments does not match its name."
+
+[[link]]
+type = "refines"
+target = "hvpnvhnyzsyvnkwn"
+
+[[link]]
+type = "refines"
+target = "zxgkqqmzwpzwxvmg"

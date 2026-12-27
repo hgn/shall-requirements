@@ -1,0 +1,16 @@
+id = "zrgtxjpnkwqjhtmp"
+status = "active"
+group = ["interface", "json"]
+labels = ["cli", "json", "llr"]
+rationale = "Image data in Base64 fills the context of an agent without showing it the image."
+
+[content]
+text = "If the requirement that shall show outputs has attachments, there is a notice view-attachments. It asks to look at them before working with the requirement, and names each one with a command that writes it to a file, without --json."
+
+[[link]]
+type = "refines"
+target = "pjtnzhhzznkvsmwq"
+
+[[link]]
+type = "refines"
+target = "wkpythxvvhqwrkng"

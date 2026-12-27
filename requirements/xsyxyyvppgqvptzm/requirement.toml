@@ -1,0 +1,16 @@
+id = "xsyxyyvppgqvptzm"
+status = "active"
+group = ["exchange", "sync"]
+labels = ["cli", "llr"]
+rationale = "Nothing is exchanged automatically, so nobody should forget it."
+
+[content]
+text = "Every write command and shall check say how many commits have not been sent to the origin and how many fetched ones have not been merged, and name shall sync. They do not use the network for this."
+
+[[link]]
+type = "refines"
+target = "grppgmpyxrjqxvhp"
+
+[[link]]
+type = "refines"
+target = "rptsqqgjqzxmkqsx"

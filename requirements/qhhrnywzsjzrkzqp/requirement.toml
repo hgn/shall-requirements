@@ -1,0 +1,12 @@
+id = "qhhrnywzsjzrkzqp"
+status = "active"
+group = ["exchange", "conflicts"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "The files of a Shall repository never contain conflict markers."
+
+[[link]]
+type = "refines"
+target = "wntwqhrvhsvnywhs"

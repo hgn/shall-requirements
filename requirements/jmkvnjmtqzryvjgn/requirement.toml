@@ -1,0 +1,16 @@
+id = "jmkvnjmtqzryvjgn"
+status = "active"
+group = ["integrity", "recovery"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "For shall recover, remote-missing does not count as an error."
+
+[[link]]
+type = "refines"
+target = "jknjqqqhpvhvvnyw"
+
+[[link]]
+type = "refines"
+target = "pqnsqsxsxsknpjsh"

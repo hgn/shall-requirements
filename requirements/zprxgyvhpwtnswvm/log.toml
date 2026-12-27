@@ -1,0 +1,53 @@
+[[entry]]
+id = "b6d72406ac05ef2c1089007d0a6a7104fc9554e65a78d5ebaa77d99f73060c99"
+prev = []
+version = "4c045f0ac01068b413718596207a7a5993bb6556b1404ee0ccfdbb01e460d3fb"
+date = 2026-12-26T14:19:36Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the specification"
+
+[entry.set]
+status = "draft"
+group = ["commands", "filter"]
+labels = ["cli", "llr"]
+rationale = "Whoever writes a filter does not have to check whether a key exists."
+
+[[entry]]
+id = "7152bd4e59e6bd0ad124f326acf74dbe8368cd001a3001ea2f6348196a3a6b2f"
+prev = [
+    "b6d72406ac05ef2c1089007d0a6a7104fc9554e65a78d5ebaa77d99f73060c99",
+]
+version = "4c045f0ac01068b413718596207a7a5993bb6556b1404ee0ccfdbb01e460d3fb"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "refines mvkqssjhszypxxwh",
+]
+
+[[entry]]
+id = "1f3cb979e45b4e05e85ffec0536e90973a1ba44a6e5505073c2961bc89e1d2ba"
+prev = [
+    "7152bd4e59e6bd0ad124f326acf74dbe8368cd001a3001ea2f6348196a3a6b2f",
+]
+version = "4c045f0ac01068b413718596207a7a5993bb6556b1404ee0ccfdbb01e460d3fb"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"
+
+[[entry]]
+id = "fe1e86c8d670a70b6e526717f6ba09a43b946db942538c2cd3fd3643aaeeff32"
+prev = [
+    "1f3cb979e45b4e05e85ffec0536e90973a1ba44a6e5505073c2961bc89e1d2ba",
+]
+version = "b14de2b5b4cde49183eea126edd95941e25851c23a6a18bb69387fe64b6aaeb5"
+date = 2026-12-26T17:48:04Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Question 4 of the first implementation: retired custom fields contradicted the rule that all keys exist"

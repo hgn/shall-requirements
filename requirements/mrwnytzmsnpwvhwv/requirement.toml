@@ -1,0 +1,16 @@
+id = "mrwnytzmsnpwvhwv"
+status = "active"
+group = ["integrity", "checks"]
+labels = ["check", "llr"]
+rationale = ""
+
+[content]
+text = "The error attachment-missing is reported if the file of an attachment does not exist."
+
+[[link]]
+type = "refines"
+target = "hvpnvhnyzsyvnkwn"
+
+[[link]]
+type = "refines"
+target = "pxvmjxzhmskxhpxm"

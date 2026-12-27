@@ -1,0 +1,12 @@
+id = "hgkjzkmgjxzjwmhw"
+status = "active"
+group = ["terms"]
+labels = ["adr"]
+rationale = "They only explain. The glossary grows over time, and the log of a term shows its earlier descriptions."
+
+[content]
+text = "Terms are not part of snapshots, have no version and cannot be the target of a link or an anchor. shall diff and shall outdated do not consider them."
+
+[[link]]
+type = "refines"
+target = "xpznkmsnhmqjvnjx"

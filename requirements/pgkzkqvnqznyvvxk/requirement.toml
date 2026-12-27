@@ -1,0 +1,12 @@
+id = "pgkzkqvnqznyvvxk"
+status = "active"
+group = ["snapshots"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "meta.toml has the keys id, name, date, author, refs and config, and optionally description and agent, both not empty. Any other key is an error."
+
+[[link]]
+type = "refines"
+target = "tyhxmwspwzwyjzmm"

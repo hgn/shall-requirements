@@ -1,0 +1,16 @@
+id = "pypvwmnsnxjnmjsz"
+status = "active"
+group = ["commands", "prime"]
+labels = ["cli", "llr"]
+rationale = "What is in force is a decision people are responsible for."
+
+[content]
+text = "shall prime tells agents to set a requirement to active, rejected or retired only if a person decided so."
+
+[[link]]
+type = "refines"
+target = "xyjwpwgmshkvmgrt"
+
+[[link]]
+type = "refines"
+target = "ywktvtmqjrkvjxmj"

@@ -1,0 +1,12 @@
+id = "jwmtjqvzwnmkrxxj"
+status = "active"
+group = ["integrity", "history"]
+labels = ["check", "llr"]
+rationale = "shall clone and shall sync depend on this comparison. It has to stay usable when the history grows."
+
+[content]
+text = "In a repository with 1000 commits and 1000 requirements, shall check --history takes less than 10 seconds on a common computer."
+
+[[link]]
+type = "refines"
+target = "mtxmnwqpnpjjnsmv"

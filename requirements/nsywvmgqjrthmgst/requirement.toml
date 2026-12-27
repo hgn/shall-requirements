@@ -1,0 +1,12 @@
+id = "nsywvmgqjrthmgst"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "The option -m is required for new, modify, link, unlink, attach, detach, term add, term modify, term remove and plumbing apply."
+
+[[link]]
+type = "refines"
+target = "jzzhmhrtqkjrswwt"

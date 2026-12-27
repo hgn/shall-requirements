@@ -1,0 +1,16 @@
+id = "jptthpmkgztpvgjq"
+status = "active"
+group = ["exchange", "sync"]
+labels = ["cli", "llr", "safety"]
+rationale = ""
+
+[content]
+text = "shall clone fails if the directory exists and is not empty."
+
+[[link]]
+type = "refines"
+target = "thtttvzwnwkrqqkp"
+
+[[link]]
+type = "refines"
+target = "vvmtmygnmxvgpqnq"

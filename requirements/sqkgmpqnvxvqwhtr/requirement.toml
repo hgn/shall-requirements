@@ -1,0 +1,16 @@
+id = "sqkgmpqnvxvqwhtr"
+status = "active"
+group = ["log"]
+labels = ["llr", "safety"]
+rationale = ""
+
+[content]
+text = "Existing log entries are never changed or removed, new ones are added at the end of the file. The only exception is shall recover."
+
+[[link]]
+type = "refines"
+target = "jzzhmhrtqkjrswwt"
+
+[[link]]
+type = "refines"
+target = "pqnphtwxrwvpztny"

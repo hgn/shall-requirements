@@ -1,0 +1,42 @@
+[[entry]]
+id = "dafd6eadf576c77365964ddee17a5bf98f7c3f675c592a266f56e4764f777615"
+prev = []
+version = "560b402753e6664d5362f539df0080a78bd6b19cc393c3b5b9d1be1a1c1d8979"
+date = 2026-12-27T16:37:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen: an optional abbreviation, such as LHS for Linkes Hauptsystem"
+
+[entry.set]
+status = "active"
+group = ["terms"]
+labels = ["format", "llr"]
+rationale = "Rejected: an entry of its own for every abbreviation, because it would only point to the other one."
+
+[[entry]]
+id = "62e53b55992eec191fd40bb7faaac2aeafc209e1dfd9b20a5acfed67c44ae754"
+prev = [
+    "dafd6eadf576c77365964ddee17a5bf98f7c3f675c592a266f56e4764f777615",
+]
+version = "560b402753e6664d5362f539df0080a78bd6b19cc393c3b5b9d1be1a1c1d8979"
+date = 2026-12-27T16:37:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines wnyhkrhypqrtjwwr",
+]
+
+[[entry]]
+id = "3f02e2eb782993288e151c4d2aeb5cb8ac50791bfa672f251508a6992b4d6078"
+prev = [
+    "62e53b55992eec191fd40bb7faaac2aeafc209e1dfd9b20a5acfed67c44ae754",
+]
+version = "560b402753e6664d5362f539df0080a78bd6b19cc393c3b5b9d1be1a1c1d8979"
+date = 2026-12-27T16:37:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines sttgjpxpxrstmyzh",
+]

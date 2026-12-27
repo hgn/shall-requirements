@@ -1,0 +1,16 @@
+id = "zsmpghmqxttyhkqt"
+status = "active"
+group = ["fields"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "Declaring a custom field that is in use again with the same type, content and default changes nothing. With any other values the command fails."
+
+[[link]]
+type = "refines"
+target = "mpnsyzkthwpmtjwy"
+
+[[link]]
+type = "refines"
+target = "qtgkmxkhhmgtxtrg"

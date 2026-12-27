@@ -1,0 +1,12 @@
+id = "hppsvvpvqwtrpjvr"
+status = "active"
+group = ["exchange", "sync"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "If shall clone is given no directory, it takes the last part of the path in the address, without .git at the end."
+
+[[link]]
+type = "refines"
+target = "thtttvzwnwkrqqkp"

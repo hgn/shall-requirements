@@ -1,0 +1,16 @@
+id = "hrrnpkynwvjjyywt"
+status = "active"
+group = ["fields"]
+labels = ["llr"]
+rationale = "Which way is right depends on the project."
+
+[content]
+text = "Every change from one status to another is allowed."
+
+[[link]]
+type = "refines"
+target = "qjvrmhjkxzxghkmg"
+
+[[link]]
+type = "refines"
+target = "ywktvtmqjrkvjxmj"

@@ -1,0 +1,26 @@
+[content]
+text = "The attached files show a snapshot and the canonical JSON its ID is computed from. The hashes are real."
+
+[[content.attachment]]
+name = "canonical"
+type = "text/plain"
+hash = "9a2ac094205d6defa6e05514b73d345a3026ca22048329f707c1dbbe64123300"
+description = "The canonical JSON that the ID is computed from. The line break at the end is not part of it."
+
+[[content.attachment]]
+name = "config"
+type = "application/toml"
+hash = "5eb0eb30f038dd7232bf725ae51e2841657bbae34afce170404a7334ba48b727"
+description = "The file shall.toml of the snapshot, byte for byte."
+
+[[content.attachment]]
+name = "meta"
+type = "application/toml"
+hash = "5a6622e0baae2104ca46ea9a5eaf8fc674d7ce1127806c80b7b5757236626295"
+description = "The file meta.toml of the snapshot."
+
+[[content.attachment]]
+name = "refs"
+type = "text/plain"
+hash = "97cbd462184f3516d80d67f0574e4d77daae508224c825ffdf5511c846d7366c"
+description = "The file refs.txt of the snapshot, byte for byte."

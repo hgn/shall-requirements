@@ -1,0 +1,16 @@
+id = "wvtvvyvmszkzjsph"
+status = "active"
+group = ["commands", "plumbing"]
+labels = ["adr", "cli"]
+rationale = "Programs and special cases need them, most people never do."
+
+[content]
+text = "Branches, merges and batches are available as shall plumbing, separate from the daily commands."
+
+[[link]]
+type = "refines"
+target = "pjtnzhhzznkvsmwq"
+
+[[link]]
+type = "refines"
+target = "zqjntttkygpwjnhs"

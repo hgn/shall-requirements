@@ -1,0 +1,12 @@
+id = "nsnqwrxyntgrmrkw"
+status = "active"
+group = ["attachments"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "Binding attachments are the list attachment in the table content. Illustrations are the list attachment at the top level of requirement.toml."
+
+[[link]]
+type = "refines"
+target = "vgvrgzrjgkrtwtjm"

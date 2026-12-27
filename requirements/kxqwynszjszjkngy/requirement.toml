@@ -1,0 +1,12 @@
+id = "kxqwynszjszjkngy"
+status = "active"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = ""
+
+[content]
+text = "The JSON output for a requirement names everything that was left out."
+
+[[link]]
+type = "refines"
+target = "stnxnwqpmpnqykjv"

@@ -1,0 +1,16 @@
+id = "nhhnpqkyvttmpsjz"
+status = "active"
+group = ["exchange", "sync"]
+labels = ["cli", "llr", "safety"]
+rationale = ""
+
+[content]
+text = "shall sync fails if the origin has commits but none in common with the current branch."
+
+[[link]]
+type = "refines"
+target = "kvhhmtngxnrqhvgn"
+
+[[link]]
+type = "refines"
+target = "vvmtmygnmxvgpqnq"

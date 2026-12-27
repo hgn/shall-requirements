@@ -1,0 +1,42 @@
+[[entry]]
+id = "cac1512e5a330bb66adff3d7c41eeda53f797ab4b60d7c070d5bbab5c7cc55ce"
+prev = []
+version = "45ade518c6591b6aad4fa48ad9f7dc4dbb816c46294dae45e39eb54dfb0f2a2d"
+date = 2026-12-26T13:29:57Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Decision made while designing the standard"
+
+[entry.set]
+status = "draft"
+group = ["integrity"]
+labels = ["adr"]
+rationale = "The new version is signal enough. Rejected: falling back to draft when the content changes."
+
+[[entry]]
+id = "d37e5ffb6eb16e8fd120dd45c28f89a87f3e1cc7146998b5a65db7cbffb7c661"
+prev = [
+    "cac1512e5a330bb66adff3d7c41eeda53f797ab4b60d7c070d5bbab5c7cc55ce",
+]
+version = "45ade518c6591b6aad4fa48ad9f7dc4dbb816c46294dae45e39eb54dfb0f2a2d"
+date = 2026-12-26T13:29:57Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes the goal concrete"
+link-add = [
+    "refines jzzhmhrtqkjrswwt",
+]
+
+[[entry]]
+id = "36fba868b2f2d1d3c36bbbc46c6e1ec063d310c4cce9a35bb06a6ee1a622caec"
+prev = [
+    "d37e5ffb6eb16e8fd120dd45c28f89a87f3e1cc7146998b5a65db7cbffb7c661",
+]
+version = "45ade518c6591b6aad4fa48ad9f7dc4dbb816c46294dae45e39eb54dfb0f2a2d"
+date = 2026-12-26T14:14:16Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26"
+
+[entry.set]
+status = "active"

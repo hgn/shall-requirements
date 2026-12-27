@@ -1,0 +1,12 @@
+id = "strtpqmtksjmhvgn"
+status = "active"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = "The findings of a check belong to a repository, not to a wrong argument."
+
+[content]
+text = "If a command fails because its input is invalid in any repository, for example an empty text, the JSON object contains only the message. If the input is valid but the resulting repository would have errors, for example a cycle of links or the removal of a group that is in use, it also contains errors."
+
+[[link]]
+type = "refines"
+target = "htrmwhmhkhzyqtsp"

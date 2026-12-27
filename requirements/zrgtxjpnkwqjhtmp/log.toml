@@ -1,0 +1,43 @@
+[[entry]]
+id = "3a8beb2fce15a9f102578896ef4b679e2798162041b69140dc55905921238228"
+prev = []
+version = "27fe6dc1e9d06f58c803d7243dbf1764f706458c0143b0304d84130da8720e86"
+date = 2026-12-26T14:19:54Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the specification"
+
+[entry.set]
+status = "draft"
+group = ["interface", "json"]
+labels = ["cli", "json", "llr"]
+rationale = "Image data in Base64 fills the context of an agent without showing it the image."
+
+[[entry]]
+id = "4595843156436b47b8229f0e10988d2f608cdfc5558bc854b5d01f493bf48fa8"
+prev = [
+    "3a8beb2fce15a9f102578896ef4b679e2798162041b69140dc55905921238228",
+]
+version = "27fe6dc1e9d06f58c803d7243dbf1764f706458c0143b0304d84130da8720e86"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "refines pjtnzhhzznkvsmwq",
+    "refines wkpythxvvhqwrkng",
+]
+
+[[entry]]
+id = "65c08cec82a4e5ee99c20464f0edd6f66e554a7101eb5a53ac589a16be8a038d"
+prev = [
+    "4595843156436b47b8229f0e10988d2f608cdfc5558bc854b5d01f493bf48fa8",
+]
+version = "27fe6dc1e9d06f58c803d7243dbf1764f706458c0143b0304d84130da8720e86"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"

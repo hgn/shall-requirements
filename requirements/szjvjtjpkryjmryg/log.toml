@@ -1,0 +1,56 @@
+[[entry]]
+id = "7c679824e94061f182f252dedd5ca0ca5219e9c216b970e128201841ef0cbfc4"
+prev = []
+version = "3e2b61b7c8f2af00a76e82d577a546d860d8ebfabfbfd6e4d520285b7fea4448"
+date = 2026-12-27T15:55:04Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The first implementation deleted uncommitted changes of a README after a failed merge, and committed files that were only staged"
+
+[entry.set]
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "git", "llr", "safety"]
+rationale = "Whoever edits a README next to the requirements must neither lose this work nor find it in a commit about something else."
+
+[[entry]]
+id = "d0dd9a1eb3d97fb8fbfb08546865d90cc3e994b3f7fdd8b2c77a3f57ae51f12c"
+prev = [
+    "7c679824e94061f182f252dedd5ca0ca5219e9c216b970e128201841ef0cbfc4",
+]
+version = "3e2b61b7c8f2af00a76e82d577a546d860d8ebfabfbfd6e4d520285b7fea4448"
+date = 2026-12-27T15:55:04Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Uncommitted work is work that can be lost"
+link-add = [
+    "refines vvmtmygnmxvgpqnq",
+]
+
+[[entry]]
+id = "8189a75ddd786ec20f31d99dc7075784902ae8e36d4a5ab166010b777ce42a4f"
+prev = [
+    "d0dd9a1eb3d97fb8fbfb08546865d90cc3e994b3f7fdd8b2c77a3f57ae51f12c",
+]
+version = "3e2b61b7c8f2af00a76e82d577a546d860d8ebfabfbfd6e4d520285b7fea4448"
+date = 2026-12-27T15:55:04Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Says what the commit may contain"
+link-add = [
+    "refines kskwvwrstxnztsqs",
+]
+
+[[entry]]
+id = "08bc7891e16e7d18fd9a6f71213843b4a90e31d97479a27786e219dcf2f10a86"
+prev = [
+    "8189a75ddd786ec20f31d99dc7075784902ae8e36d4a5ab166010b777ce42a4f",
+]
+version = "3e2b61b7c8f2af00a76e82d577a546d860d8ebfabfbfd6e4d520285b7fea4448"
+date = 2026-12-27T15:55:04Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Separates merged files from uncommitted ones"
+link-add = [
+    "refines qgqsrhjssxnrjhkz",
+]

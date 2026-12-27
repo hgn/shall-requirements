@@ -1,0 +1,28 @@
+[[entry]]
+id = "a3fe325aed3f4902bf1ca1ee1a7281862ba795743918e9942764d13ff5b0f913"
+prev = []
+version = "1d305bcef9e286e050efa655427ffa4cbff20e223194107794cd0a1d143a9ab2"
+date = 2026-12-26T13:29:56Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the principles in the README"
+
+[entry.set]
+status = "draft"
+group = ["snapshots"]
+labels = ["hlr"]
+rationale = "A delivered product needs the requirements that applied to it."
+
+[[entry]]
+id = "5628906fe3f7d11498a1c2da1518929e2d7df139b0e2ee331db3773cf7a8f093"
+prev = [
+    "a3fe325aed3f4902bf1ca1ee1a7281862ba795743918e9942764d13ff5b0f913",
+]
+version = "1d305bcef9e286e050efa655427ffa4cbff20e223194107794cd0a1d143a9ab2"
+date = 2026-12-26T14:14:18Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26"
+
+[entry.set]
+status = "active"

@@ -1,0 +1,12 @@
+id = "nxqvgzxwysrhkkgx"
+status = "active"
+group = ["exchange", "merge"]
+labels = ["llr"]
+rationale = ""
+
+[content]
+text = "A requirement that was changed on both sides is a conflict, even if the changes concern different fields."
+
+[[link]]
+type = "refines"
+target = "vnmvyqrqthyxnvnz"

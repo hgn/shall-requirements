@@ -1,0 +1,67 @@
+[[entry]]
+id = "c89dc37203ed6e6415fcabf3ac989d6713205c6e343557794ebeeea7e9c01921"
+prev = []
+version = "ef80148510dc7216ff7b22ee25dac1dba912c08b8aabb8cc7a3a06cd982dc76c"
+date = 2026-12-27T16:38:52Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Agents use this output"
+
+[entry.set]
+status = "active"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = ""
+
+[[entry]]
+id = "adca9ee5456c5ab15fb2a0d47e0a46c2226e6b960b3b640aa9cc0342c3249aaf"
+prev = [
+    "c89dc37203ed6e6415fcabf3ac989d6713205c6e343557794ebeeea7e9c01921",
+]
+version = "ef80148510dc7216ff7b22ee25dac1dba912c08b8aabb8cc7a3a06cd982dc76c"
+date = 2026-12-27T16:38:52Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines pjtnzhhzznkvsmwq",
+]
+
+[[entry]]
+id = "9f141d2095a4ea07e4ee773578b1bfe64dd9c42ed8a59781b4c1d0594400fe41"
+prev = [
+    "adca9ee5456c5ab15fb2a0d47e0a46c2226e6b960b3b640aa9cc0342c3249aaf",
+]
+version = "ef80148510dc7216ff7b22ee25dac1dba912c08b8aabb8cc7a3a06cd982dc76c"
+date = 2026-12-27T16:38:53Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines nhrzstmngzwqnvyq",
+]
+
+[[entry]]
+id = "4c2d56810b8a79b076cada5f7e2f3e03df257fc389d865a9bec763f53e92bfa5"
+prev = [
+    "9f141d2095a4ea07e4ee773578b1bfe64dd9c42ed8a59781b4c1d0594400fe41",
+]
+version = "ef80148510dc7216ff7b22ee25dac1dba912c08b8aabb8cc7a3a06cd982dc76c"
+date = 2026-12-27T16:38:53Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines wyspqxmrqqkkntqx",
+]
+
+[[entry]]
+id = "51f1c964700aab010681a9890dc456ddd73d52d204f6d9d5559a337c8f79da8e"
+prev = [
+    "4c2d56810b8a79b076cada5f7e2f3e03df257fc389d865a9bec763f53e92bfa5",
+]
+version = "6fe03d37fb9d9863cabff27c316dc22a5537aeb849dfa32a3cda2f08c582347b"
+date = 2026-12-27T16:38:53Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The form of the output"

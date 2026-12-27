@@ -1,0 +1,16 @@
+id = "wntwqhrvhsvnywhs"
+status = "active"
+group = ["exchange", "sync"]
+labels = ["adr", "safety"]
+rationale = "A pending state would block all other work and has to be explained. Rejected: markers in the files, and a command to resolve."
+
+[content]
+text = "There is no unfinished merge. Conflicts are either decided in the same call, or nothing has happened."
+
+[[link]]
+type = "refines"
+target = "vvmtmygnmxvgpqnq"
+
+[[link]]
+type = "refines"
+target = "zqjntttkygpwjnhs"

@@ -1,0 +1,12 @@
+id = "qnzmnsktzmmqzgnr"
+status = "active"
+group = ["commands", "general"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall --help lists all commands with their arguments and the exit codes. It mentions shall plumbing in a single line."
+
+[[link]]
+type = "refines"
+target = "zqjntttkygpwjnhs"

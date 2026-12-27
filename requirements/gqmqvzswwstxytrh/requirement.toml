@@ -1,0 +1,16 @@
+id = "gqmqvzswwstxytrh"
+status = "active"
+group = ["fields"]
+labels = ["cli", "llr"]
+rationale = "Existing requirements and logs stay valid."
+
+[content]
+text = "Removing a custom field that never appeared in any requirement or log deletes its declaration. Otherwise the declaration stays and gets retired = true."
+
+[[link]]
+type = "refines"
+target = "gyrtgnqkpnrwhwmv"
+
+[[link]]
+type = "refines"
+target = "mpnsyzkthwpmtjwy"

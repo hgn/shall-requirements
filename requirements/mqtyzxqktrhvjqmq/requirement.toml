@@ -1,0 +1,12 @@
+id = "mqtyzxqktrhvjqmq"
+status = "active"
+group = ["commands", "read"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall list --all also lists all snapshots after the requirements, unless --snapshot, --filter, --group or --labels is given."
+
+[[link]]
+type = "refines"
+target = "xvzzhsqjqgwyyrsk"

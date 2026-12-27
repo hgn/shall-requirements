@@ -1,0 +1,24 @@
+id = "pjhyhrknwmmvgsvg"
+status = "active"
+group = ["exchange", "conflicts"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "The rules for conflicts between requirements also apply to terms: all conflicts of both kinds are decided in one call, the dialog and the editor treat terms in the same way, and naming a term twice or one without a conflict fails. If a term is the only conflict, --description and --abbreviation can be added to --mine-term or --theirs-term."
+
+[[link]]
+type = "refines"
+target = "hyjtsmnkhwzrgntn"
+
+[[link]]
+type = "refines"
+target = "qhktqymqmkpvkmmt"
+
+[[link]]
+type = "refines"
+target = "tygqhgxqnmzhsjjv"
+
+[[link]]
+type = "refines"
+target = "whnrwmyqnsgtpjyh"

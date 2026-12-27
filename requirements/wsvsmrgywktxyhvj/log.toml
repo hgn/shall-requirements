@@ -1,0 +1,43 @@
+[[entry]]
+id = "966e8b7b11b7297966aa09ed886ab901541d56d333b48cc27fc4e862f6e5d22f"
+prev = []
+version = "db272a891597a364301ab5fd054ee5bffde3ed0d029c57e2393537e70943f792"
+date = 2026-12-26T14:19:14Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the specification"
+
+[entry.set]
+status = "draft"
+group = ["links"]
+labels = ["format", "llr"]
+rationale = "refines: makes the target more concrete. depends-on: only makes sense as long as the target holds. replaces: takes the place of the target."
+
+[[entry]]
+id = "fe9d066f8c1e9a6c5e168676bc8c61c0ac97280dc528f7d042d7b1fcfcad3bf2"
+prev = [
+    "966e8b7b11b7297966aa09ed886ab901541d56d333b48cc27fc4e862f6e5d22f",
+]
+version = "db272a891597a364301ab5fd054ee5bffde3ed0d029c57e2393537e70943f792"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "refines qjvrmhjkxzxghkmg",
+    "refines ywyhtpvyrjgvrhpp",
+]
+
+[[entry]]
+id = "d00b7ef844fbb6b035dc22fc3db5b23d571cfcca6c368def52fb3441dcf69140"
+prev = [
+    "fe9d066f8c1e9a6c5e168676bc8c61c0ac97280dc528f7d042d7b1fcfcad3bf2",
+]
+version = "db272a891597a364301ab5fd054ee5bffde3ed0d029c57e2393537e70943f792"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"

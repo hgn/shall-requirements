@@ -1,0 +1,8 @@
+id = "vpwnvmvshshxtrmn"
+status = "active"
+group = ["exchange"]
+labels = ["hlr"]
+rationale = "People and agents work in parallel and not always online."
+
+[content]
+text = "Several copies of a repository can be changed independently and brought together again."

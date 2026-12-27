@@ -1,0 +1,16 @@
+id = "yprmyrmnvvsgntqw"
+status = "active"
+group = ["commands", "general"]
+labels = ["adr", "cli"]
+rationale = "A shortened snapshot and a shortened commit both look like 4531e865, and a branch can have any name. Rejected: one argument or option for several kinds with an order in which they are tried, because a name could suddenly mean something else. Commands that accept only one kind need no option, for example shall remote update <name> <commit> and shall plumbing merge <branch>."
+
+[content]
+text = "Each kind of reference has its own place on the command line. Requirements and anchors are arguments. A snapshot, a commit or a branch is given with an option that names its kind. shall never guesses which kind is meant."
+
+[[link]]
+type = "refines"
+target = "hpqvnzwzjvqvxkst"
+
+[[link]]
+type = "refines"
+target = "pjtnzhhzznkvsmwq"

@@ -1,0 +1,16 @@
+id = "mnsjyshrxrvwtrxg"
+status = "active"
+group = ["identity"]
+labels = ["check", "llr"]
+rationale = ""
+
+[content]
+text = "A stored string that is not normalized is an error."
+
+[[link]]
+type = "refines"
+target = "pqnphtwxrwvpztny"
+
+[[link]]
+type = "refines"
+target = "vyzzjhptwyppxzyg"

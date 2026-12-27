@@ -1,0 +1,16 @@
+id = "kthghysgktwxtjzv"
+status = "active"
+group = ["commands", "read"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall list --labels <labels> outputs only requirements that have all of the given labels."
+
+[[link]]
+type = "refines"
+target = "kmhwggvkggtwzymm"
+
+[[link]]
+type = "refines"
+target = "kzrmstwxtwyqygps"

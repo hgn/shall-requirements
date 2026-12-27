@@ -1,0 +1,26 @@
+id = "jjnrxkjxggnwwxyj"
+status = "active"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = ""
+
+[content]
+text = "The JSON output of shall unlink follows the attached schema."
+
+[[content.attachment]]
+name = "unlink"
+type = "application/json"
+hash = "b1225452fe950277a67d8ace99c6f1edbc3f9ef086d986a01304de50b4d12eff"
+description = "JSON Schema (draft 2020-12). References to common.json mean the schema with the shared definitions."
+
+[[link]]
+type = "depends-on"
+target = "mghmqtgrypmwhqwt"
+
+[[link]]
+type = "refines"
+target = "hmmpnxmrgpwgqszm"
+
+[[link]]
+type = "refines"
+target = "rhpkgqqjkphksmjj"

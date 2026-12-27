@@ -1,0 +1,16 @@
+id = "thtttvzwnwkrqqkp"
+status = "active"
+group = ["exchange", "sync"]
+labels = ["cli", "git", "llr"]
+rationale = ""
+
+[content]
+text = "shall clone <url> [<directory>] copies a repository including its partners."
+
+[[link]]
+type = "refines"
+target = "vpwnvmvshshxtrmn"
+
+[[link]]
+type = "refines"
+target = "xznmsgywhxpvsvyv"

@@ -1,0 +1,56 @@
+[[entry]]
+id = "7511738d0a1d0fc4a2db60eec988a333cc4832f85501c0b6ce6971de0d83799c"
+prev = []
+version = "81df482d6d0a77890488c216ba82f220d1e22eb346c03e6d692798a8df6d55bd"
+date = 2026-12-27T16:38:45Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen: terms of partners are visible but separate"
+
+[entry.set]
+status = "active"
+group = ["partners"]
+labels = ["llr"]
+rationale = "A requirement of a partner has to be read with the meaning the partner gives to its words."
+
+[[entry]]
+id = "49c4be1d6fb10577ba034621160c1528220df9d3b618bb2dcebfe9c6a5a90f83"
+prev = [
+    "7511738d0a1d0fc4a2db60eec988a333cc4832f85501c0b6ce6971de0d83799c",
+]
+version = "81df482d6d0a77890488c216ba82f220d1e22eb346c03e6d692798a8df6d55bd"
+date = 2026-12-27T16:38:45Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines qgwthqvyxwhkpxnv",
+]
+
+[[entry]]
+id = "3671abf42437341546ddd68edeb87cae0e85c169bfe60f0911f3f4159b59904d"
+prev = [
+    "49c4be1d6fb10577ba034621160c1528220df9d3b618bb2dcebfe9c6a5a90f83",
+]
+version = "81df482d6d0a77890488c216ba82f220d1e22eb346c03e6d692798a8df6d55bd"
+date = 2026-12-27T16:38:45Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines rwnrhqqntmwkszsn",
+]
+
+[[entry]]
+id = "7cece8e77b6da7deedf9ae75debf41b602228c5b7707b2df28da81cea3e3cec0"
+prev = [
+    "3671abf42437341546ddd68edeb87cae0e85c169bfe60f0911f3f4159b59904d",
+]
+version = "81df482d6d0a77890488c216ba82f220d1e22eb346c03e6d692798a8df6d55bd"
+date = 2026-12-27T16:38:46Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines zyqxxgrqnwjjjkqs",
+]

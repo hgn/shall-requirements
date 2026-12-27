@@ -1,0 +1,12 @@
+id = "tsyjymtmjnrtnmqy"
+status = "active"
+group = ["fields"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "A retired custom field cannot be set, is not written into new requirements, and is not shown outside of the content."
+
+[[link]]
+type = "refines"
+target = "gqmqvzswwstxytrh"

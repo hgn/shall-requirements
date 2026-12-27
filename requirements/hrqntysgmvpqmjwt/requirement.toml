@@ -1,0 +1,12 @@
+id = "hrqntysgmvpqmjwt"
+status = "active"
+group = ["integrity"]
+labels = ["adr", "git", "safety"]
+rationale = "shall then knows what happened and can handle commits, branches and merges itself. Rejected: supporting merges in the web interface of a hosting service."
+
+[content]
+text = "A repository is only changed through shall, never with Git directly."
+
+[[link]]
+type = "refines"
+target = "pqnphtwxrwvpztny"

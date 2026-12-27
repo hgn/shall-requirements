@@ -1,0 +1,28 @@
+[[entry]]
+id = "56cacd6e4c36db479664902cb84002a4e083597a5ffd80ec491f15a7256253a8"
+prev = []
+version = "853b5f9e8f543cb509bdc90056acc3d3618ed8488129806b1d69591cb8a82f06"
+date = 2026-12-26T14:19:07Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the principles in the README"
+
+[entry.set]
+status = "draft"
+group = ["interface"]
+labels = ["hlr"]
+rationale = "People read it, programs use JSON."
+
+[[entry]]
+id = "b0b55717804426c98f9b88fe6bce5ad982bdd3d9db2089387eab2d59088fed3b"
+prev = [
+    "56cacd6e4c36db479664902cb84002a4e083597a5ffd80ec491f15a7256253a8",
+]
+version = "853b5f9e8f543cb509bdc90056acc3d3618ed8488129806b1d69591cb8a82f06"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"

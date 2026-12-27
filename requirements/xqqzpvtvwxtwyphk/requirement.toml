@@ -1,0 +1,16 @@
+id = "xqqzpvtvwxtwyphk"
+status = "active"
+group = ["commands", "read"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall show <id> --snapshot <snapshot> outputs a requirement in the state of the snapshot. It fails if the requirement did not exist then. It can be combined with --attachment."
+
+[[link]]
+type = "refines"
+target = "knxwggrvykwthnjy"
+
+[[link]]
+type = "refines"
+target = "whmwzxxrvzjxrgqk"

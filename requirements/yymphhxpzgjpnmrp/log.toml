@@ -1,0 +1,42 @@
+[[entry]]
+id = "cf2b68fd1606140328d25a901a49eb53ec3a2e407053f75b124be133df18e124"
+prev = []
+version = "3f983bc170b6b501e3adb2f011d361ec2e19f6e60db96031de597211b90f0a13"
+date = 2026-12-26T14:19:39Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the specification"
+
+[entry.set]
+status = "draft"
+group = ["commands", "compare"]
+labels = ["cli", "llr"]
+rationale = "Work on tests or evidence may start before a requirement is active."
+
+[[entry]]
+id = "9f4e368000d570e95f0483d1eccc8eef7da233ed37eb482b4f741c60f457e4f7"
+prev = [
+    "cf2b68fd1606140328d25a901a49eb53ec3a2e407053f75b124be133df18e124",
+]
+version = "3f983bc170b6b501e3adb2f011d361ec2e19f6e60db96031de597211b90f0a13"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "refines kpqtwnhhqxsvyzkg",
+]
+
+[[entry]]
+id = "c2d60f1afe59111a56e6d83db360fa2ce1a89e078e84b574424cc3cc3a2e786b"
+prev = [
+    "9f4e368000d570e95f0483d1eccc8eef7da233ed37eb482b4f741c60f457e4f7",
+]
+version = "3f983bc170b6b501e3adb2f011d361ec2e19f6e60db96031de597211b90f0a13"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"

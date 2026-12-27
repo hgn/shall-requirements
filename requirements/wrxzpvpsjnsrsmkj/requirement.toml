@@ -1,0 +1,16 @@
+id = "wrxzpvpsjnsrsmkj"
+status = "active"
+group = ["log"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "The first entry of a log sets status, group, labels, rationale and all custom fields outside of the content."
+
+[[link]]
+type = "refines"
+target = "hkqktvpkgvwrztgy"
+
+[[link]]
+type = "refines"
+target = "zwnttmnmtvmzqsyw"

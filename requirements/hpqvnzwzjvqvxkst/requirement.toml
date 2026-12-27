@@ -1,0 +1,8 @@
+id = "hpqvnzwzjvqvxkst"
+status = "active"
+group = ["integrity"]
+labels = ["hlr"]
+rationale = "Agents and other tools need a basis they can rely on."
+
+[content]
+text = "The same state of a repository always gives the same result, without the use of an AI model."

@@ -1,0 +1,42 @@
+[[entry]]
+id = "deef8efcd243a0f2600fc11ab34017f0ba219f71143b9b0aa352174a1e8791f0"
+prev = []
+version = "c206f92bab3222568076ca7cb0c6d5639a99d78b0a60b6f125ef0e87ee2ceb51"
+date = 2026-12-27T16:38:43Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "A term is a kind of its own, so it gets its own options"
+
+[entry.set]
+status = "active"
+group = ["exchange", "conflicts"]
+labels = ["cli", "llr"]
+rationale = "A term can contain a comma, so a list separated by commas is not possible. The abbreviation can differ between the sides."
+
+[[entry]]
+id = "3adb8e64cb113427b41438a0c2a6b2e67d671d1f8090236940daac760b730968"
+prev = [
+    "deef8efcd243a0f2600fc11ab34017f0ba219f71143b9b0aa352174a1e8791f0",
+]
+version = "c206f92bab3222568076ca7cb0c6d5639a99d78b0a60b6f125ef0e87ee2ceb51"
+date = 2026-12-27T16:38:43Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines tygqhgxqnmzhsjjv",
+]
+
+[[entry]]
+id = "d28be752b6e65b692366ff801c476d0e901add1466778a129a44f8db183a5f96"
+prev = [
+    "3adb8e64cb113427b41438a0c2a6b2e67d671d1f8090236940daac760b730968",
+]
+version = "c206f92bab3222568076ca7cb0c6d5639a99d78b0a60b6f125ef0e87ee2ceb51"
+date = 2026-12-27T16:38:43Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines yprmyrmnvvsgntqw",
+]

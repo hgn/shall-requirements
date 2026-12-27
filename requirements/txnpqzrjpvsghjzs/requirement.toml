@@ -1,0 +1,18 @@
+id = "txnpqzrjpvsghjzs"
+status = "active"
+group = ["config"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "shall.toml has the form that the attached example shows."
+
+[[content.attachment]]
+name = "shall"
+type = "application/toml"
+hash = "7117f206be7e3777a4c083dfabd07fd9b9febc962dc9fdb4ba04387a23aa5567"
+description = "The keys and their structure count. The names, values and addresses are examples."
+
+[[link]]
+type = "refines"
+target = "ppqzzxwtgknjmxjw"

@@ -1,0 +1,57 @@
+[[entry]]
+id = "4e95ae7de66dabb4068abb0081fcca96ce073c4582467b2e14ba53a023e9609d"
+prev = []
+version = "fee1da178e4880a4a6daf3d079bee4aba2f889c30ceb494d9a6270eda6ee79ff"
+date = 2026-12-26T13:29:57Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Decision made while designing the standard"
+
+[entry.set]
+status = "draft"
+group = ["interface"]
+labels = ["adr"]
+rationale = "It has a specification of its own and several implementations. Rejected: an own language, and leaving it to other tools, although the library almost triples the size of the program."
+
+[[entry]]
+id = "b226695bb424fcfefedc4d31c7ece7a61ac3587521a382a9e7b4fef92dc7e94d"
+prev = [
+    "4e95ae7de66dabb4068abb0081fcca96ce073c4582467b2e14ba53a023e9609d",
+]
+version = "fee1da178e4880a4a6daf3d079bee4aba2f889c30ceb494d9a6270eda6ee79ff"
+date = 2026-12-26T13:29:57Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes the goal concrete"
+link-add = [
+    "refines pjtnzhhzznkvsmwq",
+]
+
+[[entry]]
+id = "0dcc5be0cff724eeafdee9b4c926b295b93c11485a36cf2df675e69f8dd25378"
+prev = [
+    "b226695bb424fcfefedc4d31c7ece7a61ac3587521a382a9e7b4fef92dc7e94d",
+]
+version = "fee1da178e4880a4a6daf3d079bee4aba2f889c30ceb494d9a6270eda6ee79ff"
+date = 2026-12-26T14:14:17Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26"
+
+[entry.set]
+status = "active"
+
+[[entry]]
+id = "e1142e148d4ddde15ff11f279644b675bd8645dc3f6d8865f8827808fe10b255"
+prev = [
+    "0dcc5be0cff724eeafdee9b4c926b295b93c11485a36cf2df675e69f8dd25378",
+]
+version = "fee1da178e4880a4a6daf3d079bee4aba2f889c30ceb494d9a6270eda6ee79ff"
+date = 2026-12-26T14:20:05Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Sort the requirement into the extended groups and labels"
+
+[entry.set]
+group = ["commands", "filter"]
+labels = ["adr", "cli"]

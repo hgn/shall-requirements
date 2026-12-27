@@ -1,0 +1,56 @@
+[[entry]]
+id = "d6ce691477a38c1c19894ec152ade8174afe8fb96b0541c08108b1702aca991f"
+prev = []
+version = "55d9027b9b4b0f01ac8f4fa919b9bd0f11057f930764cc052f462bcca9963cb2"
+date = 2026-12-27T16:38:07Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Prevents term-duplicate before it happens"
+
+[entry.set]
+status = "active"
+group = ["commands", "terms"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[[entry]]
+id = "dd58b1a92c25c8a047c821101fe9e866cfd23b181e693c0c7a90b159726cee04"
+prev = [
+    "d6ce691477a38c1c19894ec152ade8174afe8fb96b0541c08108b1702aca991f",
+]
+version = "55d9027b9b4b0f01ac8f4fa919b9bd0f11057f930764cc052f462bcca9963cb2"
+date = 2026-12-27T16:38:07Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines nkzzkxmmzywnmzyt",
+]
+
+[[entry]]
+id = "1f1fbebda3cb64c5450acf59435e66c59f1c61090cf8f4ea80e48838d006804a"
+prev = [
+    "dd58b1a92c25c8a047c821101fe9e866cfd23b181e693c0c7a90b159726cee04",
+]
+version = "55d9027b9b4b0f01ac8f4fa919b9bd0f11057f930764cc052f462bcca9963cb2"
+date = 2026-12-27T16:38:07Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines mkhvwvyymyzqpntw",
+]
+
+[[entry]]
+id = "1b422b8d374e7589e07a556a3172bca8d7bc89ab118537aec0ff60890d284fe0"
+prev = [
+    "1f1fbebda3cb64c5450acf59435e66c59f1c61090cf8f4ea80e48838d006804a",
+]
+version = "55d9027b9b4b0f01ac8f4fa919b9bd0f11057f930764cc052f462bcca9963cb2"
+date = 2026-12-27T16:38:08Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines rnjhyggkrkhkswnj",
+]

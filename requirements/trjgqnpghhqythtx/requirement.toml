@@ -1,0 +1,16 @@
+id = "trjgqnpghhqythtx"
+status = "active"
+group = ["commands", "compare"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall diff includes partners when it looks for the cause of affected, but does not list their own differences."
+
+[[link]]
+type = "refines"
+target = "hvwthhpvwyhwrqkh"
+
+[[link]]
+type = "refines"
+target = "xznmsgywhxpvsvyv"

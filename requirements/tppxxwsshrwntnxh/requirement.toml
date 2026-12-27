@@ -1,0 +1,12 @@
+id = "tppxxwsshrwntnxh"
+status = "active"
+group = ["terms"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "The status of a term is active or removed."
+
+[[link]]
+type = "refines"
+target = "sttgjpxpxrstmyzh"

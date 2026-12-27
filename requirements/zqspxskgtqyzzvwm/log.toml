@@ -1,0 +1,81 @@
+[[entry]]
+id = "078979687bf02e71d05e9f3343d116bce9a1713a214558133694e4da5a7f8610"
+prev = []
+version = "83a553113d39cdd6d1855ba918f01936c2d3ec41abca95e470050cbc3aea5fd8"
+date = 2026-12-27T16:38:53Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Agents use this output"
+
+[entry.set]
+status = "active"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = ""
+
+[[entry]]
+id = "3a8168a61e4ec487c572c5938d39d1e646dcc734fe16ac03d31ad25dd2445d66"
+prev = [
+    "078979687bf02e71d05e9f3343d116bce9a1713a214558133694e4da5a7f8610",
+]
+version = "83a553113d39cdd6d1855ba918f01936c2d3ec41abca95e470050cbc3aea5fd8"
+date = 2026-12-27T16:38:53Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines pjtnzhhzznkvsmwq",
+]
+
+[[entry]]
+id = "6caf45846be373c6453d925e8e2417cef5d0701dd178e45b094a190e36c13a4f"
+prev = [
+    "3a8168a61e4ec487c572c5938d39d1e646dcc734fe16ac03d31ad25dd2445d66",
+]
+version = "83a553113d39cdd6d1855ba918f01936c2d3ec41abca95e470050cbc3aea5fd8"
+date = 2026-12-27T16:38:53Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines mkhvwvyymyzqpntw",
+]
+
+[[entry]]
+id = "8b9dd2bef790f49806b7487c1a13d740348da857c32c3521e9c0f5ac7af9e810"
+prev = [
+    "6caf45846be373c6453d925e8e2417cef5d0701dd178e45b094a190e36c13a4f",
+]
+version = "83a553113d39cdd6d1855ba918f01936c2d3ec41abca95e470050cbc3aea5fd8"
+date = 2026-12-27T16:38:54Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines rnjhyggkrkhkswnj",
+]
+
+[[entry]]
+id = "6d816fabd0633927b191e53c2df6ce587065f8b9a5e0d952e3d892f6f0c881ff"
+prev = [
+    "8b9dd2bef790f49806b7487c1a13d740348da857c32c3521e9c0f5ac7af9e810",
+]
+version = "83a553113d39cdd6d1855ba918f01936c2d3ec41abca95e470050cbc3aea5fd8"
+date = 2026-12-27T16:38:54Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines nyqzvnqwrhpntptv",
+]
+
+[[entry]]
+id = "16447d54510e192c4bfb5ee8d479263b7faa1925eac30a36baf9b8af74bf6f4f"
+prev = [
+    "6d816fabd0633927b191e53c2df6ce587065f8b9a5e0d952e3d892f6f0c881ff",
+]
+version = "5a208856b2a2259e691955edb6b3989763ba36d24c55883051d2a975b423cf1c"
+date = 2026-12-27T16:38:54Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The form of the output"

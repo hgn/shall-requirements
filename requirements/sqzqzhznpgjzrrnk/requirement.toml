@@ -1,0 +1,8 @@
+id = "sqzqzhznpgjzrrnk"
+status = "active"
+group = ["links"]
+labels = ["hlr"]
+rationale = "Requirements that silently no longer fit together are worse than none."
+
+[content]
+text = "When a requirement changes, everything that builds on it can be found."

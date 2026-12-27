@@ -1,0 +1,12 @@
+id = "qmtwtzrjyrnwvpnp"
+status = "active"
+group = ["identity"]
+labels = ["adr"]
+rationale = "Neither needs a central authority, so copies can create both independently. The ID says nothing about the requirement, because everything that could be said can change, but the ID never does. Rejected: numbers in sequence, because they collide between copies. Rejected: a UUID, because it is longer than necessary, and shortened it looks like a commit. Rejected: a check character, because a wrong ID is noticed anyway when it is looked up."
+
+[content]
+text = "A requirement is identified by random letters, and a version of its content by the SHA-256 hash of the content."
+
+[[link]]
+type = "refines"
+target = "vpwnvmvshshxtrmn"

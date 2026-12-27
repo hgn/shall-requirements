@@ -1,0 +1,42 @@
+[[entry]]
+id = "726c79c3206f22e48f617af560b61bf3f8dc18c7ef80ff22dc132c710d7e1474"
+prev = []
+version = "ee0eaf204db2613d397602f87cab7aca4e336a57e5dcb49d306eef64bdb61d86"
+date = 2026-12-27T16:38:04Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "A removed term keeps its file"
+
+[entry.set]
+status = "active"
+group = ["commands", "terms"]
+labels = ["cli", "llr"]
+rationale = "This is also the way to correct the spelling, for example the use of capital letters."
+
+[[entry]]
+id = "304d554ca48a358a5ba0bf7626c4e20ec21c012154f08e058d9146b9d6fa7a05"
+prev = [
+    "726c79c3206f22e48f617af560b61bf3f8dc18c7ef80ff22dc132c710d7e1474",
+]
+version = "ee0eaf204db2613d397602f87cab7aca4e336a57e5dcb49d306eef64bdb61d86"
+date = 2026-12-27T16:38:04Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines mkhvwvyymyzqpntw",
+]
+
+[[entry]]
+id = "f63e8ad6254312abdcb57b3926e8f3e22494a9c7350a788057c6815a8a71ab4f"
+prev = [
+    "304d554ca48a358a5ba0bf7626c4e20ec21c012154f08e058d9146b9d6fa7a05",
+]
+version = "ee0eaf204db2613d397602f87cab7aca4e336a57e5dcb49d306eef64bdb61d86"
+date = 2026-12-27T16:38:04Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines qnkqvszprxrqrzyr",
+]

@@ -1,0 +1,7 @@
+{
+  "MUST": "What is stated is required without exception. Whoever does not meet it does not meet the requirement. The word only has this meaning when it is written in capital letters. Follows RFC 2119 and RFC 8174.",
+  "MUST NOT": "What is stated is forbidden without exception. Whoever does it anyway does not meet the requirement. The words only have this meaning when they are written in capital letters. Follows RFC 2119 and RFC 8174.",
+  "SHOULD": "What is stated is expected, but there can be good reasons to deviate in a particular case. The consequences have to be understood and weighed before. The word only has this meaning when it is written in capital letters. Follows RFC 2119 and RFC 8174.",
+  "SHOULD NOT": "What is stated is to be avoided, but there can be good reasons to do it in a particular case. The consequences have to be understood and weighed before. The words only have this meaning when they are written in capital letters. Follows RFC 2119 and RFC 8174.",
+  "MAY": "What is stated is optional. Whoever leaves it out still meets the requirement, and others have to be able to cope with both. The word only has this meaning when it is written in capital letters. Follows RFC 2119 and RFC 8174."
+}

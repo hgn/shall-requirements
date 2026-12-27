@@ -1,0 +1,16 @@
+id = "phrpnvpjmsgszkhp"
+status = "active"
+group = ["interface", "json"]
+labels = ["cli", "json", "llr"]
+rationale = "The same command always has the same output."
+
+[content]
+text = "JSON output is only turned on by --json, never by SHALL_AGENT or anything else."
+
+[[link]]
+type = "refines"
+target = "hpqvnzwzjvqvxkst"
+
+[[link]]
+type = "refines"
+target = "stnxnwqpmpnqykjv"

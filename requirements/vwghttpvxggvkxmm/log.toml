@@ -1,0 +1,42 @@
+[[entry]]
+id = "efe00ec5ca9be4ee99c11c852a7c1b85a9c46ae0e2094ad6fa0aa3d31f506708"
+prev = []
+version = "8621a436c718e7b4dc8764a52beb1ea9e72f3bb7f9b74932d2be1d96453f976a"
+date = 2026-12-26T14:19:08Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Decision made while designing the standard"
+
+[entry.set]
+status = "draft"
+group = ["fields"]
+labels = ["adr"]
+rationale = "A title repeats the text in short and starts to contradict it at some point."
+
+[[entry]]
+id = "48dbf66ed3fdf94f89076b1304a6eb4d99f8ce25455dbbba62e1f66d80a74b44"
+prev = [
+    "efe00ec5ca9be4ee99c11c852a7c1b85a9c46ae0e2094ad6fa0aa3d31f506708",
+]
+version = "8621a436c718e7b4dc8764a52beb1ea9e72f3bb7f9b74932d2be1d96453f976a"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "refines qjvrmhjkxzxghkmg",
+]
+
+[[entry]]
+id = "802b6a076e26db111a0429017ae94ab61bbf23da0deae0390303c7a8f29cfe87"
+prev = [
+    "48dbf66ed3fdf94f89076b1304a6eb4d99f8ce25455dbbba62e1f66d80a74b44",
+]
+version = "8621a436c718e7b4dc8764a52beb1ea9e72f3bb7f9b74932d2be1d96453f976a"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"

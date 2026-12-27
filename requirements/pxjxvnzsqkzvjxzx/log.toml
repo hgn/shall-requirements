@@ -1,0 +1,42 @@
+[[entry]]
+id = "1263d23d9329a27fae667c22fcd04ab1d7491dd2cdf59da9ce234f5909615cd7"
+prev = []
+version = "0226d63983b32781029d3c9a1196327d718e726f90e663b55d602e86285b02a0"
+date = 2026-12-26T19:12:26Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The two implementations differed for requirements that changed after the snapshot"
+
+[entry.set]
+status = "active"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = "What was added later is not part of that state."
+
+[[entry]]
+id = "9598d1973bfb01b730259647049516e26cce512acd87b5215882499d2a87bdb2"
+prev = [
+    "1263d23d9329a27fae667c22fcd04ab1d7491dd2cdf59da9ce234f5909615cd7",
+]
+version = "0226d63983b32781029d3c9a1196327d718e726f90e663b55d602e86285b02a0"
+date = 2026-12-26T19:12:26Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The rule makes this requirement concrete"
+link-add = [
+    "refines vkjrvjqynrtqtynt",
+]
+
+[[entry]]
+id = "121ba987fa37f71d352632eeb1734526421666980df32af6e8cd8a98b167580b"
+prev = [
+    "9598d1973bfb01b730259647049516e26cce512acd87b5215882499d2a87bdb2",
+]
+version = "0226d63983b32781029d3c9a1196327d718e726f90e663b55d602e86285b02a0"
+date = 2026-12-26T19:12:26Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The rule makes this requirement concrete"
+link-add = [
+    "refines whmwzxxrvzjxrgqk",
+]

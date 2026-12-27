@@ -1,0 +1,12 @@
+id = "nhrzstmngzwqnvyq"
+status = "active"
+group = ["commands", "terms"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall term [--all] lists the active terms, with --all also the removed ones. The terms are sorted by their lowercase form. The log is not included."
+
+[[link]]
+type = "refines"
+target = "nnrvskjzyqrkpzmr"

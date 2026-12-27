@@ -1,0 +1,2 @@
+[content]
+text = "shall field add <name> --type <type> --default <value> [--content] declares a custom field, shall field remove <name> removes or retires it. Without an action, all fields are listed."

@@ -1,0 +1,66 @@
+[[entry]]
+id = "e8f1b713cf83b123600b76c43aedb6bb5bc172d04291df3620f1003063176e06"
+prev = []
+version = "6dbcda63f4d5dc009faf9289ff7752613fcf13a74d8f1b4bc0140ec5b17cde26"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the specification"
+
+[entry.set]
+status = "draft"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = ""
+
+[[entry]]
+id = "5d2f4dbb280b9fb8db638ed81ff1e7e188c126116766915c0aa347cda541e0f6"
+prev = [
+    "e8f1b713cf83b123600b76c43aedb6bb5bc172d04291df3620f1003063176e06",
+]
+version = "6dbcda63f4d5dc009faf9289ff7752613fcf13a74d8f1b4bc0140ec5b17cde26"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "depends-on mghmqtgrypmwhqwt",
+    "refines hmmpnxmrgpwgqszm",
+    "refines kvhhmtngxnrqhvgn",
+]
+
+[[entry]]
+id = "a5a9370bde10d02805ff7e583d92bf042d4846f0915b39155e6ce80bc04c0103"
+prev = [
+    "5d2f4dbb280b9fb8db638ed81ff1e7e188c126116766915c0aa347cda541e0f6",
+]
+version = "b7fda48062b30c432dd2b796f4a9d8c3a14e0f9e388a180f480ca06155a296a5"
+date = 2026-12-26T14:20:03Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Exact form to check an implementation against"
+
+[[entry]]
+id = "23eb43bc63ede1eff23bcfd68a1927c056c4292e6786ba34acd2ceac12f53d2e"
+prev = [
+    "a5a9370bde10d02805ff7e583d92bf042d4846f0915b39155e6ce80bc04c0103",
+]
+version = "b7fda48062b30c432dd2b796f4a9d8c3a14e0f9e388a180f480ca06155a296a5"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"
+
+[[entry]]
+id = "01dd1bc5d1aa3c7ec4d6292d49e5b553aaa7dca95c100c5dcb223a4ba23a2912"
+prev = [
+    "23eb43bc63ede1eff23bcfd68a1927c056c4292e6786ba34acd2ceac12f53d2e",
+]
+version = "5e4cf6a7068c42e51733041e8438d37c042e48602b22ca884506e8be5ea7a868"
+date = 2026-12-27T16:38:52Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Conflicts of terms are output too"

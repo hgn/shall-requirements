@@ -1,0 +1,30 @@
+id = "mjvytzrrqtvxsqhp"
+status = "active"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = ""
+
+[content]
+text = "The JSON output of shall diff follows the attached schema."
+
+[[content.attachment]]
+name = "diff"
+type = "application/json"
+hash = "21498c4e7967cdcef0af3d2cf23fc48bdfed85b3d9f6e1311ebb589e446505f3"
+description = "JSON Schema (draft 2020-12). References to common.json mean the schema with the shared definitions."
+
+[[link]]
+type = "depends-on"
+target = "mghmqtgrypmwhqwt"
+
+[[link]]
+type = "refines"
+target = "hmmpnxmrgpwgqszm"
+
+[[link]]
+type = "refines"
+target = "mysvssjtspntjzsh"
+
+[[link]]
+type = "refines"
+target = "rgvqsnyjjmptkvxh"

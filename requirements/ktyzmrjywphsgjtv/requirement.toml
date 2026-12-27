@@ -1,0 +1,12 @@
+id = "ktyzmrjywphsgjtv"
+status = "active"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = ""
+
+[content]
+text = "In the JSON output of shall outdated, an entry has current and status whenever the requirement exists in the compared state, and messages whenever changed applies."
+
+[[link]]
+type = "refines"
+target = "hpjzxypshvmrxzsy"

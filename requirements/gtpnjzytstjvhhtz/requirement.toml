@@ -1,0 +1,16 @@
+id = "gtpnjzytstjvhhtz"
+status = "active"
+group = ["commands", "compare"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "In shall diff of two states, a requirement can be both changed and affected."
+
+[[link]]
+type = "refines"
+target = "hvwthhpvwyhwrqkh"
+
+[[link]]
+type = "refines"
+target = "kzsgjjxjqjgktzwx"

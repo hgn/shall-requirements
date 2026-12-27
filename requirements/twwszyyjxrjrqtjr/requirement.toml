@@ -1,0 +1,8 @@
+id = "twwszyyjxrjrqtjr"
+status = "active"
+group = ["integrity"]
+labels = ["hlr", "safety"]
+rationale = "People and agents make mistakes. A mistake must not end the work."
+
+[content]
+text = "An invalid repository can always be brought back to its last valid state."

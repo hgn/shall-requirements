@@ -1,0 +1,12 @@
+id = "mngysqshypmtzvpg"
+status = "active"
+group = ["integrity", "checks"]
+labels = ["check", "llr"]
+rationale = "The reader sees what has to be repaired. Several findings for one cause hide it."
+
+[content]
+text = "Checks report the cause of an error once and no findings that only follow from it. If a file cannot be read or its hash is wrong, what depends on its content is not reported in addition."
+
+[[link]]
+type = "refines"
+target = "hvpnvhnyzsyvnkwn"

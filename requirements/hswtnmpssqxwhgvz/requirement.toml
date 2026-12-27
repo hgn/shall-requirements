@@ -1,0 +1,12 @@
+id = "hswtnmpssqxwhgvz"
+status = "active"
+group = ["identity"]
+labels = ["format", "llr"]
+rationale = "All JSON implementations represent these values exactly."
+
+[content]
+text = "A value that is hashed consists only of strings, booleans, integers, lists and tables. Integers are between -(2^53 - 1) and 2^53 - 1."
+
+[[link]]
+type = "refines"
+target = "ksnzwxthpnyhqqwp"

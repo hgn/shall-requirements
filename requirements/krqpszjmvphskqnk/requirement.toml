@@ -1,0 +1,16 @@
+id = "krqpszjmvphskqnk"
+status = "active"
+group = ["scope"]
+labels = ["adr"]
+rationale = "Two sources drift apart, and then nobody knows which one is right. Rejected: a specification next to the requirements, even if it only repeats them. Documents may still explain, but they do not decide."
+
+[content]
+text = "The Shall repository is the only source for what has to hold. Other documents, code and tests refer to a requirement by its anchor and never state rules of their own."
+
+[[link]]
+type = "refines"
+target = "khqpkxzrqxwpvwkv"
+
+[[link]]
+type = "refines"
+target = "sqzqzhznpgjzrrnk"

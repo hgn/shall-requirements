@@ -1,0 +1,16 @@
+id = "wqsqwwyqgprmjnjn"
+status = "active"
+group = ["commands", "general"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "An empty value clears --group, --labels and --rationale. An empty --formal also clears formal-language."
+
+[[link]]
+type = "refines"
+target = "mswgsjkygspnkmvw"
+
+[[link]]
+type = "refines"
+target = "tprvxnzmtnhnytwv"

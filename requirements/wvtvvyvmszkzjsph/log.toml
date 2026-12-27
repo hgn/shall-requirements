@@ -1,0 +1,43 @@
+[[entry]]
+id = "0a638bc2798bf07a11a640633a4d5d3f00b97f3ded0a7fa3e3af61f44747e429"
+prev = []
+version = "3ff7896f86829f12d731e7c34f1fa84ac06c41976be98c2b01060b6bbd96376a"
+date = 2026-12-26T14:19:41Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Decision made while designing the standard"
+
+[entry.set]
+status = "draft"
+group = ["commands", "plumbing"]
+labels = ["adr", "cli"]
+rationale = "Programs and special cases need them, most people never do."
+
+[[entry]]
+id = "43d1a30db5d1044b420dbdcbb8a1e90c6d60c46cc6c4001d29e3d26943acd421"
+prev = [
+    "0a638bc2798bf07a11a640633a4d5d3f00b97f3ded0a7fa3e3af61f44747e429",
+]
+version = "3ff7896f86829f12d731e7c34f1fa84ac06c41976be98c2b01060b6bbd96376a"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "refines pjtnzhhzznkvsmwq",
+    "refines zqjntttkygpwjnhs",
+]
+
+[[entry]]
+id = "ee602ac8a01b5257a16314c02d768fe63e87d7d14ee9f4ae5a4dca71e055ae82"
+prev = [
+    "43d1a30db5d1044b420dbdcbb8a1e90c6d60c46cc6c4001d29e3d26943acd421",
+]
+version = "3ff7896f86829f12d731e7c34f1fa84ac06c41976be98c2b01060b6bbd96376a"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"

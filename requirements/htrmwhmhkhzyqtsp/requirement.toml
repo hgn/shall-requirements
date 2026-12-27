@@ -1,0 +1,22 @@
+id = "htrmwhmhkhzyqtsp"
+status = "active"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = ""
+
+[content]
+text = "If a command fails, the JSON object follows the attached schema. It contains only error, with errors if checks failed."
+
+[[content.attachment]]
+name = "error"
+type = "application/json"
+hash = "4683acf4d0cac3fdee9616f8a6617761b3bf0923633ab94eb4b162b14983785d"
+description = "JSON Schema (draft 2020-12). References to common.json mean the schema with the shared definitions."
+
+[[link]]
+type = "depends-on"
+target = "mghmqtgrypmwhqwt"
+
+[[link]]
+type = "refines"
+target = "hmmpnxmrgpwgqszm"

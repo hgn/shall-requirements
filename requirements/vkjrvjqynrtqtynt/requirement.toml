@@ -1,0 +1,12 @@
+id = "vkjrvjqynrtqtynt"
+status = "active"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = ""
+
+[content]
+text = "omitted does not name keys that are empty, custom fields with their default, or versions if there is only one."
+
+[[link]]
+type = "refines"
+target = "kxqwynszjszjkngy"

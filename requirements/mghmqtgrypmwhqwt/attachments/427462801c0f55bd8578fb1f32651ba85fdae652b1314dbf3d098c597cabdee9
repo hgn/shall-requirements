@@ -1,0 +1,700 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Definitions shared by the output of the shall commands",
+  "$defs": {
+    "anchor": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}:[0-9a-f]{64}$"
+    },
+    "attachment": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string"
+        },
+        "hash": {
+          "$ref": "#/$defs/hash"
+        },
+        "description": {
+          "type": "string"
+        },
+        "size": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Bytes, absent if the file is missing."
+        }
+      },
+      "required": [
+        "name",
+        "type",
+        "hash",
+        "description"
+      ]
+    },
+    "attachment-data": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string"
+        },
+        "hash": {
+          "$ref": "#/$defs/hash"
+        },
+        "description": {
+          "type": "string"
+        },
+        "size": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "data": {
+          "type": "string",
+          "contentEncoding": "base64"
+        }
+      },
+      "required": [
+        "name",
+        "type",
+        "hash",
+        "description",
+        "data"
+      ]
+    },
+    "backlink": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "$ref": "#/$defs/link-type"
+        },
+        "source": {
+          "$ref": "#/$defs/uuid"
+        }
+      },
+      "required": [
+        "type",
+        "source"
+      ]
+    },
+    "changed": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/uuid"
+          },
+          "from": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/hash"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "to": {
+            "$ref": "#/$defs/hash"
+          },
+          "status": {
+            "$ref": "#/$defs/status"
+          }
+        },
+        "required": [
+          "id",
+          "from",
+          "to",
+          "status"
+        ]
+      }
+    },
+    "commit": {
+      "type": "string",
+      "pattern": "^([0-9a-f]{40}|[0-9a-f]{64})$"
+    },
+    "conflict-side": {
+      "description": "A requirement as with --full, without backlinks.",
+      "allOf": [
+        {
+          "$ref": "#/$defs/requirement"
+        },
+        {
+          "required": [
+            "rationale",
+            "attachment",
+            "links"
+          ],
+          "not": {
+            "required": [
+              "backlinks"
+            ]
+          }
+        }
+      ]
+    },
+    "conflicts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/uuid"
+          },
+          "mine": {
+            "$ref": "#/$defs/conflict-side"
+          },
+          "theirs": {
+            "$ref": "#/$defs/conflict-side"
+          }
+        },
+        "required": [
+          "id",
+          "mine",
+          "theirs"
+        ]
+      }
+    },
+    "content": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string"
+        },
+        "formal": {
+          "type": "string"
+        },
+        "formal-language": {
+          "type": "string"
+        },
+        "attachment": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/attachment"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "text"
+      ],
+      "patternProperties": {
+        "^x-": {
+          "type": [
+            "string",
+            "integer",
+            "boolean"
+          ]
+        }
+      },
+      "dependentRequired": {
+        "formal": [
+          "formal-language"
+        ],
+        "formal-language": [
+          "formal"
+        ]
+      }
+    },
+    "date": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$",
+      "description": "Date and time in UTC."
+    },
+    "field": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "enum": [
+            "string",
+            "integer",
+            "boolean"
+          ]
+        },
+        "default": {
+          "type": [
+            "string",
+            "integer",
+            "boolean"
+          ]
+        },
+        "content": {
+          "type": "boolean"
+        },
+        "retired": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "type",
+        "default",
+        "content"
+      ]
+    },
+    "finding": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "pattern": "^[a-z]+(-[a-z]+)*$"
+        },
+        "message": {
+          "type": "string"
+        },
+        "ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/uuid"
+          }
+        },
+        "terms": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128,
+            "pattern": "^[^\\n\\t]*$"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "code",
+        "message",
+        "ids"
+      ]
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/finding"
+      }
+    },
+    "hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$",
+      "description": "SHA-256 in hex."
+    },
+    "link": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "$ref": "#/$defs/link-type"
+        },
+        "target": {
+          "$ref": "#/$defs/uuid"
+        }
+      },
+      "required": [
+        "type",
+        "target"
+      ]
+    },
+    "link-text": {
+      "type": "string",
+      "pattern": "^(refines|depends-on|replaces) [0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$"
+    },
+    "link-type": {
+      "enum": [
+        "refines",
+        "depends-on",
+        "replaces"
+      ]
+    },
+    "log-entry": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/hash"
+        },
+        "prev": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/hash"
+          },
+          "maxItems": 2
+        },
+        "version": {
+          "$ref": "#/$defs/hash"
+        },
+        "date": {
+          "$ref": "#/$defs/date"
+        },
+        "author": {
+          "type": "string"
+        },
+        "agent": {
+          "type": "string"
+        },
+        "message": {
+          "type": "string"
+        },
+        "link-add": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/link-text"
+          },
+          "minItems": 1
+        },
+        "link-remove": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/link-text"
+          },
+          "minItems": 1
+        },
+        "set": {
+          "type": "object"
+        }
+      },
+      "required": [
+        "id",
+        "prev",
+        "version",
+        "date",
+        "author",
+        "message"
+      ]
+    },
+    "remote": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        },
+        "commit": {
+          "$ref": "#/$defs/commit"
+        },
+        "newest": {
+          "$ref": "#/$defs/commit"
+        }
+      },
+      "required": [
+        "name",
+        "url",
+        "commit"
+      ]
+    },
+    "requirement": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/uuid"
+        },
+        "version": {
+          "$ref": "#/$defs/hash"
+        },
+        "status": {
+          "$ref": "#/$defs/status"
+        },
+        "modified": {
+          "$ref": "#/$defs/date",
+          "description": "Date of the head of the log."
+        },
+        "content": {
+          "$ref": "#/$defs/content"
+        },
+        "group": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "labels": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "rationale": {
+          "type": "string"
+        },
+        "attachment": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/attachment"
+          }
+        },
+        "links": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/link"
+          }
+        },
+        "backlinks": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/backlink"
+          }
+        },
+        "log": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/log-entry"
+          }
+        },
+        "versions": {
+          "type": "object",
+          "propertyNames": {
+            "$ref": "#/$defs/hash"
+          },
+          "additionalProperties": {
+            "$ref": "#/$defs/content"
+          }
+        },
+        "omitted": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true,
+          "description": "Names of the keys left out that would say something."
+        },
+        "partner": {
+          "type": "string",
+          "description": "Set if the requirement belongs to a partner."
+        }
+      },
+      "required": [
+        "id",
+        "version",
+        "status",
+        "modified",
+        "group",
+        "labels",
+        "content",
+        "omitted"
+      ],
+      "patternProperties": {
+        "^x-": {
+          "type": [
+            "string",
+            "integer",
+            "boolean"
+          ]
+        }
+      }
+    },
+    "snapshot": {
+      "description": "The keys of meta.toml except refs and config, and the number of requirements.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/hash"
+        },
+        "name": {
+          "$ref": "#/$defs/snapshot-name"
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "date": {
+          "$ref": "#/$defs/date"
+        },
+        "author": {
+          "type": "string"
+        },
+        "agent": {
+          "type": "string",
+          "minLength": 1
+        },
+        "requirements": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "date",
+        "author",
+        "requirements"
+      ]
+    },
+    "snapshot-name": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+([.-][a-z0-9]+)*$"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "active",
+        "rejected",
+        "retired"
+      ]
+    },
+    "sync-needed": {
+      "type": "object",
+      "properties": {
+        "unsent": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unmerged": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "unsent",
+        "unmerged"
+      ]
+    },
+    "term": {
+      "type": "object",
+      "properties": {
+        "term": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[^\\n\\t]*$"
+        },
+        "abbreviation": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 32,
+          "pattern": "^[^\\n\\t]*$"
+        },
+        "status": {
+          "enum": [
+            "active",
+            "removed"
+          ]
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 512,
+          "pattern": "^[^\\n\\t]*$"
+        },
+        "modified": {
+          "$ref": "#/$defs/date",
+          "description": "The date of the last entry in the log."
+        },
+        "partner": {
+          "type": "string",
+          "description": "The name of the partner, only for its terms."
+        },
+        "log": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/term-log-entry"
+          },
+          "minItems": 1,
+          "description": "Only with --log."
+        }
+      },
+      "required": [
+        "term",
+        "status",
+        "description",
+        "modified"
+      ]
+    },
+    "term-conflicts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "mine": {
+            "allOf": [
+              {
+                "$ref": "#/$defs/term"
+              },
+              {
+                "not": {
+                  "required": [
+                    "log"
+                  ]
+                }
+              }
+            ]
+          },
+          "theirs": {
+            "allOf": [
+              {
+                "$ref": "#/$defs/term"
+              },
+              {
+                "not": {
+                  "required": [
+                    "log"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "required": [
+          "mine",
+          "theirs"
+        ]
+      }
+    },
+    "term-log-entry": {
+      "type": "object",
+      "properties": {
+        "date": {
+          "$ref": "#/$defs/date"
+        },
+        "author": {
+          "type": "string"
+        },
+        "agent": {
+          "type": "string",
+          "minLength": 1
+        },
+        "message": {
+          "type": "string",
+          "minLength": 1
+        },
+        "term": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[^\\n\\t]*$"
+        },
+        "abbreviation": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 32,
+          "pattern": "^[^\\n\\t]*$"
+        },
+        "status": {
+          "enum": [
+            "active",
+            "removed"
+          ]
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 512,
+          "pattern": "^[^\\n\\t]*$"
+        }
+      },
+      "required": [
+        "date",
+        "author",
+        "message",
+        "term",
+        "status",
+        "description"
+      ]
+    },
+    "uuid": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$"
+    }
+  }
+}

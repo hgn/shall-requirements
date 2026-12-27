@@ -1,0 +1,12 @@
+id = "yznwyxjjzzhpjvgk"
+status = "active"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = ""
+
+[content]
+text = "If an attached JSON Schema and the text of a requirement differ, the text is right."
+
+[[link]]
+type = "refines"
+target = "mghmqtgrypmwhqwt"

@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Output of shall recover --json",
+  "type": "object",
+  "properties": {
+    "commit": {
+      "anyOf": [
+        {
+          "$ref": "common.json#/$defs/commit"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "restored": {
+      "$ref": "common.json#/$defs/commit"
+    },
+    "taken-back": {
+      "type": "array",
+      "items": {
+        "$ref": "common.json#/$defs/commit"
+      }
+    },
+    "discarded": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "notices": {
+      "$ref": "common.json#/$defs/findings"
+    },
+    "errors": {
+      "$ref": "common.json#/$defs/findings"
+    },
+    "sync-needed": {
+      "$ref": "common.json#/$defs/sync-needed"
+    }
+  },
+  "required": [
+    "commit",
+    "restored",
+    "taken-back",
+    "discarded"
+  ]
+}

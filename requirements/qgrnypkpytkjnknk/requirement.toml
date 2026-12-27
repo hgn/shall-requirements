@@ -1,0 +1,12 @@
+id = "qgrnypkpytkjnknk"
+status = "active"
+group = ["snapshots"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "A snapshot names every requirement of the repository, including those that are rejected or retired."
+
+[[link]]
+type = "refines"
+target = "nxqjgqmksrkszwhp"

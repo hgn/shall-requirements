@@ -1,0 +1,28 @@
+[[entry]]
+id = "cb2b39f4a8bf1523d4988927c53c8766d4848af2a2e3e757bbc40f04a964349c"
+prev = []
+version = "c2b081788c2dc497d21436d9726bdac9835e6b33e7272f11a4be3f5a4238fbe9"
+date = 2026-12-26T14:19:07Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the principles in the README"
+
+[entry.set]
+status = "draft"
+group = ["integrity"]
+labels = ["hlr", "safety"]
+rationale = "People and agents make mistakes. A mistake must not end the work."
+
+[[entry]]
+id = "f935d0298c0fff2f327f705f57c3a4f22140a5c0c58736b36fc9338e712c0754"
+prev = [
+    "cb2b39f4a8bf1523d4988927c53c8766d4848af2a2e3e757bbc40f04a964349c",
+]
+version = "c2b081788c2dc497d21436d9726bdac9835e6b33e7272f11a4be3f5a4238fbe9"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"

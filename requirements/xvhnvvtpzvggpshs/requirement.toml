@@ -1,0 +1,12 @@
+id = "xvhnvvtpzvggpshs"
+status = "active"
+group = ["identity"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "In requirement.toml, the lists attachment and link are left out if they are empty."
+
+[[link]]
+type = "refines"
+target = "pywrrwwnmjxyvxhk"

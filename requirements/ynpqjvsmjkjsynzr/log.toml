@@ -1,0 +1,28 @@
+[[entry]]
+id = "aa867cdd25e8e598aece3e9563fb168725861017ae8cba1ba564aca6383f69b0"
+prev = []
+version = "17da50fccae5cc4fd20b6a513485aa52c96f19f8c6850b759674dfa987285704"
+date = 2026-12-26T14:19:07Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the principles in the README"
+
+[entry.set]
+status = "draft"
+group = ["exchange"]
+labels = ["hlr"]
+rationale = "Work must be possible without a server."
+
+[[entry]]
+id = "9199dd8746839ff634621a3baf8a68c45a18e64850193d0b48c0453199a34324"
+prev = [
+    "aa867cdd25e8e598aece3e9563fb168725861017ae8cba1ba564aca6383f69b0",
+]
+version = "17da50fccae5cc4fd20b6a513485aa52c96f19f8c6850b759674dfa987285704"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"

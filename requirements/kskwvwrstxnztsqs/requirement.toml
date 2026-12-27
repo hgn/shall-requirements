@@ -1,0 +1,16 @@
+id = "kskwvwrstxnztsqs"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "git", "llr"]
+rationale = ""
+
+[content]
+text = "A write command that changes something creates exactly one Git commit. The message of the commit starts with the value of -m."
+
+[[link]]
+type = "refines"
+target = "jzzhmhrtqkjrswwt"
+
+[[link]]
+type = "refines"
+target = "vwjsxvnnmsmkgkqz"

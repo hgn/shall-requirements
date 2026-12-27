@@ -1,0 +1,16 @@
+id = "kvqqvvrtrqgwpyxh"
+status = "active"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = ""
+
+[content]
+text = "modified is the date of the head of the log, that is, of the last change of any kind."
+
+[[link]]
+type = "refines"
+target = "gqgjqvjgvyjzkgzt"
+
+[[link]]
+type = "refines"
+target = "ywmmxzhqwjyjpkyq"

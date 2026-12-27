@@ -1,0 +1,16 @@
+id = "pgwqktnrwrrqtgtw"
+status = "active"
+group = ["fields"]
+labels = ["adr"]
+rationale = "A better explanation does not change what is required, so nobody has to look at tests or code again."
+
+[content]
+text = "The rationale is not part of the content."
+
+[[link]]
+type = "refines"
+target = "qjvrmhjkxzxghkmg"
+
+[[link]]
+type = "refines"
+target = "sqzqzhznpgjzrrnk"

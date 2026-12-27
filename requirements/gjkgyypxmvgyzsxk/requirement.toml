@@ -1,0 +1,16 @@
+id = "gjkgyypxmvgyzsxk"
+status = "active"
+group = ["scope"]
+labels = ["cli", "llr"]
+rationale = "Agents call shall very often. shall check --history is not included, since it reads the whole history."
+
+[content]
+text = "In a repository with 1000 requirements, shall list, shall show and shall modify each take less than one second on a common computer."
+
+[[link]]
+type = "refines"
+target = "pjtnzhhzznkvsmwq"
+
+[[link]]
+type = "refines"
+target = "zqjntttkygpwjnhs"

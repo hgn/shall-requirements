@@ -1,0 +1,16 @@
+id = "trvsmxgjgrtjmgzq"
+status = "active"
+group = ["exchange", "merge"]
+labels = ["llr"]
+rationale = ""
+
+[content]
+text = "A requirement that was changed on one side only is taken over from that side."
+
+[[link]]
+type = "refines"
+target = "vnmvyqrqthyxnvnz"
+
+[[link]]
+type = "refines"
+target = "vpwnvmvshshxtrmn"

@@ -1,0 +1,16 @@
+id = "ywktvtmqjrkvjxmj"
+status = "active"
+group = ["fields"]
+labels = ["adr", "format"]
+rationale = "draft: being worked on, not binding yet. active: in force, this is what counts. rejected: considered and turned down, kept together with the reason. retired: was in force once, no longer is."
+
+[content]
+text = "A requirement has one of the four status values draft, active, rejected and retired."
+
+[[link]]
+type = "refines"
+target = "jzzhmhrtqkjrswwt"
+
+[[link]]
+type = "refines"
+target = "qjvrmhjkxzxghkmg"

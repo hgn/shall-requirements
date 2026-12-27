@@ -1,0 +1,12 @@
+id = "grypkswppzyzwhzg"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "A command that changes the content of a requirement names every draft or active requirement that refines it or depends on it."
+
+[[link]]
+type = "refines"
+target = "sqzqzhznpgjzrrnk"

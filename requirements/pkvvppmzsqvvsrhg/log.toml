@@ -1,0 +1,42 @@
+[[entry]]
+id = "7ab6ce18fc4cdf76e047cfed2f36eda85b2e21235e29a69c68faf69e2ea43519"
+prev = []
+version = "0aa902d24550c4cfd6ae4f8121fb49446b2805afa128f009b2394534ec20b5c8"
+date = 2026-12-26T13:29:56Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Decision made while designing the standard"
+
+[entry.set]
+status = "draft"
+group = ["scope"]
+labels = ["adr"]
+rationale = "That depends on the product and its version and would become outdated silently. Rejected: a status field, a URL per requirement and a central URL pattern. Other tools point to requirements instead."
+
+[[entry]]
+id = "3571dde756bf1da0a2f1f41b54e79596239eb5b189135f70548b04e8631e1c28"
+prev = [
+    "7ab6ce18fc4cdf76e047cfed2f36eda85b2e21235e29a69c68faf69e2ea43519",
+]
+version = "0aa902d24550c4cfd6ae4f8121fb49446b2805afa128f009b2394534ec20b5c8"
+date = 2026-12-26T13:29:56Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes the goal concrete"
+link-add = [
+    "refines khqpkxzrqxwpvwkv",
+]
+
+[[entry]]
+id = "b772f987a4b000dcd9fbcd0f442e83fcecb844254cb8a20895829a11ac12a882"
+prev = [
+    "3571dde756bf1da0a2f1f41b54e79596239eb5b189135f70548b04e8631e1c28",
+]
+version = "0aa902d24550c4cfd6ae4f8121fb49446b2805afa128f009b2394534ec20b5c8"
+date = 2026-12-26T14:14:17Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26"
+
+[entry.set]
+status = "active"

@@ -1,0 +1,12 @@
+id = "stnxnwqpmpnqykjv"
+status = "active"
+group = ["interface", "json"]
+labels = ["adr", "json"]
+rationale = "Text can then be improved at any time. Rejected: text for agents, although it is shorter, because it is not exact."
+
+[content]
+text = "JSON is the interface for agents and programs, text is only for people."
+
+[[link]]
+type = "refines"
+target = "pjtnzhhzznkvsmwq"

@@ -1,0 +1,16 @@
+id = "wtgqkqgwmrwthhyw"
+status = "active"
+group = ["snapshots"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "shall.toml in the directory of a snapshot is an unchanged copy of the configuration of the repository."
+
+[[link]]
+type = "refines"
+target = "gpkyztrxxrksmzwq"
+
+[[link]]
+type = "refines"
+target = "tyhxmwspwzwyjzmm"

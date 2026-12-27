@@ -1,0 +1,16 @@
+id = "thnyvxymwnwzrnxy"
+status = "active"
+group = ["commands", "filter"]
+labels = ["cli", "llr"]
+rationale = "Only then can shall say how many of them were left out."
+
+[content]
+text = "A filter is evaluated for all requirements that match --group and --labels, including those that are rejected or retired."
+
+[[link]]
+type = "refines"
+target = "jytxznjsrxxsskpr"
+
+[[link]]
+type = "refines"
+target = "rmjhytjxwsvzsmjn"

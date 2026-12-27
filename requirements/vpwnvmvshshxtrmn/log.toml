@@ -1,0 +1,28 @@
+[[entry]]
+id = "9eb17cec80230b785b0ad66726248674ab0cc4ab5726b09d460addd764d0ceb9"
+prev = []
+version = "a45753ed0f1342e2cad3f69f1b976e61bc1b3a3c7e88a774b08cc8b367ee5fa5"
+date = 2026-12-26T13:29:56Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the principles in the README"
+
+[entry.set]
+status = "draft"
+group = ["exchange"]
+labels = ["hlr"]
+rationale = "People and agents work in parallel and not always online."
+
+[[entry]]
+id = "9b7f68b82707ff33a72c0a2d3ea1e5a78f31b8930ba20b6ba36523b8238957ab"
+prev = [
+    "9eb17cec80230b785b0ad66726248674ab0cc4ab5726b09d460addd764d0ceb9",
+]
+version = "a45753ed0f1342e2cad3f69f1b976e61bc1b3a3c7e88a774b08cc8b367ee5fa5"
+date = 2026-12-26T14:14:14Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26"
+
+[entry.set]
+status = "active"

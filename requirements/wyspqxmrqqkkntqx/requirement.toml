@@ -1,0 +1,12 @@
+id = "wyspqxmrqqkkntqx"
+status = "active"
+group = ["commands", "terms"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall term show <term> [--log] outputs a term, also if it is removed, with --log together with its log. It fails if the term does not exist."
+
+[[link]]
+type = "refines"
+target = "nnrvskjzyqrkpzmr"

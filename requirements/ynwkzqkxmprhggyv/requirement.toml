@@ -1,0 +1,12 @@
+id = "ynwkzqkxmprhggyv"
+status = "active"
+group = ["integrity", "recovery"]
+labels = ["cli", "llr", "safety"]
+rationale = ""
+
+[content]
+text = "shall recover --history fails if the history is cut off, or if the result would still not be sound."
+
+[[link]]
+type = "refines"
+target = "pmjxnyvskzqrpsry"

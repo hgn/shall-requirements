@@ -1,0 +1,16 @@
+id = "tygqhgxqnmzhsjjv"
+status = "active"
+group = ["exchange", "conflicts"]
+labels = ["adr"]
+rationale = "That two people understand something different by a word is exactly what a glossary has to uncover. Rejected: the newer description wins, because nobody would notice."
+
+[content]
+text = "If two copies changed the same term and its state differs afterwards, this is a conflict, and shall asks for a decision as it does for requirements. The state consists of the spelling, the status, the description and the abbreviation."
+
+[[link]]
+type = "refines"
+target = "qgwthqvyxwhkpxnv"
+
+[[link]]
+type = "refines"
+target = "vnmvyqrqthyxnvnz"

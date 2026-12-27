@@ -1,0 +1,16 @@
+id = "whmwzxxrvzjxrgqk"
+status = "active"
+group = ["snapshots"]
+labels = ["llr"]
+rationale = ""
+
+[content]
+text = "With a snapshot, a requirement has the state after the log entry that the snapshot names. This includes all fields, links in both directions, the content and the time of the last change."
+
+[[link]]
+type = "refines"
+target = "phxqwxgntpkqrtnz"
+
+[[link]]
+type = "refines"
+target = "qyqjmrjkkgpkzjzn"

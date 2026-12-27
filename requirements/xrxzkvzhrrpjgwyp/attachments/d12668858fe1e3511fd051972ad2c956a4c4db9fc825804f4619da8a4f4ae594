@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Output of shall group --json",
+  "type": "object",
+  "properties": {
+    "groups": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "minItems": 1
+      }
+    },
+    "commit": {
+      "anyOf": [
+        {
+          "$ref": "common.json#/$defs/commit"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "notices": {
+      "$ref": "common.json#/$defs/findings"
+    },
+    "errors": {
+      "$ref": "common.json#/$defs/findings"
+    },
+    "sync-needed": {
+      "$ref": "common.json#/$defs/sync-needed"
+    }
+  },
+  "required": [
+    "groups"
+  ]
+}

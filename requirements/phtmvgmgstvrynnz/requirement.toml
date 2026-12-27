@@ -1,0 +1,16 @@
+id = "phtmvgmgstvrynnz"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall new --text <text> [<field option>]... -m <message> creates a requirement and prints its anchor."
+
+[[link]]
+type = "refines"
+target = "jzzhmhrtqkjrswwt"
+
+[[link]]
+type = "refines"
+target = "mswgsjkygspnkmvw"

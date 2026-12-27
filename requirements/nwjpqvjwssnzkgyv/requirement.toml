@@ -1,0 +1,16 @@
+id = "nwjpqvjwssnzkgyv"
+status = "active"
+group = ["integrity", "checks"]
+labels = ["check", "llr"]
+rationale = ""
+
+[content]
+text = "The error snapshot-ref is reported if a snapshot names a requirement or log entry that does not exist, or a version that does not belong to the entry."
+
+[[link]]
+type = "refines"
+target = "hvpnvhnyzsyvnkwn"
+
+[[link]]
+type = "refines"
+target = "nxqjgqmksrkszwhp"

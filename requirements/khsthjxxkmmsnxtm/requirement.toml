@@ -1,0 +1,16 @@
+id = "khsthjxxkmmsnxtm"
+status = "active"
+group = ["commands", "write"]
+labels = ["check", "cli", "llr"]
+rationale = ""
+
+[content]
+text = "A write command checks the whole repository before and after the change, and fails if there is an error other than remote-missing."
+
+[[link]]
+type = "refines"
+target = "gknnrshnyqtjqqkp"
+
+[[link]]
+type = "refines"
+target = "pqnphtwxrwvpztny"

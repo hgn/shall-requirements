@@ -1,0 +1,12 @@
+id = "zprxgyvhpwtnswvm"
+status = "active"
+group = ["commands", "filter"]
+labels = ["cli", "llr"]
+rationale = "Whoever writes a filter does not have to check whether a key exists."
+
+[content]
+text = "In a filter all keys of req always exist. Missing texts are empty strings, missing attachments are empty lists in both places, and missing custom fields have their default. The only exception are retired custom fields: they exist only in the content, and only if the requirement has them there."
+
+[[link]]
+type = "refines"
+target = "mvkqssjhszypxxwh"

@@ -1,0 +1,28 @@
+[[entry]]
+id = "08930de85c29145c6fd07621d9a7c0f4a7ce0b2d6e17b41ca642f0c086e55e45"
+prev = []
+version = "25e5dad0276a98b03901e74954d41fa7827d88b14918aabf5388ccc70d8b436f"
+date = 2026-12-26T19:12:24Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The two implementations differed: one refused it, the other one ignored it"
+
+[entry.set]
+status = "active"
+group = ["commands", "general"]
+labels = ["cli", "llr"]
+rationale = "It is most likely a typing error, and another label is missing."
+
+[[entry]]
+id = "e8c40d89802c9adeccf9fe356786b9711bc4091e6ed08e221fe6d6dc7287f83d"
+prev = [
+    "08930de85c29145c6fd07621d9a7c0f4a7ce0b2d6e17b41ca642f0c086e55e45",
+]
+version = "25e5dad0276a98b03901e74954d41fa7827d88b14918aabf5388ccc70d8b436f"
+date = 2026-12-26T19:12:24Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The rule makes this requirement concrete"
+link-add = [
+    "refines yvthprmxngwykngq",
+]

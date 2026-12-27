@@ -1,0 +1,8 @@
+id = "wppgjkkgksnkqwwn"
+status = "active"
+group = ["scope"]
+labels = ["hlr"]
+rationale = "Every project classifies its requirements differently."
+
+[content]
+text = "A project can add its own groups, labels and fields without a change to the standard."

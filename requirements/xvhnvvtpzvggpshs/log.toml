@@ -1,0 +1,28 @@
+[[entry]]
+id = "2d29a625021c571b53c1468caff3ea8dd7d19e6d5c6e8be4c38d3bcc66e98eda"
+prev = []
+version = "6b1c08de121c0dfd3b88e08008f727ca191f933302c2c35d2631448c1088fd58"
+date = 2026-12-26T17:48:04Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Question 5 of the first implementation: only the example showed it"
+
+[entry.set]
+status = "active"
+group = ["identity"]
+labels = ["format", "llr"]
+rationale = ""
+
+[[entry]]
+id = "fa91f7c64162f851d2744797b7992d54d7483ddc679a04924664f1a399896cb3"
+prev = [
+    "2d29a625021c571b53c1468caff3ea8dd7d19e6d5c6e8be4c38d3bcc66e98eda",
+]
+version = "6b1c08de121c0dfd3b88e08008f727ca191f933302c2c35d2631448c1088fd58"
+date = 2026-12-26T17:48:04Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The rule makes this requirement concrete"
+link-add = [
+    "refines pywrrwwnmjxyvxhk",
+]

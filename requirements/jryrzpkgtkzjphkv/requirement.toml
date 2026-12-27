@@ -1,0 +1,16 @@
+id = "jryrzpkgtkzjphkv"
+status = "active"
+group = ["partners"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "commit is the complete ID of the commit at which the partner is used."
+
+[[link]]
+type = "refines"
+target = "nzwwxskzvzzqvwjz"
+
+[[link]]
+type = "refines"
+target = "wzwjmsjxnyzxnhjy"

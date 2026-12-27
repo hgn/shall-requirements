@@ -1,0 +1,56 @@
+[[entry]]
+id = "a2b9ebd1057deab070eca6fa3450d8944ee63f03e410bbdb11eae84e8549b90e"
+prev = []
+version = "774847db1b09e32d43fc61037395fb15fe1ea08de93e62b9cc71f2c7b5cb8257"
+date = 2026-12-26T13:29:56Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Decision made while designing the standard"
+
+[entry.set]
+status = "draft"
+group = ["links"]
+labels = ["adr"]
+rationale = "Links to versions had to be confirmed after every change of the target. Whoever needs a fixed state takes a snapshot."
+
+[[entry]]
+id = "0ab43aea8ead4ea097ae3b64da149fe674939b7c064aec26ef798c149f25f624"
+prev = [
+    "a2b9ebd1057deab070eca6fa3450d8944ee63f03e410bbdb11eae84e8549b90e",
+]
+version = "774847db1b09e32d43fc61037395fb15fe1ea08de93e62b9cc71f2c7b5cb8257"
+date = 2026-12-26T13:29:57Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes the goal concrete"
+link-add = [
+    "refines sqzqzhznpgjzrrnk",
+]
+
+[[entry]]
+id = "ae23ee11a63393d0dad5b68f977d8eb7f33de0b3669ad939e3aa572b751e6271"
+prev = [
+    "0ab43aea8ead4ea097ae3b64da149fe674939b7c064aec26ef798c149f25f624",
+]
+version = "774847db1b09e32d43fc61037395fb15fe1ea08de93e62b9cc71f2c7b5cb8257"
+date = 2026-12-26T13:29:57Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Only makes sense together with this decision"
+link-add = [
+    "depends-on qyqjmrjkkgpkzjzn",
+]
+
+[[entry]]
+id = "04d0eaedd1fb8fcdfedbe46025ad5127ec8f1d52e411de010190f6ed686b5269"
+prev = [
+    "ae23ee11a63393d0dad5b68f977d8eb7f33de0b3669ad939e3aa572b751e6271",
+]
+version = "774847db1b09e32d43fc61037395fb15fe1ea08de93e62b9cc71f2c7b5cb8257"
+date = 2026-12-26T14:14:17Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26"
+
+[entry.set]
+status = "active"

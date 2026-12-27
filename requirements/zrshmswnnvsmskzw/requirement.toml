@@ -1,0 +1,16 @@
+id = "zrshmswnnvsmskzw"
+status = "active"
+group = ["integrity", "checks"]
+labels = ["check", "cli", "llr"]
+rationale = ""
+
+[content]
+text = "A new link to a requirement that cannot be found because a partner is missing is refused."
+
+[[link]]
+type = "refines"
+target = "jghgpzmsvpnszprw"
+
+[[link]]
+type = "refines"
+target = "pqnsqsxsxsknpjsh"

@@ -1,0 +1,12 @@
+id = "grppgmpyxrjqxvhp"
+status = "active"
+group = ["exchange"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "Except for exchanging states with other repositories, every command works without a network."
+
+[[link]]
+type = "refines"
+target = "vpwnvmvshshxtrmn"

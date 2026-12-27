@@ -1,0 +1,39 @@
+[[entry]]
+id = "4333f56eb73d0b83556d577def71faaf3c7ddbc0cf7a415d58533bf7c84293d6"
+prev = []
+version = "b7f96ada4cf9537a316ccb1041d61ebd49d98c6c81958c20db53410f07e59e74"
+date = 2026-12-26T13:29:55Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the principles in the README"
+
+[entry.set]
+status = "draft"
+group = ["scope"]
+labels = ["hlr"]
+rationale = "Small specialized tools with a clean interface can be combined and replaced. This is the Unix philosophy."
+
+[[entry]]
+id = "9f03c699d71ed29fe9e566cbf739abbd9c716525ac232a44ab5e1392e08590dc"
+prev = [
+    "4333f56eb73d0b83556d577def71faaf3c7ddbc0cf7a415d58533bf7c84293d6",
+]
+version = "b7f96ada4cf9537a316ccb1041d61ebd49d98c6c81958c20db53410f07e59e74"
+date = 2026-12-26T14:14:17Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26"
+
+[entry.set]
+status = "active"
+
+[[entry]]
+id = "1076f95266c8de148ff7ac3f89946b3b636826ba8e63a39bb9d4182efd09c948"
+prev = [
+    "9f03c699d71ed29fe9e566cbf739abbd9c716525ac232a44ab5e1392e08590dc",
+]
+version = "858dde861ed6ba6906854ccc410ea09c0c0e85b87d3c69d32c2ec9f9614da2ca"
+date = 2026-12-27T16:38:49Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen decided to add a glossary"

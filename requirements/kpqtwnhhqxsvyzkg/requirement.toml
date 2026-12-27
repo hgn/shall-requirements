@@ -1,0 +1,20 @@
+id = "kpqtwnhhqxsvyzkg"
+status = "active"
+group = ["commands", "compare"]
+labels = ["cli", "llr"]
+rationale = "Other systems store anchors next to code, tests or evidence and ask with this command what has to be looked at again."
+
+[content]
+text = "shall outdated <anchor>... reports which of the given anchors are no longer current."
+
+[[link]]
+type = "refines"
+target = "pkvvppmzsqvvsrhg"
+
+[[link]]
+type = "refines"
+target = "sgkwkpnswxnkyzsw"
+
+[[link]]
+type = "refines"
+target = "sqzqzhznpgjzrrnk"

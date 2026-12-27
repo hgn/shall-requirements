@@ -1,0 +1,26 @@
+id = "gksrwqnsypjhvyjm"
+status = "active"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = ""
+
+[content]
+text = "The JSON output of shall plumbing apply follows the attached schema."
+
+[[content.attachment]]
+name = "plumbing-apply"
+type = "application/json"
+hash = "420b92525adba42bd38639780ed58c4270ca7681b35f3a7f673db56a7f9050f4"
+description = "JSON Schema (draft 2020-12). References to common.json mean the schema with the shared definitions."
+
+[[link]]
+type = "depends-on"
+target = "mghmqtgrypmwhqwt"
+
+[[link]]
+type = "refines"
+target = "hjsrwkwkqhthszxz"
+
+[[link]]
+type = "refines"
+target = "hmmpnxmrgpwgqszm"

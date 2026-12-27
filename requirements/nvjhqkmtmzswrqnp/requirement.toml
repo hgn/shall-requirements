@@ -1,0 +1,12 @@
+id = "nvjhqkmtmzswrqnp"
+status = "active"
+group = ["config"]
+labels = ["format", "llr"]
+rationale = "The index reveals a missing requirement and a log whose latest entries were removed."
+
+[content]
+text = "shall.index has one line per requirement: its ID, a single space, and the ID of the head of its log. The lines are sorted by the ID of the requirement and end with LF. Without requirements the file is empty."
+
+[[link]]
+type = "refines"
+target = "pqnphtwxrwvpztny"

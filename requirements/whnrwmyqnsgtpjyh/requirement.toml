@@ -1,0 +1,12 @@
+id = "whnrwmyqnsgtpjyh"
+status = "active"
+group = ["exchange", "conflicts"]
+labels = ["cli", "llr"]
+rationale = "An agent can combine both sides in a single step."
+
+[content]
+text = "If there is exactly one conflict, field options can be added to --mine or --theirs. They change the selected state before it is recorded."
+
+[[link]]
+type = "refines"
+target = "xjpqgxnzhwspqvsr"

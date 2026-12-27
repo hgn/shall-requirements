@@ -1,0 +1,42 @@
+[[entry]]
+id = "b8a58addf7654b1b4cf10ca046319b193740263e4786532dbfdddf6d3db0ca91"
+prev = []
+version = "81f20fb66b8991d2e19442078eab891cfd234961555786f6db6db3d7c4437d6f"
+date = 2026-12-27T16:37:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "An abbreviation needs the same rule as a term"
+
+[entry.set]
+status = "active"
+group = ["terms"]
+labels = ["check", "llr"]
+rationale = "LHS must not have two meanings. Two copies can cause this when they are merged, although each of them was valid."
+
+[[entry]]
+id = "132879f7f8e9ec91ad415b64e301cc5cda1f1b4aeb1a67f28a7700b301cf54e4"
+prev = [
+    "b8a58addf7654b1b4cf10ca046319b193740263e4786532dbfdddf6d3db0ca91",
+]
+version = "81f20fb66b8991d2e19442078eab891cfd234961555786f6db6db3d7c4437d6f"
+date = 2026-12-27T16:37:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines qgwthqvyxwhkpxnv",
+]
+
+[[entry]]
+id = "303572f876432802ad9f2ab1f5d4ea92a047c576fd7a9a1826e2e3862de1de8c"
+prev = [
+    "132879f7f8e9ec91ad415b64e301cc5cda1f1b4aeb1a67f28a7700b301cf54e4",
+]
+version = "81f20fb66b8991d2e19442078eab891cfd234961555786f6db6db3d7c4437d6f"
+date = 2026-12-27T16:37:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines hysyvpvsmrjqjxnk",
+]

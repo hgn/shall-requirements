@@ -1,0 +1,16 @@
+id = "kjjxmgpqyjrkhjms"
+status = "active"
+group = ["exchange", "sync"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "If the history of a partner was rewritten, or a partner cannot be reached, shall sync keeps its earlier state, reports it and continues."
+
+[[link]]
+type = "refines"
+target = "qtqtsysrqrjmxxwk"
+
+[[link]]
+type = "refines"
+target = "wnjmrwjhjvgtzmjk"

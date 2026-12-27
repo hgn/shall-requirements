@@ -1,0 +1,42 @@
+[[entry]]
+id = "8fe1bb1b7b0447990f94e4a6f95eb81062f86ae0dc7ab5ec067dd807aea4645a"
+prev = []
+version = "271a493920f656671f7e9324ad2a8b339c1116886fde85409cb9a7e20a24153f"
+date = 2026-12-27T16:37:57Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "One line fits into every table"
+
+[entry.set]
+status = "active"
+group = ["terms"]
+labels = ["format", "llr"]
+rationale = "Two spaces instead of one would otherwise make a second term that looks the same."
+
+[[entry]]
+id = "4c21cba168b268adb8da9425a43817c532125263b940eb70d9862ace12f82d3f"
+prev = [
+    "8fe1bb1b7b0447990f94e4a6f95eb81062f86ae0dc7ab5ec067dd807aea4645a",
+]
+version = "271a493920f656671f7e9324ad2a8b339c1116886fde85409cb9a7e20a24153f"
+date = 2026-12-27T16:37:57Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines sttgjpxpxrstmyzh",
+]
+
+[[entry]]
+id = "dde7de2b3a755c29cb68c270419482320c00c50e93ee8e20aaf0ff58ea36c387"
+prev = [
+    "4c21cba168b268adb8da9425a43817c532125263b940eb70d9862ace12f82d3f",
+]
+version = "271a493920f656671f7e9324ad2a8b339c1116886fde85409cb9a7e20a24153f"
+date = 2026-12-27T16:37:57Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines qxgprnwqzkgpwqmg",
+]

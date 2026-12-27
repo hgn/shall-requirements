@@ -1,0 +1,16 @@
+id = "ksgvygwyvmjgrgqp"
+status = "active"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = "The same state then gives the same output in every implementation, and outputs can be compared."
+
+[content]
+text = "In JSON, the names in omitted and the IDs in a finding are sorted in ascending order by their characters."
+
+[[link]]
+type = "refines"
+target = "kxqwynszjszjkngy"
+
+[[link]]
+type = "refines"
+target = "sgpwzvkvqxqqqggj"

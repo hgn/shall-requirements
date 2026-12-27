@@ -1,0 +1,28 @@
+[[entry]]
+id = "b259eb605ab065e8c6f9182503ed73e34778db9781cfcaaa537f8aade39804aa"
+prev = []
+version = "13885ae64716e7089146670e5036ca6bccac3abf9685cfc403c6b20dbcc5e99a"
+date = 2026-12-27T15:51:06Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "It was unclear for which failures errors has to be present"
+
+[entry.set]
+status = "active"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = "The findings of a check belong to a repository, not to a wrong argument."
+
+[[entry]]
+id = "6844185e276a7684093a81182ce48da1a65d2c5cc1bc53d79a9cb0a63f529f96"
+prev = [
+    "b259eb605ab065e8c6f9182503ed73e34778db9781cfcaaa537f8aade39804aa",
+]
+version = "13885ae64716e7089146670e5036ca6bccac3abf9685cfc403c6b20dbcc5e99a"
+date = 2026-12-27T15:51:06Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The rule makes this requirement concrete"
+link-add = [
+    "refines htrmwhmhkhzyqtsp",
+]

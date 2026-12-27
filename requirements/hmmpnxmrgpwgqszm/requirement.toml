@@ -1,0 +1,12 @@
+id = "hmmpnxmrgpwgqszm"
+status = "active"
+group = ["interface", "json"]
+labels = ["cli", "json", "llr"]
+rationale = ""
+
+[content]
+text = "With --json, every command writes exactly one JSON object to standard output."
+
+[[link]]
+type = "refines"
+target = "stnxnwqpmpnqykjv"

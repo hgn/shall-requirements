@@ -1,0 +1,16 @@
+id = "sgpwzvkvqxqqqggj"
+status = "active"
+group = ["interface", "json"]
+labels = ["check", "json", "llr"]
+rationale = ""
+
+[content]
+text = "A finding in JSON has the keys code, message and ids, and the key terms if it concerns terms. Notices are in the key notices, errors in the key errors."
+
+[[link]]
+type = "refines"
+target = "sjhzhjyxtqsvsspk"
+
+[[link]]
+type = "refines"
+target = "stnxnwqpmpnqykjv"

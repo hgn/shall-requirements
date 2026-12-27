@@ -1,0 +1,12 @@
+id = "jnmkwzqpxpzhxjpm"
+status = "active"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = ""
+
+[content]
+text = "Every attachment in JSON also has its size in bytes. The size is not part of the version."
+
+[[link]]
+type = "refines"
+target = "ywmmxzhqwjyjpkyq"

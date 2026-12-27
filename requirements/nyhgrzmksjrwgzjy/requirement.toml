@@ -1,0 +1,12 @@
+id = "nyhgrzmksjrwgzjy"
+status = "active"
+group = ["commands", "compare"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall outdated reports an anchor as ended if the requirement is rejected or retired. This can apply together with changed."
+
+[[link]]
+type = "refines"
+target = "kpqtwnhhqxsvyzkg"

@@ -1,0 +1,12 @@
+id = "pkpmkrqktnssqhnp"
+status = "active"
+group = ["interface", "json"]
+labels = ["cli", "json", "llr"]
+rationale = "Every key costs an agent part of its context."
+
+[content]
+text = "shall show and shall list output a requirement in a short form by default. The option --full adds the rest."
+
+[[link]]
+type = "refines"
+target = "pjtnzhhzznkvsmwq"

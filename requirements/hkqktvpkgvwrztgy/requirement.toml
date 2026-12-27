@@ -1,0 +1,12 @@
+id = "hkqktvpkgvwrztgy"
+status = "active"
+group = ["log"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "set is a table with the new values of all fields outside of the content that the command changed."
+
+[[link]]
+type = "refines"
+target = "sqjhygyjzytrwxpr"

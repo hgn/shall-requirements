@@ -1,0 +1,43 @@
+[[entry]]
+id = "a9776967149bdb13b978bdfb85197de5d5fdf6749c32f28cf9bec03eb5ad5b8d"
+prev = []
+version = "f2b8afda334e65cb92f75f802dc4a3d2a4a2c47c60feb4239057f9e03b3e600e"
+date = 2026-12-26T14:19:08Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Decision made while designing the standard"
+
+[entry.set]
+status = "draft"
+group = ["attachments"]
+labels = ["adr", "format"]
+rationale = "A picture of a user interface can be the requirement itself or only explain it. The reader has to know which one it is."
+
+[[entry]]
+id = "44ce08f7f468b3aacda8150f30655dc35a7f0a148cc190e8e0629ebec40e4a63"
+prev = [
+    "a9776967149bdb13b978bdfb85197de5d5fdf6749c32f28cf9bec03eb5ad5b8d",
+]
+version = "f2b8afda334e65cb92f75f802dc4a3d2a4a2c47c60feb4239057f9e03b3e600e"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "refines qjvrmhjkxzxghkmg",
+    "refines sqzqzhznpgjzrrnk",
+]
+
+[[entry]]
+id = "d1dca0aa54d0f9d8568e888ee6467a724439c9ba134ad4fbb1372ab4325907b4"
+prev = [
+    "44ce08f7f468b3aacda8150f30655dc35a7f0a148cc190e8e0629ebec40e4a63",
+]
+version = "f2b8afda334e65cb92f75f802dc4a3d2a4a2c47c60feb4239057f9e03b3e600e"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"

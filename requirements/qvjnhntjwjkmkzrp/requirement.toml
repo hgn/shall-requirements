@@ -1,0 +1,16 @@
+id = "qvjnhntjwjkmkzrp"
+status = "active"
+group = ["fields"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "If content is true in the declaration of a custom field, the field is stored in the table content and is part of the version. Otherwise it is stored outside."
+
+[[link]]
+type = "refines"
+target = "mpnsyzkthwpmtjwy"
+
+[[link]]
+type = "refines"
+target = "sqttjzkkntphqvvq"

@@ -1,0 +1,16 @@
+id = "zqwxgzrtppnpgwjt"
+status = "active"
+group = ["exchange", "conflicts"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall sync fails if --mine and --theirs name a requirement twice, or one without a conflict."
+
+[[link]]
+type = "refines"
+target = "hpqvnzwzjvqvxkst"
+
+[[link]]
+type = "refines"
+target = "xjpqgxnzhwspqvsr"

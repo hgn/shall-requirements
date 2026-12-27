@@ -1,0 +1,16 @@
+id = "ryvhrqzqtsnmyxwt"
+status = "active"
+group = ["terms"]
+labels = ["adr"]
+rationale = "Clear keywords lead projects to a clean language and make them think about how binding a statement is. That also makes requirements easier to test. The capital letters tell a keyword from the ordinary word. A keyword counts for the statement it is used in, since a requirement can contain several statements."
+
+[content]
+text = "A new repository already contains the terms MUST, MUST NOT, SHOULD, SHOULD NOT and MAY."
+
+[[link]]
+type = "refines"
+target = "nnrvskjzyqrkpzmr"
+
+[[link]]
+type = "refines"
+target = "wnyhkrhypqrtjwwr"

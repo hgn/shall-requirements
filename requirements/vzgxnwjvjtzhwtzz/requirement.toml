@@ -1,0 +1,12 @@
+id = "vzgxnwjvjtzhwtzz"
+status = "active"
+group = ["exchange", "conflicts"]
+labels = ["llr"]
+rationale = "Only a person sees it, and it is never exchanged."
+
+[content]
+text = "The form of the temporary file for combining both sides is up to the implementation, as far as other requirements do not define it."
+
+[[link]]
+type = "refines"
+target = "kwgjvkjnmnrkmpmp"

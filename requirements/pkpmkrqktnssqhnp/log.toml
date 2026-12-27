@@ -1,0 +1,42 @@
+[[entry]]
+id = "c0d7e03724520cef0346bfc10fbfbf746fafe8e130f85ec5e5115ed4cef02507"
+prev = []
+version = "eb2f30e3e6bb52b47efc316a255ce991b4fd1ff53c307da9f609c645604fcb73"
+date = 2026-12-26T14:19:52Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the specification"
+
+[entry.set]
+status = "draft"
+group = ["interface", "json"]
+labels = ["cli", "json", "llr"]
+rationale = "Every key costs an agent part of its context."
+
+[[entry]]
+id = "70ad3b3e3ddff67597cdfbc6580c96362f62b5b22e256187bea163431cd42bb5"
+prev = [
+    "c0d7e03724520cef0346bfc10fbfbf746fafe8e130f85ec5e5115ed4cef02507",
+]
+version = "eb2f30e3e6bb52b47efc316a255ce991b4fd1ff53c307da9f609c645604fcb73"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "refines pjtnzhhzznkvsmwq",
+]
+
+[[entry]]
+id = "bef7baefe9c2ecba0181b6dca0e9a7d6cd8b6b4370ddebbe0858dbd88386d015"
+prev = [
+    "70ad3b3e3ddff67597cdfbc6580c96362f62b5b22e256187bea163431cd42bb5",
+]
+version = "eb2f30e3e6bb52b47efc316a255ce991b4fd1ff53c307da9f609c645604fcb73"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"

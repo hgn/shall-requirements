@@ -1,0 +1,2 @@
+[content]
+text = "A term that was changed on one side only is taken over from that side. If both sides changed it and its state is the same afterwards, only the logs are merged."

@@ -1,0 +1,20 @@
+id = "tkjkqmkhqphvhwms"
+status = "active"
+group = ["integrity", "checks"]
+labels = ["check", "llr"]
+rationale = ""
+
+[content]
+text = "The notice inactive-target is reported if a draft or active requirement refines or depends on one that is rejected or retired."
+
+[[link]]
+type = "refines"
+target = "hvpnvhnyzsyvnkwn"
+
+[[link]]
+type = "refines"
+target = "sqzqzhznpgjzrrnk"
+
+[[link]]
+type = "refines"
+target = "wsvsmrgywktxyhvj"

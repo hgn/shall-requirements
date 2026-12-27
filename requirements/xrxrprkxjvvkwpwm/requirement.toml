@@ -1,0 +1,24 @@
+id = "xrxrprkxjvvkwpwm"
+status = "active"
+group = ["integrity", "checks"]
+labels = ["check", "llr"]
+rationale = ""
+
+[content]
+text = "The error snapshot-hash is reported if the ID, the name of the directory, refs or config of a snapshot does not match."
+
+[[link]]
+type = "refines"
+target = "hvpnvhnyzsyvnkwn"
+
+[[link]]
+type = "refines"
+target = "kjqksvhxqrjkrqqj"
+
+[[link]]
+type = "refines"
+target = "tyhxmwspwzwyjzmm"
+
+[[link]]
+type = "refines"
+target = "tzwqgvkngjpkyhvk"

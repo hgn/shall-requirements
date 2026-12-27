@@ -1,0 +1,12 @@
+id = "rnjhyggkrkhkswnj"
+status = "active"
+group = ["commands", "terms"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall term modify <term> [--description <text>] [--abbreviation <text>] -m <message> changes a term. At least one of the two options is required. An empty --abbreviation removes the abbreviation."
+
+[[link]]
+type = "refines"
+target = "nnrvskjzyqrkpzmr"

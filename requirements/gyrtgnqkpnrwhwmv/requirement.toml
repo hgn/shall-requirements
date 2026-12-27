@@ -1,0 +1,16 @@
+id = "gyrtgnqkpnrwhwmv"
+status = "active"
+group = ["identity"]
+labels = ["llr", "safety"]
+rationale = "It ends with the status rejected or retired. Whoever refers to it can still look it up."
+
+[content]
+text = "A requirement is never deleted."
+
+[[link]]
+type = "refines"
+target = "jzzhmhrtqkjrswwt"
+
+[[link]]
+type = "refines"
+target = "qyqjmrjkkgpkzjzn"

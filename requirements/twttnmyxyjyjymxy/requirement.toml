@@ -1,0 +1,16 @@
+id = "twttnmyxyjyjymxy"
+status = "active"
+group = ["commands", "filter"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "A filter can find requirements by their links. \"llr\" in req.labels && !req.links.exists(l, l.type == \"refines\") finds low-level requirements without a parent, and \"hlr\" in req.labels && !req.backlinks.exists(l, l.type == \"refines\") finds goals that nothing refines."
+
+[[link]]
+type = "refines"
+target = "mvkqssjhszypxxwh"
+
+[[link]]
+type = "refines"
+target = "sqzqzhznpgjzrrnk"

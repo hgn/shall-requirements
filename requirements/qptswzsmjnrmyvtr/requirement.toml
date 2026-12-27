@@ -1,0 +1,16 @@
+id = "qptswzsmjnrmyvtr"
+status = "active"
+group = ["integrity", "history"]
+labels = ["check", "llr"]
+rationale = ""
+
+[content]
+text = "The notice history-repaired is reported if an earlier commit is not sound, but the current one is."
+
+[[link]]
+type = "refines"
+target = "hvpnvhnyzsyvnkwn"
+
+[[link]]
+type = "refines"
+target = "mtxmnwqpnpjjnsmv"

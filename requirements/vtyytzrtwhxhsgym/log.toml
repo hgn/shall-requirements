@@ -1,0 +1,28 @@
+[[entry]]
+id = "6ff41565e5c185110d009304155a7295f9b32f7a9447935719656ee175f8843c"
+prev = []
+version = "8f8f03b5a13b6d355119ea59cdc914e339e7aa8fe85cac1633770ab1f32ed912"
+date = 2026-12-26T17:48:05Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Question 5 of the first implementation: the empty list is needed for the replay"
+
+[entry.set]
+status = "active"
+group = ["log"]
+labels = ["format", "llr"]
+rationale = "Otherwise replaying the log would keep the illustration."
+
+[[entry]]
+id = "72f71e1a114c32df50c030edcf6b73b72d52fc0a0972bda399fba2328ad80b59"
+prev = [
+    "6ff41565e5c185110d009304155a7295f9b32f7a9447935719656ee175f8843c",
+]
+version = "8f8f03b5a13b6d355119ea59cdc914e339e7aa8fe85cac1633770ab1f32ed912"
+date = 2026-12-26T17:48:05Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The rule makes this requirement concrete"
+link-add = [
+    "refines ztztvwgpnkjjnmrg",
+]

@@ -1,0 +1,16 @@
+id = "pqnsqsxsxsknpjsh"
+status = "active"
+group = ["integrity", "checks"]
+labels = ["check", "llr"]
+rationale = "A server that cannot be reached must not stop the work."
+
+[content]
+text = "The error remote-missing prevents neither write commands nor an exchange. It is only reported."
+
+[[link]]
+type = "refines"
+target = "grppgmpyxrjqxvhp"
+
+[[link]]
+type = "refines"
+target = "gtyqngnxkwnxphwt"

@@ -1,0 +1,12 @@
+id = "qnsgjgpwprjpkgss"
+status = "active"
+group = ["commands", "general"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "The exit code is 1 if shall check found errors, shall outdated reported anchors, or shall sync or shall plumbing merge found conflicts that are not decided."
+
+[[link]]
+type = "refines"
+target = "pjtnzhhzznkvsmwq"

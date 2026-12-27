@@ -1,0 +1,16 @@
+id = "rnjmtwkrnwzpvsjt"
+status = "active"
+group = ["config"]
+labels = ["format", "git", "llr"]
+rationale = "Git would otherwise convert line endings, and the hashes would no longer match."
+
+[content]
+text = "The file .gitattributes contains the line \"* -text\"."
+
+[[link]]
+type = "refines"
+target = "pqnphtwxrwvpztny"
+
+[[link]]
+type = "refines"
+target = "vwjsxvnnmsmkgkqz"

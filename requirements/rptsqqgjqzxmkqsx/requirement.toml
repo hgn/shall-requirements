@@ -1,0 +1,16 @@
+id = "rptsqqgjqzxmkqsx"
+status = "active"
+group = ["exchange", "sync"]
+labels = ["adr", "cli"]
+rationale = "One command is easy to remember. Rejected: exchanging in the background after every change, because it can fail at any time and nobody is there to decide a conflict."
+
+[content]
+text = "shall sync is the only command needed to exchange changes, and nothing is exchanged without calling it."
+
+[[link]]
+type = "refines"
+target = "vpwnvmvshshxtrmn"
+
+[[link]]
+type = "refines"
+target = "zqjntttkygpwjnhs"

@@ -1,0 +1,16 @@
+id = "twrhnwmjxhpkwghq"
+status = "active"
+group = ["integrity", "checks"]
+labels = ["check", "llr"]
+rationale = ""
+
+[content]
+text = "The notice diverging is reported if the same requirement can be reached through several partners with different current versions."
+
+[[link]]
+type = "refines"
+target = "hvpnvhnyzsyvnkwn"
+
+[[link]]
+type = "refines"
+target = "zyqxxgrqnwjjjkqs"

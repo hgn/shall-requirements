@@ -1,0 +1,20 @@
+id = "tzwqgvkngjpkyhvk"
+status = "active"
+group = ["snapshots"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "The id of a snapshot is the hash of the table in meta.toml without the key id."
+
+[[link]]
+type = "refines"
+target = "ksnzwxthpnyhqqwp"
+
+[[link]]
+type = "refines"
+target = "pgkzkqvnqznyvvxk"
+
+[[link]]
+type = "refines"
+target = "pqnphtwxrwvpztny"

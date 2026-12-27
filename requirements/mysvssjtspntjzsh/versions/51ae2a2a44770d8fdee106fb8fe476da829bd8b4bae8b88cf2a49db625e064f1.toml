@@ -1,0 +1,2 @@
+[content]
+text = "shall diff compares two states. The first one is given with --since-snapshot <snapshot> or --since-commit <commit>, the second one with --until-snapshot <snapshot> or --until-commit <commit>. Without a second one, the first is compared with the current state. A snapshot can be compared with a commit. For each side, only one of the options can be given."

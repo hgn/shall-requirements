@@ -1,0 +1,12 @@
+id = "qmnrxykqtnvtnrkp"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall attach <id> <file> --description <text> [--content] [--name <name>] [--type <type>] -m <message> attaches a file. With --content it is binding, otherwise it is an illustration."
+
+[[link]]
+type = "refines"
+target = "vgvrgzrjgkrtwtjm"

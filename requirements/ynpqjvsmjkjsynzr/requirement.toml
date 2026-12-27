@@ -1,0 +1,8 @@
+id = "ynpqjvsmjkjsynzr"
+status = "active"
+group = ["exchange"]
+labels = ["hlr"]
+rationale = "Work must be possible without a server."
+
+[content]
+text = "The complete repository, with its history, is present in every copy."

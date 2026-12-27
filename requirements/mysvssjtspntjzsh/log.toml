@@ -1,0 +1,82 @@
+[[entry]]
+id = "729d3a0e7a4df4da52f4ce6a65a4c4e4850d89f35653cc7be73519b4cb315e2a"
+prev = []
+version = "270057e67d51f5760d185a61f29514467eaa9dae28ecde44531b16968471c623"
+date = 2026-12-26T14:19:37Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the specification"
+
+[entry.set]
+status = "draft"
+group = ["commands", "compare"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[[entry]]
+id = "117ae0407ffca54523199635f9a6e8633c428fc69e0ccf4ff0a9f57ea4948b57"
+prev = [
+    "729d3a0e7a4df4da52f4ce6a65a4c4e4850d89f35653cc7be73519b4cb315e2a",
+]
+version = "270057e67d51f5760d185a61f29514467eaa9dae28ecde44531b16968471c623"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "refines sqzqzhznpgjzrrnk",
+    "refines whmwzxxrvzjxrgqk",
+]
+
+[[entry]]
+id = "c6d898e8ad8d429ba191a8e0a0f5275a4659fb11358ca4692b6d45c0ff8659ab"
+prev = [
+    "117ae0407ffca54523199635f9a6e8633c428fc69e0ccf4ff0a9f57ea4948b57",
+]
+version = "270057e67d51f5760d185a61f29514467eaa9dae28ecde44531b16968471c623"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"
+
+[[entry]]
+id = "480f878691477fda5723dabacd78bbdc389aed7428e0af0f91c5a2fcb6294bb9"
+prev = [
+    "c6d898e8ad8d429ba191a8e0a0f5275a4659fb11358ca4692b6d45c0ff8659ab",
+]
+version = "51ae2a2a44770d8fdee106fb8fe476da829bd8b4bae8b88cf2a49db625e064f1"
+date = 2026-12-27T16:04:47Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "States are named by options now, and a commit can be compared too"
+
+[entry.set]
+rationale = "What changed since a commit is the usual question of an implementation that follows the requirements. No snapshot has to be taken for that."
+
+[[entry]]
+id = "5ef0790e551f830d9818f03525dee2070e44da1df48faf85c37270ae45153d1b"
+prev = [
+    "480f878691477fda5723dabacd78bbdc389aed7428e0af0f91c5a2fcb6294bb9",
+]
+version = "51ae2a2a44770d8fdee106fb8fe476da829bd8b4bae8b88cf2a49db625e064f1"
+date = 2026-12-27T16:04:47Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Applies the decision to shall diff"
+link-add = [
+    "refines yprmyrmnvvsgntqw",
+]
+
+[[entry]]
+id = "be29539058eb967f623bd69c3fbac9450905671eb586f96b26fe691e901a938e"
+prev = [
+    "5ef0790e551f830d9818f03525dee2070e44da1df48faf85c37270ae45153d1b",
+]
+version = "6bf0d217d23eb77792bf31257449acb8f279329aa70d5268f4126e1ae782ada1"
+date = 2026-12-27T16:16:19Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "A branch can be named too, and the current state is the same as in shall outdated"

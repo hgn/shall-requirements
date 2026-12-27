@@ -1,0 +1,12 @@
+id = "zvwvyxxwhghqwpxq"
+status = "active"
+group = ["identity"]
+labels = ["llr"]
+rationale = ""
+
+[content]
+text = "The ID of a requirement never changes and is never used for another requirement."
+
+[[link]]
+type = "refines"
+target = "qmtwtzrjyrnwvpnp"

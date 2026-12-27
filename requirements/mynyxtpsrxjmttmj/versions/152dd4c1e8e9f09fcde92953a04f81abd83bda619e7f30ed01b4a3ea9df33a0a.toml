@@ -1,0 +1,2 @@
+[content]
+text = "In the JSON output of shall diff of snapshots, from and to are the IDs of the snapshots, and to is null for the current state. In changed, fields names everything outside of the content that differs, including links. In affected, links lists the links that lead to the cause."

@@ -1,0 +1,12 @@
+id = "qjsjjnwnnxxqnnpp"
+status = "active"
+group = ["commands", "read"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall snapshot without an action lists all snapshots, the newest first."
+
+[[link]]
+type = "refines"
+target = "yhjvtvzvqgnpnxqm"

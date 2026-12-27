@@ -1,0 +1,12 @@
+id = "yymphhxpzgjpnmrp"
+status = "active"
+group = ["commands", "compare"]
+labels = ["cli", "llr"]
+rationale = "Work on tests or evidence may start before a requirement is active."
+
+[content]
+text = "shall outdated does not report that a requirement is a draft."
+
+[[link]]
+type = "refines"
+target = "kpqtwnhhqxsvyzkg"

@@ -1,0 +1,12 @@
+id = "xwhkpsqhnjwwmhrk"
+status = "active"
+group = ["links"]
+labels = ["check", "format", "llr"]
+rationale = ""
+
+[content]
+text = "A requirement has at most one link with the same type and the same target."
+
+[[link]]
+type = "refines"
+target = "nrxshgyxhygqpmth"

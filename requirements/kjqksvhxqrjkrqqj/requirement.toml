@@ -1,0 +1,16 @@
+id = "kjqksvhxqrjkrqqj"
+status = "active"
+group = ["snapshots"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "refs and config in meta.toml are the SHA-256 of the bytes of refs.txt and of shall.toml in the directory of the snapshot."
+
+[[link]]
+type = "refines"
+target = "pgkzkqvnqznyvvxk"
+
+[[link]]
+type = "refines"
+target = "pqnphtwxrwvpztny"

@@ -1,0 +1,8 @@
+id = "pqnphtwxrwvpztny"
+status = "active"
+group = ["integrity"]
+labels = ["hlr", "safety"]
+rationale = "Requirements are only worth something if they can be trusted."
+
+[content]
+text = "A change to stored requirements that bypasses shall does not go unnoticed."

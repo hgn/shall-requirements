@@ -1,0 +1,16 @@
+id = "nrtqpwhvvjqvzjhm"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "Setting a field to the value it has, setting a missing custom field to its default, or adding a link that exists is no change."
+
+[[link]]
+type = "refines"
+target = "ggzkvtqnxmkqjtvz"
+
+[[link]]
+type = "refines"
+target = "qtgkmxkhhmgtxtrg"

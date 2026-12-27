@@ -1,0 +1,12 @@
+id = "xvzzhsqjqgwyyrsk"
+status = "active"
+group = ["commands", "read"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "With --all, shall list also outputs requirements that are rejected or retired."
+
+[[link]]
+type = "refines"
+target = "kzrmstwxtwyqygps"

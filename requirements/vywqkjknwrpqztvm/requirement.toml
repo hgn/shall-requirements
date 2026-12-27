@@ -1,0 +1,16 @@
+id = "vywqkjknwrpqztvm"
+status = "active"
+group = ["terms"]
+labels = ["format", "llr"]
+rationale = "Two spaces instead of one would otherwise make a second term that looks the same."
+
+[content]
+text = "A term, its abbreviation and its description are plain text in a single line, without LF and tab. A term and an abbreviation contain no white space except single spaces between words."
+
+[[link]]
+type = "refines"
+target = "qxgprnwqzkgpwqmg"
+
+[[link]]
+type = "refines"
+target = "sttgjpxpxrstmyzh"

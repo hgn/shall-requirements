@@ -1,0 +1,42 @@
+[[entry]]
+id = "5034a3143b9311cfb76c2b20185ad56602de30047bc39c14b0685d73eeb8b751"
+prev = []
+version = "0333b60f58a5fb82ec9abf01904fc4af531beafcbe30e767a549e257e1eada4d"
+date = 2026-12-27T16:38:48Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "An agent must not decide on its own what a word means"
+
+[entry.set]
+status = "active"
+group = ["commands", "prime"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[[entry]]
+id = "80513f2d26ddcceadf174e20a955312c2e682508a1e4207a26fe732474dbb5f8"
+prev = [
+    "5034a3143b9311cfb76c2b20185ad56602de30047bc39c14b0685d73eeb8b751",
+]
+version = "0333b60f58a5fb82ec9abf01904fc4af531beafcbe30e767a549e257e1eada4d"
+date = 2026-12-27T16:38:48Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines xpznkmsnhmqjvnjx",
+]
+
+[[entry]]
+id = "476562596a1a289f88359dab9a95244afbbdfd6658210d0f82fd1df88c3857b6"
+prev = [
+    "80513f2d26ddcceadf174e20a955312c2e682508a1e4207a26fe732474dbb5f8",
+]
+version = "0333b60f58a5fb82ec9abf01904fc4af531beafcbe30e767a549e257e1eada4d"
+date = 2026-12-27T16:38:48Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines xyjwpwgmshkvmgrt",
+]

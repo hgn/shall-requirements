@@ -1,0 +1,16 @@
+id = "swjmkqrshjjtkhgp"
+status = "active"
+group = ["integrity", "checks"]
+labels = ["check", "llr"]
+rationale = ""
+
+[content]
+text = "The notice snapshot-name is reported if several snapshots have the same name."
+
+[[link]]
+type = "refines"
+target = "hvpnvhnyzsyvnkwn"
+
+[[link]]
+type = "refines"
+target = "pkzpythjqgwktzrv"

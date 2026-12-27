@@ -1,0 +1,12 @@
+id = "wkpythxvvhqwrkng"
+status = "active"
+group = ["commands", "read"]
+labels = ["cli", "llr"]
+rationale = "A single picture would fill the context of an agent."
+
+[content]
+text = "shall show lists attachments with name, type, size and description, but never outputs their data without being asked."
+
+[[link]]
+type = "refines"
+target = "knxwggrvykwthnjy"

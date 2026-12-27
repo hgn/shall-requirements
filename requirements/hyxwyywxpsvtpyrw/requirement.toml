@@ -1,0 +1,16 @@
+id = "hyxwyywxpsvtpyrw"
+status = "active"
+group = ["attachments"]
+labels = ["llr", "safety"]
+rationale = ""
+
+[content]
+text = "A file in attachments is never changed or removed."
+
+[[link]]
+type = "refines"
+target = "qyqjmrjkkgpkzjzn"
+
+[[link]]
+type = "refines"
+target = "zxgkqqmzwpzwxvmg"

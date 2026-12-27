@@ -1,0 +1,16 @@
+id = "rsxxvkzqhwryhspt"
+status = "active"
+group = ["commands", "compare"]
+labels = ["cli", "llr"]
+rationale = "It always means the current version, so the answer would always be the same."
+
+[content]
+text = "shall outdated refuses an ID without a version."
+
+[[link]]
+type = "refines"
+target = "hpkyzxxxsqqxwgzv"
+
+[[link]]
+type = "refines"
+target = "kpqtwnhhqxsvyzkg"

@@ -1,0 +1,67 @@
+[[entry]]
+id = "de2f389eab2d666fea121a82de858333828e4427c339992c91ee6a6b4d9e65fb"
+prev = []
+version = "92034cc7f0e5b8869a5bedf96d9451f367f44168eb8d859915886ebd107c19af"
+date = 2026-12-26T14:10:27Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Decision made while designing the standard"
+
+[entry.set]
+status = "draft"
+group = ["identity"]
+labels = ["adr"]
+rationale = "The files stay readable without shall, and Git shows changes line by line. Rejected: JSON, because long texts are hard to read in it, and a database, because Git could not merge it."
+
+[[entry]]
+id = "84fcd955fbfec3c4c8a241e5abb89357d0dba25327a8614dbbcae01a28c23315"
+prev = [
+    "de2f389eab2d666fea121a82de858333828e4427c339992c91ee6a6b4d9e65fb",
+]
+version = "92034cc7f0e5b8869a5bedf96d9451f367f44168eb8d859915886ebd107c19af"
+date = 2026-12-26T14:10:27Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes it concrete"
+link-add = [
+    "refines nzhhzhtxrvsghmgk",
+]
+
+[[entry]]
+id = "85bec211806de6a2f4480b7f9b6b4f98d15a3a182cba959e37375205d8c62966"
+prev = [
+    "84fcd955fbfec3c4c8a241e5abb89357d0dba25327a8614dbbcae01a28c23315",
+]
+version = "92034cc7f0e5b8869a5bedf96d9451f367f44168eb8d859915886ebd107c19af"
+date = 2026-12-26T14:14:15Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26"
+
+[entry.set]
+status = "active"
+
+[[entry]]
+id = "796b9613318476f8e15b47f722572de90b0e5dd2603a1bba26378a6e57251dca"
+prev = [
+    "85bec211806de6a2f4480b7f9b6b4f98d15a3a182cba959e37375205d8c62966",
+]
+version = "92034cc7f0e5b8869a5bedf96d9451f367f44168eb8d859915886ebd107c19af"
+date = 2026-12-26T14:20:05Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Sort the requirement into the extended groups and labels"
+
+[entry.set]
+labels = ["adr", "format"]
+
+[[entry]]
+id = "b64ef5b86cfb8b36e5a2e9ef842332f3bf530a82498f7866f4aaf31c5f69778b"
+prev = [
+    "796b9613318476f8e15b47f722572de90b0e5dd2603a1bba26378a6e57251dca",
+]
+version = "f6e7a97aa9c89349b1ad156553fcf0f86e21ed769dffc6fca1ef6c345b948c5b"
+date = 2026-12-27T16:38:49Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "A term needs no versions and attachments, so a file is enough"

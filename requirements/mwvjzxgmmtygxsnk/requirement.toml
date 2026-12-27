@@ -1,0 +1,12 @@
+id = "mwvjzxgmmtygxsnk"
+status = "active"
+group = ["commands", "prime"]
+labels = ["cli", "llr"]
+rationale = "The context of an agent gets summarized, and the rules can get lost."
+
+[content]
+text = "shall prime advises to run it again if its text is no longer in the context."
+
+[[link]]
+type = "refines"
+target = "xyjwpwgmshkvmgrt"

@@ -1,0 +1,12 @@
+id = "hyjtsmnkhwzrgntn"
+status = "active"
+group = ["exchange", "conflicts"]
+labels = ["cli", "llr", "safety"]
+rationale = ""
+
+[content]
+text = "All conflicts have to be decided in one call. Before that, nothing is recorded or sent."
+
+[[link]]
+type = "refines"
+target = "wntwqhrvhsvnywhs"

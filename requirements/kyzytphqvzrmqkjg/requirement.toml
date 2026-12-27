@@ -1,0 +1,16 @@
+id = "kyzytphqvzrmqkjg"
+status = "active"
+group = ["commands", "compare"]
+labels = ["check", "cli", "llr"]
+rationale = ""
+
+[content]
+text = "If a requirement named by one of the anchors has errors, shall outdated reports them, also if the anchor is current."
+
+[[link]]
+type = "refines"
+target = "gyyyhjxkrzwnjsjp"
+
+[[link]]
+type = "refines"
+target = "kpqtwnhhqxsvyzkg"

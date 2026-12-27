@@ -1,0 +1,12 @@
+id = "qwtngkxwrxqzngmx"
+status = "active"
+group = ["identity"]
+labels = ["llr", "safety"]
+rationale = ""
+
+[content]
+text = "A file in versions is never changed or removed."
+
+[[link]]
+type = "refines"
+target = "vwrmnpythxrmwtmn"

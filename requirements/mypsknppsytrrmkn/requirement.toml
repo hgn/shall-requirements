@@ -1,0 +1,16 @@
+id = "mypsknppsytrrmkn"
+status = "active"
+group = ["integrity", "history"]
+labels = ["check", "llr"]
+rationale = ""
+
+[content]
+text = "The notice history-incomplete is reported if the history is cut off, for example in a shallow clone, and could only be examined up to that point."
+
+[[link]]
+type = "refines"
+target = "hvpnvhnyzsyvnkwn"
+
+[[link]]
+type = "refines"
+target = "mtxmnwqpnpjjnsmv"

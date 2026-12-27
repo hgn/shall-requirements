@@ -1,0 +1,56 @@
+[[entry]]
+id = "f7e3c07bb06620ff48021f14e0f34f196e8ab6e71e025a0eb769fe68521dd6e9"
+prev = []
+version = "81848ebf0a557722538915015f0d2200cd8378521752ef6fca6537ad499a9319"
+date = 2026-12-27T16:37:55Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen chose the hash as the name of the file"
+
+[entry.set]
+status = "active"
+group = ["terms"]
+labels = ["format", "llr"]
+rationale = "A term can contain a slash or be longer than a name of a file may be. SPS and sps get the same file, so nobody can define both. Rejected: a readable name, because the conversion of special characters would have to be defined."
+
+[[entry]]
+id = "72bbe7d859ad57079df2a1db5f2d87cc653d255e61d0663096a507c14b26ea4a"
+prev = [
+    "f7e3c07bb06620ff48021f14e0f34f196e8ab6e71e025a0eb769fe68521dd6e9",
+]
+version = "81848ebf0a557722538915015f0d2200cd8378521752ef6fca6537ad499a9319"
+date = 2026-12-27T16:37:55Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines qjmzhkvvkgjrqpxg",
+]
+
+[[entry]]
+id = "fed6958a6c5b4e1498534a14fd1ca0394740594fea798b2e8947164d18b9cf5b"
+prev = [
+    "72bbe7d859ad57079df2a1db5f2d87cc653d255e61d0663096a507c14b26ea4a",
+]
+version = "81848ebf0a557722538915015f0d2200cd8378521752ef6fca6537ad499a9319"
+date = 2026-12-27T16:37:56Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines kknnxhswsqxzgqjz",
+]
+
+[[entry]]
+id = "9e414aff801c3517a06d2056528205f4759c1f9217eabff6a41bc760323cae7a"
+prev = [
+    "fed6958a6c5b4e1498534a14fd1ca0394740594fea798b2e8947164d18b9cf5b",
+]
+version = "81848ebf0a557722538915015f0d2200cd8378521752ef6fca6537ad499a9319"
+date = 2026-12-27T16:37:56Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines qgwthqvyxwhkpxnv",
+]

@@ -1,0 +1,12 @@
+id = "vjmpvzymgwmypswv"
+status = "active"
+group = ["identity"]
+labels = ["format", "llr"]
+rationale = "None of these letters occurs in a hexadecimal number, so even a shortened ID cannot be confused with a commit, a snapshot or a version. Letters that look like digits and most vowels are left out. 64 random bits make a collision among a million requirements less likely than 1 in 30 million."
+
+[content]
+text = "The ID of a requirement consists of 16 characters, each one chosen at random from the 16 letters ghjkmnpqrstvwxyz. It always has this length and is written in lowercase without separators."
+
+[[link]]
+type = "refines"
+target = "qmtwtzrjyrnwvpnp"

@@ -1,0 +1,16 @@
+id = "tvkggnyxttpxxstw"
+status = "active"
+group = ["commands", "general"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "The option --group takes the path of a group joined with colons."
+
+[[link]]
+type = "refines"
+target = "hrxwwrrzpxzhksyp"
+
+[[link]]
+type = "refines"
+target = "mswgsjkygspnkmvw"

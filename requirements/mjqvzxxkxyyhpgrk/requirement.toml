@@ -1,0 +1,12 @@
+id = "mjqvzxxkxyyhpgrk"
+status = "active"
+group = ["integrity"]
+labels = ["adr"]
+rationale = "The new version is signal enough. Rejected: falling back to draft when the content changes."
+
+[content]
+text = "The status of a requirement never changes as a side effect of another change."
+
+[[link]]
+type = "refines"
+target = "jzzhmhrtqkjrswwt"

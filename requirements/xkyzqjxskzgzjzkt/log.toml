@@ -1,0 +1,28 @@
+[[entry]]
+id = "3808e6bc530e4f6ae8512ab6cd37702feadaf3d874ced88341fc830b47f3e3d4"
+prev = []
+version = "322e63ee1c4256cd06566ae070403f1749ef6ae5150d5d4cd442a4815fb345fc"
+date = 2026-12-27T16:38:00Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The log records changes in the same way as for requirements"
+
+[entry.set]
+status = "active"
+group = ["terms"]
+labels = ["llr"]
+rationale = ""
+
+[[entry]]
+id = "82ef3cae3d3079cfc5cf01380fef6c3973c1fa43ef084da4fad9253ae233244c"
+prev = [
+    "3808e6bc530e4f6ae8512ab6cd37702feadaf3d874ced88341fc830b47f3e3d4",
+]
+version = "322e63ee1c4256cd06566ae070403f1749ef6ae5150d5d4cd442a4815fb345fc"
+date = 2026-12-27T16:38:00Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines kvtmjwnwtvjwknxq",
+]

@@ -1,0 +1,12 @@
+id = "skknmsqtqwwvpgsr"
+status = "active"
+group = ["config"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "Every command that changes a requirement updates shall.index in the same commit."
+
+[[link]]
+type = "refines"
+target = "nvjhqkmtmzswrqnp"

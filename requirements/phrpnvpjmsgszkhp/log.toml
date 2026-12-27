@@ -1,0 +1,43 @@
+[[entry]]
+id = "32bbaffef5d0de962a0f82d58e34d0cebe92f39160f37ea8f69c906c8dfd97cd"
+prev = []
+version = "cb411ffe3e434660cce5214b7c00520241fa1db1eead3c01e683f12fc3a5c4e7"
+date = 2026-12-26T14:19:51Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the specification"
+
+[entry.set]
+status = "draft"
+group = ["interface", "json"]
+labels = ["cli", "json", "llr"]
+rationale = "The same command always has the same output."
+
+[[entry]]
+id = "b0f7dab25a813f37040f35fe725fd4e4bfdde596b812045b163b325b5d25fca6"
+prev = [
+    "32bbaffef5d0de962a0f82d58e34d0cebe92f39160f37ea8f69c906c8dfd97cd",
+]
+version = "cb411ffe3e434660cce5214b7c00520241fa1db1eead3c01e683f12fc3a5c4e7"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "refines hpqvnzwzjvqvxkst",
+    "refines stnxnwqpmpnqykjv",
+]
+
+[[entry]]
+id = "7b119a903332898d52c013248d390af267b8d00448cc921e8295d2065971d3b9"
+prev = [
+    "b0f7dab25a813f37040f35fe725fd4e4bfdde596b812045b163b325b5d25fca6",
+]
+version = "cb411ffe3e434660cce5214b7c00520241fa1db1eead3c01e683f12fc3a5c4e7"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"

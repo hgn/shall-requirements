@@ -1,0 +1,16 @@
+id = "gtyqngnxkwnxphwt"
+status = "active"
+group = ["integrity", "checks"]
+labels = ["check", "llr"]
+rationale = ""
+
+[content]
+text = "The error remote-missing is reported if a partner has not been fetched at the recorded commit."
+
+[[link]]
+type = "refines"
+target = "hvpnvhnyzsyvnkwn"
+
+[[link]]
+type = "refines"
+target = "jryrzpkgtkzjphkv"

@@ -1,0 +1,42 @@
+[[entry]]
+id = "ed39fd556d20872901cb1db0c610e31250f27c9fe7cbe80e5f696abf3f44b262"
+prev = []
+version = "059d91e95f4b22ed36b65fa67430fedffc2ca73a3b6a69fccf02be2cf1154865"
+date = 2026-12-26T17:48:07Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Question 1 of the first implementation: left open on purpose"
+
+[entry.set]
+status = "active"
+group = ["partners"]
+labels = ["llr"]
+rationale = "It is never exchanged and can be fetched again."
+
+[[entry]]
+id = "87449304e02e62748c1e75e40ca2ad48492d4bffc9f92a79b5dbd0a141fee72f"
+prev = [
+    "ed39fd556d20872901cb1db0c610e31250f27c9fe7cbe80e5f696abf3f44b262",
+]
+version = "059d91e95f4b22ed36b65fa67430fedffc2ca73a3b6a69fccf02be2cf1154865"
+date = 2026-12-26T17:48:07Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The rule makes this requirement concrete"
+link-add = [
+    "refines zyqxxgrqnwjjjkqs",
+]
+
+[[entry]]
+id = "2efba4eb07e10f946b22ff83f9bceca0b8d3ffc1201a48c5d6dcaab5cf71e35e"
+prev = [
+    "87449304e02e62748c1e75e40ca2ad48492d4bffc9f92a79b5dbd0a141fee72f",
+]
+version = "059d91e95f4b22ed36b65fa67430fedffc2ca73a3b6a69fccf02be2cf1154865"
+date = 2026-12-26T17:48:07Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The rule makes this requirement concrete"
+link-add = [
+    "refines nzhhzhtxrvsghmgk",
+]

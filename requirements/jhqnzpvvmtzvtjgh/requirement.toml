@@ -1,0 +1,12 @@
+id = "jhqnzpvvmtzvtjgh"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "The target of a link is given as an ID. An anchor is refused."
+
+[[link]]
+type = "refines"
+target = "ywyhtpvyrjgvrhpp"

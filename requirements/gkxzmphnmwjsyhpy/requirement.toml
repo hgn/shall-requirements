@@ -1,0 +1,12 @@
+id = "gkxzmphnmwjsyhpy"
+status = "active"
+group = ["fields"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "A new requirement has the status draft, unless another one is given."
+
+[[link]]
+type = "refines"
+target = "ywktvtmqjrkvjxmj"

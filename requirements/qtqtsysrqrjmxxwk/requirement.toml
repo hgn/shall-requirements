@@ -1,0 +1,16 @@
+id = "qtqtsysrqrjmxxwk"
+status = "active"
+group = ["integrity", "checks"]
+labels = ["check", "llr"]
+rationale = ""
+
+[content]
+text = "The notice remote-unreachable is reported if shall sync cannot fetch a partner."
+
+[[link]]
+type = "refines"
+target = "hvpnvhnyzsyvnkwn"
+
+[[link]]
+type = "refines"
+target = "xznmsgywhxpvsvyv"

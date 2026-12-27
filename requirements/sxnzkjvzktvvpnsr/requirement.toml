@@ -1,0 +1,16 @@
+id = "sxnzkjvzktvvpnsr"
+status = "active"
+group = ["commands", "compare"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall outdated compares with the commit that is checked out, or with the state given with one of the options --snapshot <snapshot>, --commit <commit> and --branch <branch>. Only one of them can be given."
+
+[[link]]
+type = "refines"
+target = "kpqtwnhhqxsvyzkg"
+
+[[link]]
+type = "refines"
+target = "yprmyrmnvvsgntqw"

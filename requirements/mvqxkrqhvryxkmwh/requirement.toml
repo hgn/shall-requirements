@@ -1,0 +1,12 @@
+id = "mvqxkrqhvryxkmwh"
+status = "active"
+group = ["config"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "At its top level, a Shall repository contains shall.toml, shall.index and .gitattributes, and the directories requirements, snapshots and terms if they have content. Other files at the top level are ignored."
+
+[[link]]
+type = "refines"
+target = "qjmzhkvvkgjrqpxg"

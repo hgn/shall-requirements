@@ -1,0 +1,12 @@
+id = "gyxtyqzktgjyhqkn"
+status = "active"
+group = ["integrity", "history"]
+labels = ["check", "llr"]
+rationale = ""
+
+[content]
+text = "Commits are ignored if neither they nor any of their ancestors have a shall.toml."
+
+[[link]]
+type = "refines"
+target = "mtxmnwqpnpjjnsmv"

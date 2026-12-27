@@ -1,0 +1,16 @@
+id = "wgpwyjqhvvjykgty"
+status = "active"
+group = ["exchange", "merge"]
+labels = ["llr"]
+rationale = ""
+
+[content]
+text = "The snapshots of both sides are kept in a merge. The same name on both sides is reported with the notice snapshot-name."
+
+[[link]]
+type = "refines"
+target = "swjmkqrshjjtkhgp"
+
+[[link]]
+type = "refines"
+target = "yttwxzttvytnsqsx"

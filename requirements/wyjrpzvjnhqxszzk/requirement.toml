@@ -1,0 +1,16 @@
+id = "wyjrpzvjnhqxszzk"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "Without --name, the name of an attachment is the name of the file in lowercase without its extension. Every run of characters that are not allowed becomes one hyphen, and there is none at the beginning or the end. Main View (v2).png becomes main-view-v2."
+
+[[link]]
+type = "refines"
+target = "mytmjrpptqyvmpzz"
+
+[[link]]
+type = "refines"
+target = "qmnrxykqtnvtnrkp"

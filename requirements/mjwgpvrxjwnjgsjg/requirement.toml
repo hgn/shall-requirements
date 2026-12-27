@@ -1,0 +1,12 @@
+id = "mjwgpvrxjwnjgsjg"
+status = "active"
+group = ["exchange", "sync"]
+labels = ["cli", "git", "llr"]
+rationale = ""
+
+[content]
+text = "The origin is the repository with which all copies exchange their changes. shall clone sets it, and so does the first shall sync <url>."
+
+[[link]]
+type = "refines"
+target = "rptsqqgjqzxmkqsx"

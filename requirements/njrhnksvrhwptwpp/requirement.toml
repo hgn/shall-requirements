@@ -1,0 +1,12 @@
+id = "njrhnksvrhwptwpp"
+status = "active"
+group = ["fields"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "group is the path of exactly one declared group, or an empty list. A requirement belongs to its group and to all parents of it."
+
+[[link]]
+type = "refines"
+target = "wppgjkkgksnkqwwn"

@@ -1,0 +1,12 @@
+id = "vwrmnpythxrmwtmn"
+status = "active"
+group = ["identity"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "When the content of a requirement changes, its previous content is stored in the file versions/<version>.toml in the directory of the requirement. The file contains the table content and nothing else."
+
+[[link]]
+type = "refines"
+target = "qyqjmrjkkgpkzjzn"

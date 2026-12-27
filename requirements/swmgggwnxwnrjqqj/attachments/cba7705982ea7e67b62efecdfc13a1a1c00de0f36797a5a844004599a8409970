@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Output of shall plumbing branch --json",
+  "type": "object",
+  "properties": {
+    "current": {
+      "type": "string"
+    },
+    "branches": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "notices": {
+      "$ref": "common.json#/$defs/findings"
+    },
+    "errors": {
+      "$ref": "common.json#/$defs/findings"
+    },
+    "sync-needed": {
+      "$ref": "common.json#/$defs/sync-needed"
+    }
+  },
+  "required": [
+    "current",
+    "branches"
+  ]
+}

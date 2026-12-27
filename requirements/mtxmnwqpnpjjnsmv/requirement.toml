@@ -1,0 +1,12 @@
+id = "mtxmnwqpnpjjnsmv"
+status = "active"
+group = ["integrity", "history"]
+labels = ["check", "cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall check --history examines whether all commits that lead to the current one are sound."
+
+[[link]]
+type = "refines"
+target = "ghqmxxmvvmjwxgxq"

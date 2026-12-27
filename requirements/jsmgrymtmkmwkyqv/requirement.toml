@@ -1,0 +1,12 @@
+id = "jsmgrymtmkmwkyqv"
+status = "active"
+group = ["commands", "filter"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "In a filter, names with a hyphen are written in brackets, for example req[\"x-team\"]."
+
+[[link]]
+type = "refines"
+target = "mvkqssjhszypxxwh"

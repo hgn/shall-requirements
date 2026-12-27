@@ -1,0 +1,16 @@
+id = "sjjmtgywpptjnjth"
+status = "active"
+group = ["integrity", "recovery"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall recover names the commits whose changes are taken back. They stay in the Git history."
+
+[[link]]
+type = "refines"
+target = "jknjqqqhpvhvvnyw"
+
+[[link]]
+type = "refines"
+target = "vvmtmygnmxvgpqnq"

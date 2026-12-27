@@ -1,0 +1,12 @@
+id = "rmjhytjxwsvzsmjn"
+status = "active"
+group = ["commands", "read"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "If shall list is given several conditions, all of them have to be met."
+
+[[link]]
+type = "refines"
+target = "kzrmstwxtwyqygps"

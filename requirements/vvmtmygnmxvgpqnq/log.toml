@@ -1,0 +1,28 @@
+[[entry]]
+id = "cf5ae7f99d51fe0a29cbbdce3c7861ea7be62a568defaf0e5d642416536703e9"
+prev = []
+version = "4ae4ca9d6aafdae00953e3ba0648504a60332030559cb919a5e53728fa2571e6"
+date = 2026-12-26T14:19:07Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the principles in the README"
+
+[entry.set]
+status = "draft"
+group = ["integrity"]
+labels = ["hlr", "safety"]
+rationale = "Trust in a tool is gone after the first loss."
+
+[[entry]]
+id = "27b74979db278cd1846b94e4da5ce0b0f3c0bc9340ef8ec42283bfa11c013407"
+prev = [
+    "cf5ae7f99d51fe0a29cbbdce3c7861ea7be62a568defaf0e5d642416536703e9",
+]
+version = "4ae4ca9d6aafdae00953e3ba0648504a60332030559cb919a5e53728fa2571e6"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"

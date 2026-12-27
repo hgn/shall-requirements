@@ -1,0 +1,16 @@
+id = "qwwzjywwvthpmyjr"
+status = "active"
+group = ["commands", "partners"]
+labels = ["cli", "llr", "safety"]
+rationale = ""
+
+[content]
+text = "shall remote update refuses a commit that is neither before nor after the recorded one in the history, unless --accept-rewritten is given."
+
+[[link]]
+type = "refines"
+target = "jswwpvgytvryghjj"
+
+[[link]]
+type = "refines"
+target = "pqnphtwxrwvpztny"

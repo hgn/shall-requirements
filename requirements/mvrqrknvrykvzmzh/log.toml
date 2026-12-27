@@ -1,0 +1,70 @@
+[[entry]]
+id = "f59a08e57132bdafffbfd708d72881ba86d0c0d942fb4d584661c49c6ebd49ad"
+prev = []
+version = "0493e2a34ca245e237bed3312fb25fdb0a74540967afbf36444ac453aa989174"
+date = 2026-12-27T15:51:04Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Neither list named the two commands, and it was unclear whether they output the reminder"
+
+[entry.set]
+status = "active"
+group = ["commands", "general"]
+labels = ["cli", "llr"]
+rationale = "Rules for one of the two kinds do not apply to them unless they name them."
+
+[[entry]]
+id = "78eeae096a55306bca85fe7a02e7e90366106e2150ca4134704bda16681a73ca"
+prev = [
+    "f59a08e57132bdafffbfd708d72881ba86d0c0d942fb4d584661c49c6ebd49ad",
+]
+version = "0493e2a34ca245e237bed3312fb25fdb0a74540967afbf36444ac453aa989174"
+date = 2026-12-27T15:51:05Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The rule makes this requirement concrete"
+link-add = [
+    "refines nmtkxthyhwhmvxsy",
+]
+
+[[entry]]
+id = "7a6bde99229b38df608ed4ad9fae173bc40b73b1203d84b547f0d74db9e504a9"
+prev = [
+    "78eeae096a55306bca85fe7a02e7e90366106e2150ca4134704bda16681a73ca",
+]
+version = "0493e2a34ca245e237bed3312fb25fdb0a74540967afbf36444ac453aa989174"
+date = 2026-12-27T15:51:05Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The rule makes this requirement concrete"
+link-add = [
+    "refines wxxnthvqkkqxhmrg",
+]
+
+[[entry]]
+id = "d71705996e44f2a21775f4d16bf81850b667e3894d34b91337f5621c78725c56"
+prev = [
+    "7a6bde99229b38df608ed4ad9fae173bc40b73b1203d84b547f0d74db9e504a9",
+]
+version = "0493e2a34ca245e237bed3312fb25fdb0a74540967afbf36444ac453aa989174"
+date = 2026-12-27T15:51:05Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The rule makes this requirement concrete"
+link-add = [
+    "refines wznjnmnmxmygxrsz",
+]
+
+[[entry]]
+id = "c0b848942b14bc4489870e420b639de394c4e02f221a572c7f5edda6756af72f"
+prev = [
+    "d71705996e44f2a21775f4d16bf81850b667e3894d34b91337f5621c78725c56",
+]
+version = "0493e2a34ca245e237bed3312fb25fdb0a74540967afbf36444ac453aa989174"
+date = 2026-12-27T15:51:05Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The rule makes this requirement concrete"
+link-add = [
+    "refines thtttvzwnwkrqqkp",
+]

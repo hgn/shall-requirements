@@ -1,0 +1,16 @@
+id = "jyvvmrpmvjspyhhq"
+status = "active"
+group = ["commands", "general"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "If a shortened ID matches more than one candidate, the command fails and lists them."
+
+[[link]]
+type = "refines"
+target = "hpqvnzwzjvqvxkst"
+
+[[link]]
+type = "refines"
+target = "yjzrnjwjhmyhvmkv"

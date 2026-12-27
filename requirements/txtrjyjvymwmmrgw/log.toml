@@ -1,0 +1,43 @@
+[[entry]]
+id = "165326657fe6ebbb904ee17e9cc942e29ef536935112d136043af0c79e8c1220"
+prev = []
+version = "6eec0237791ce83cff17aa3965d078b3fb7c5de1f7b45e5bc1134b438dba2d08"
+date = 2026-12-26T14:19:14Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the specification"
+
+[entry.set]
+status = "draft"
+group = ["links"]
+labels = ["llr"]
+rationale = "Two stored directions could contradict each other."
+
+[[entry]]
+id = "8236f24c9dfe784197154bae81f15f08401fa210e283a8024e8a9f915bd7c995"
+prev = [
+    "165326657fe6ebbb904ee17e9cc942e29ef536935112d136043af0c79e8c1220",
+]
+version = "6eec0237791ce83cff17aa3965d078b3fb7c5de1f7b45e5bc1134b438dba2d08"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "refines nrxshgyxhygqpmth",
+    "refines sqzqzhznpgjzrrnk",
+]
+
+[[entry]]
+id = "7c198022325b9841f04636036c2c3cd91ec1f9bf36d76b33776ea72fd7a69a92"
+prev = [
+    "8236f24c9dfe784197154bae81f15f08401fa210e283a8024e8a9f915bd7c995",
+]
+version = "6eec0237791ce83cff17aa3965d078b3fb7c5de1f7b45e5bc1134b438dba2d08"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"

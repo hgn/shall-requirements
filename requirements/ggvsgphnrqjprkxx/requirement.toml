@@ -1,0 +1,20 @@
+id = "ggvsgphnrqjprkxx"
+status = "active"
+group = ["integrity", "checks"]
+labels = ["check", "llr"]
+rationale = ""
+
+[content]
+text = "The error gitattributes is reported if .gitattributes violates one of its rules."
+
+[[link]]
+type = "refines"
+target = "hvpnvhnyzsyvnkwn"
+
+[[link]]
+type = "refines"
+target = "jmsmhvygypzswysy"
+
+[[link]]
+type = "refines"
+target = "rnjmtwkrnwzpvsjt"

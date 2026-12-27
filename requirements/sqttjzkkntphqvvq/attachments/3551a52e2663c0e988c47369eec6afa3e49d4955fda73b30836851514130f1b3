@@ -1,0 +1,22 @@
+[
+  {
+    "toml": "[content]\ntext = \"The service responds within 50 ms.\"\n",
+    "canonical": "{\"text\":\"The service responds within 50 ms.\"}",
+    "version": "b31fd632b55e25a5d43042b5d2b837ffa297d93d9d1b676c366d1149d770ee0d"
+  },
+  {
+    "toml": "[content]\ntext = \"The interface reacts without a noticeable delay.\"\n",
+    "canonical": "{\"text\":\"The interface reacts without a noticeable delay.\"}",
+    "version": "8e89f64d6a4f8dd2dc5b38f334ee2413b6e3ce2f8a1e75f3fc0983a5bbea9b95"
+  },
+  {
+    "toml": "[content]\nformal-language = \"mtl\"\ntext = \"The service responds within 50 ms.\"\nformal = \"G (request -> F[0,50ms] response)\"\n",
+    "canonical": "{\"formal\":\"G (request -> F[0,50ms] response)\",\"formal-language\":\"mtl\",\"text\":\"The service responds within 50 ms.\"}",
+    "version": "0d6ee7369bd088f0ee6f912a19a6a4c5d36c1c381e91f38656a19c233dbbabb9"
+  },
+  {
+    "toml": "[content]\ntext = \"Die Heizung schaltet unter 6 °C ein.\\nSie bleibt \\\"an\\\", bis 8 °C erreicht sind.\"\n",
+    "canonical": "{\"text\":\"Die Heizung schaltet unter 6 °C ein.\\nSie bleibt \\\"an\\\", bis 8 °C erreicht sind.\"}",
+    "version": "94058f3e2e631662f2e104425b3f6b1934f228f4a65c046a94df618ab5c1c8b5"
+  }
+]

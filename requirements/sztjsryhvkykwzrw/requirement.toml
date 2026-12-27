@@ -1,0 +1,12 @@
+id = "sztjsryhvkykwzrw"
+status = "active"
+group = ["fields"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "rationale is a string and can be empty."
+
+[[link]]
+type = "refines"
+target = "pgwqktnrwrrqtgtw"

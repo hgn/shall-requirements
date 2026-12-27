@@ -1,0 +1,16 @@
+id = "sqzrvnxgznjszhhz"
+status = "active"
+group = ["log"]
+labels = ["adr", "format"]
+rationale = "The reasons stay readable if files are exported or the history is cut off. Git and the log then also check each other."
+
+[content]
+text = "The log is part of the files of a requirement and does not depend on the Git history."
+
+[[link]]
+type = "refines"
+target = "jzzhmhrtqkjrswwt"
+
+[[link]]
+type = "refines"
+target = "pqnphtwxrwvpztny"

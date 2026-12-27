@@ -1,0 +1,16 @@
+id = "mqvjzsyyzwwwxywp"
+status = "active"
+group = ["config"]
+labels = ["adr", "git"]
+rationale = "A repository can only be a submodule of a project with the same format, and hosting services support sha1 everywhere. The hashes of Shall itself are SHA-256 in any case."
+
+[content]
+text = "New repositories use the Git object format sha1."
+
+[[link]]
+type = "refines"
+target = "nzhhzhtxrvsghmgk"
+
+[[link]]
+type = "refines"
+target = "sprztgtpxhyjygkz"

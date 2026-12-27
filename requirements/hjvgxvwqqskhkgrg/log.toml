@@ -1,0 +1,42 @@
+[[entry]]
+id = "c326dcad201182381d4c8e11634dcf469e2a055ef5876614da1e3315443c7170"
+prev = []
+version = "8149ea0a94ef5f4feb21ddf0370ad7982e27e91d4be79b56730d473be42ba1eb"
+date = 2026-12-27T16:04:49Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "shall diff accepts commits now, so their state has to be defined"
+
+[entry.set]
+status = "active"
+group = ["commands", "compare"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[[entry]]
+id = "669fa34ccd7f0cdffc2a46621d97615059e81e30b5fa34b4d7eb46d45b903f84"
+prev = [
+    "c326dcad201182381d4c8e11634dcf469e2a055ef5876614da1e3315443c7170",
+]
+version = "8149ea0a94ef5f4feb21ddf0370ad7982e27e91d4be79b56730d473be42ba1eb"
+date = 2026-12-27T16:04:49Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines mysvssjtspntjzsh",
+]
+
+[[entry]]
+id = "05bbf1b05287f0b65db3633d927d10905586f201e79914fc618290c95c658e87"
+prev = [
+    "669fa34ccd7f0cdffc2a46621d97615059e81e30b5fa34b4d7eb46d45b903f84",
+]
+version = "8149ea0a94ef5f4feb21ddf0370ad7982e27e91d4be79b56730d473be42ba1eb"
+date = 2026-12-27T16:04:49Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines sxnzkjvzktvvpnsr",
+]

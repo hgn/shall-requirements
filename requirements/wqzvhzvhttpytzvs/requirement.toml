@@ -1,0 +1,16 @@
+id = "wqzvhzvhttpytzvs"
+status = "active"
+group = ["config"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "The key labels in shall.toml is a list of all declared labels."
+
+[[link]]
+type = "refines"
+target = "ppqzzxwtgknjmxjw"
+
+[[link]]
+type = "refines"
+target = "wppgjkkgksnkqwwn"

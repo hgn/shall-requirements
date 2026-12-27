@@ -1,0 +1,43 @@
+[[entry]]
+id = "544102738e9652f9a37fc817c548e0ac02b665fc0fa6b549bb36f7bef40d78c3"
+prev = []
+version = "bcc0503719f86635c9cea98e797b558bc1b84ce7df984700b4e2ed3a5131109d"
+date = 2026-12-26T14:19:08Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Decision made while designing the standard"
+
+[entry.set]
+status = "draft"
+group = ["exchange", "sync"]
+labels = ["adr", "safety"]
+rationale = "A pending state would block all other work and has to be explained. Rejected: markers in the files, and a command to resolve."
+
+[[entry]]
+id = "3457c59f639b40dad6784425bdac384acbb4dc399639b29a05581a6a09665e78"
+prev = [
+    "544102738e9652f9a37fc817c548e0ac02b665fc0fa6b549bb36f7bef40d78c3",
+]
+version = "bcc0503719f86635c9cea98e797b558bc1b84ce7df984700b4e2ed3a5131109d"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "refines vvmtmygnmxvgpqnq",
+    "refines zqjntttkygpwjnhs",
+]
+
+[[entry]]
+id = "6b43bdf335db1dfe6114adffb885ab5bd47fef44cabc1675098f527d86c80019"
+prev = [
+    "3457c59f639b40dad6784425bdac384acbb4dc399639b29a05581a6a09665e78",
+]
+version = "bcc0503719f86635c9cea98e797b558bc1b84ce7df984700b4e2ed3a5131109d"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"

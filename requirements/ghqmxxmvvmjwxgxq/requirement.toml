@@ -1,0 +1,20 @@
+id = "ghqmxxmvvmjwxgxq"
+status = "active"
+group = ["integrity", "history"]
+labels = ["check", "llr"]
+rationale = "Whoever recomputes all hashes leaves a repository that looks valid on its own. Only the comparison with earlier states reveals it."
+
+[content]
+text = "A commit is sound if it has no errors except remote-missing, and if it contains all log entries of every requirement and every term and all snapshots that the nearest sound commits before it contain, on each line of parents. Entries of a term are the same if all their keys have the same values."
+
+[[link]]
+type = "refines"
+target = "pqnphtwxrwvpztny"
+
+[[link]]
+type = "refines"
+target = "sqkgmpqnvxvqwhtr"
+
+[[link]]
+type = "refines"
+target = "yttwxzttvytnsqsx"

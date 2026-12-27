@@ -1,0 +1,12 @@
+id = "jswwpvgytvryghjj"
+status = "active"
+group = ["commands", "partners"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall remote update <name> [<commit>] moves a partner to the given commit, or to the newest one of its default branch."
+
+[[link]]
+type = "refines"
+target = "nzwwxskzvzzqvwjz"

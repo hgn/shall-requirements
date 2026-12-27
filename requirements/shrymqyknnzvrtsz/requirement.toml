@@ -1,0 +1,16 @@
+id = "shrymqyknnzvrtsz"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall field add <name> --type <type> --default <value> [--content] declares a custom field, shall field remove <name> removes or retires it. The name is given with x-. Without an action, all fields are listed."
+
+[[link]]
+type = "refines"
+target = "gqmqvzswwstxytrh"
+
+[[link]]
+type = "refines"
+target = "mpnsyzkthwpmtjwy"

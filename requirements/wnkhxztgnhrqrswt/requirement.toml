@@ -1,0 +1,12 @@
+id = "wnkhxztgnhrqrswt"
+status = "active"
+group = ["config"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "Every parent of a declared group is declared too."
+
+[[link]]
+type = "refines"
+target = "rhvwrwhmxkqymhjg"

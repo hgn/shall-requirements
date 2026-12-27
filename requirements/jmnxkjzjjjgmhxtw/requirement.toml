@@ -1,0 +1,12 @@
+id = "jmnxkjzjjjgmhxtw"
+status = "active"
+group = ["identity"]
+labels = ["format", "llr"]
+rationale = "After old content was restored, there may also be a file for the current version."
+
+[content]
+text = "In versions there is a file for every version that the log names except the current one, and no file for a version that the log does not name."
+
+[[link]]
+type = "refines"
+target = "vwrmnpythxrmwtmn"

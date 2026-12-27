@@ -1,0 +1,12 @@
+id = "tyhxmwspwzwyjzmm"
+status = "active"
+group = ["snapshots"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "A snapshot is the directory snapshots/<date>-<hash> with the files meta.toml, refs.txt and shall.toml. The date is the day of the snapshot in UTC, the hash consists of the first 8 characters of its ID."
+
+[[link]]
+type = "refines"
+target = "yhjvtvzvqgnpnxqm"

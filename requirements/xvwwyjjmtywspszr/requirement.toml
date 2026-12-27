@@ -1,0 +1,12 @@
+id = "xvwwyjjmtywspszr"
+status = "active"
+group = ["integrity", "recovery"]
+labels = ["git", "llr"]
+rationale = "Different implementations then work in the same copy. Otherwise the hook of one would reject the commits of the other."
+
+[content]
+text = "The hooks recognize shall by the environment variable SHALL_COMMIT. If it is set and not empty, they accept the commit or merge. shall sets it for every commit and merge that it makes."
+
+[[link]]
+type = "refines"
+target = "vpsvrnkznzystgxr"

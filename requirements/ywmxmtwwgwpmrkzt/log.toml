@@ -1,0 +1,42 @@
+[[entry]]
+id = "6e9dc8ee60f02f15d5c891635f785465dca45ad5b7c8c511a8abfc38d911e051"
+prev = []
+version = "527a5fc1b30ef9c7b0496654749eeb0ccd2e7f6dcda127fb5f0b355e897cb6cd"
+date = 2026-12-26T17:48:03Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Question 2 of the first implementation: two programs with different locks could write at the same time"
+
+[entry.set]
+status = "active"
+group = ["commands", "write"]
+labels = ["git", "llr", "safety"]
+rationale = "Different implementations and several worktrees then keep each other out as well."
+
+[[entry]]
+id = "794de04f4166cf44662c096e15656f79707082880cff616bf5f8af8de44364f0"
+prev = [
+    "6e9dc8ee60f02f15d5c891635f785465dca45ad5b7c8c511a8abfc38d911e051",
+]
+version = "527a5fc1b30ef9c7b0496654749eeb0ccd2e7f6dcda127fb5f0b355e897cb6cd"
+date = 2026-12-26T17:48:03Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The rule makes this requirement concrete"
+link-add = [
+    "refines kmyktspqtzhghjhr",
+]
+
+[[entry]]
+id = "7e31ccd0e6034e063902d2dcf744117b6ceeeab14751107aae89133aca1495c1"
+prev = [
+    "794de04f4166cf44662c096e15656f79707082880cff616bf5f8af8de44364f0",
+]
+version = "527a5fc1b30ef9c7b0496654749eeb0ccd2e7f6dcda127fb5f0b355e897cb6cd"
+date = 2026-12-26T17:48:04Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The rule makes this requirement concrete"
+link-add = [
+    "refines gqjszpqzsszpswxq",
+]

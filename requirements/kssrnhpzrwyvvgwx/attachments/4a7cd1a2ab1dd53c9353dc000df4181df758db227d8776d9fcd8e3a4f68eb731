@@ -1,0 +1,7 @@
+{
+  "MUST": "The statement that contains this word applies without exception. The word only has this meaning in capital letters, and only for its own statement. A requirement can contain several statements with different keywords.",
+  "MUST NOT": "What the statement with these words describes is forbidden without exception. The words only have this meaning in capital letters, and only for their own statement. A requirement can contain several statements with different keywords.",
+  "SHOULD": "The statement that contains this word is expected to be met. In a particular case there can be good reasons to deviate, after the consequences have been understood and weighed. The word only has this meaning in capital letters, and only for its own statement. A requirement can contain several statements with different keywords.",
+  "SHOULD NOT": "What the statement with these words describes is to be avoided. In a particular case there can be good reasons to do it, after the consequences have been understood and weighed. The words only have this meaning in capital letters, and only for their own statement. A requirement can contain several statements with different keywords.",
+  "MAY": "What the statement with this word describes is optional. Both doing it and leaving it out are fine, and others have to be able to cope with both. The word only has this meaning in capital letters, and only for its own statement. A requirement can contain several statements with different keywords."
+}

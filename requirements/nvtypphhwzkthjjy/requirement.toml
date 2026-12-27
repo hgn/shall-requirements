@@ -1,0 +1,16 @@
+id = "nvtypphhwzkthjjy"
+status = "active"
+group = ["exchange", "merge"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "When logs are merged, the entries of the other side are added after those of the current branch."
+
+[[link]]
+type = "refines"
+target = "sqkgmpqnvxvqwhtr"
+
+[[link]]
+type = "refines"
+target = "vsjwkmmtxthjymxx"

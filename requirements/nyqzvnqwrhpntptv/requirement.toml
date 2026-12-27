@@ -1,0 +1,16 @@
+id = "nyqzvnqwrhpntptv"
+status = "active"
+group = ["commands", "terms"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall term remove <term> -m <message> sets the status of a term to removed. Description and abbreviation stay in the file."
+
+[[link]]
+type = "refines"
+target = "nnrvskjzyqrkpzmr"
+
+[[link]]
+type = "refines"
+target = "qnkqvszprxrqrzyr"

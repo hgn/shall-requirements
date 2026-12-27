@@ -1,0 +1,2 @@
+[content]
+text = "If a command fails, the JSON object follows the attached schema. It contains only error, with errors if checks failed."

@@ -1,0 +1,42 @@
+[[entry]]
+id = "483f2127bd90ba3d81e43ed468d3c1455dc55b67f567664a188e45274f7c914d"
+prev = []
+version = "cd12289e64e77f79443b3beda75c1154a8aaa58060bbeb4af8a7350e959381ed"
+date = 2026-12-26T14:19:10Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the specification"
+
+[entry.set]
+status = "draft"
+group = ["config"]
+labels = ["format", "llr"]
+rationale = "The index reveals a missing requirement and a log whose latest entries were removed."
+
+[[entry]]
+id = "8462931a942b9aeba4c9a9fc59e88d9e01f35acf8d30c4ed75598c88e8f3383e"
+prev = [
+    "483f2127bd90ba3d81e43ed468d3c1455dc55b67f567664a188e45274f7c914d",
+]
+version = "cd12289e64e77f79443b3beda75c1154a8aaa58060bbeb4af8a7350e959381ed"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "refines pqnphtwxrwvpztny",
+]
+
+[[entry]]
+id = "ec4258f76713cab10c08fa30632f9cae550bb294e3e8491a51a31fd937b1e721"
+prev = [
+    "8462931a942b9aeba4c9a9fc59e88d9e01f35acf8d30c4ed75598c88e8f3383e",
+]
+version = "cd12289e64e77f79443b3beda75c1154a8aaa58060bbeb4af8a7350e959381ed"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"

@@ -1,0 +1,16 @@
+id = "zthwyrmjgqnwzrkj"
+status = "active"
+group = ["config"]
+labels = ["format", "llr", "safety"]
+rationale = ""
+
+[content]
+text = "A line in shall.index is never removed."
+
+[[link]]
+type = "refines"
+target = "gyrtgnqkpnrwhwmv"
+
+[[link]]
+type = "refines"
+target = "nvjhqkmtmzswrqnp"

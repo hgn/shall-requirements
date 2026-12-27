@@ -1,0 +1,42 @@
+[[entry]]
+id = "edd94a7f744f7b5a7b21a6cf871a591266388c2f5bc4c7264b0e10682beabbc7"
+prev = []
+version = "cee2b219f520c5e542d9965a5378a3ef72890df2cb337fe4326628c6334d5b66"
+date = 2026-12-26T14:19:09Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Decision made while designing the standard"
+
+[entry.set]
+status = "draft"
+group = ["partners"]
+labels = ["adr"]
+rationale = "They belong to somebody else. They are changed where they are at home."
+
+[[entry]]
+id = "f0df2ed87ae59fe5ba187dc7e1894433724ac1d43fae129d5227cb988729fb81"
+prev = [
+    "edd94a7f744f7b5a7b21a6cf871a591266388c2f5bc4c7264b0e10682beabbc7",
+]
+version = "cee2b219f520c5e542d9965a5378a3ef72890df2cb337fe4326628c6334d5b66"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "refines xznmsgywhxpvsvyv",
+]
+
+[[entry]]
+id = "65b2e59eb2c47c18d229371f10a840ab5ea32988351451c93d58bbcf9136ad40"
+prev = [
+    "f0df2ed87ae59fe5ba187dc7e1894433724ac1d43fae129d5227cb988729fb81",
+]
+version = "cee2b219f520c5e542d9965a5378a3ef72890df2cb337fe4326628c6334d5b66"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"

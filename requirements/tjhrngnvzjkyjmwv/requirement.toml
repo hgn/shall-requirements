@@ -1,0 +1,16 @@
+id = "tjhrngnvzjkyjmwv"
+status = "active"
+group = ["commands", "read"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall show <id or anchor> --attachment <name> writes the unchanged bytes of the attachment to standard output."
+
+[[link]]
+type = "refines"
+target = "knxwggrvykwthnjy"
+
+[[link]]
+type = "refines"
+target = "zxgkqqmzwpzwxvmg"

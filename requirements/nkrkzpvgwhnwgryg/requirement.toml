@@ -1,0 +1,12 @@
+id = "nkrkzpvgwhnwgryg"
+status = "active"
+group = ["fields"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "Declaring a retired custom field again with the same type, content and default brings it back into use. With any other values the command fails."
+
+[[link]]
+type = "refines"
+target = "gqmqvzswwstxytrh"

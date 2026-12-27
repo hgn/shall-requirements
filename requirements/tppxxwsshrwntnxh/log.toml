@@ -1,0 +1,28 @@
+[[entry]]
+id = "1d474af7ec7c70c2b6751b484bf1ae12084adb4cdf013d48f56d81ce4b92de58"
+prev = []
+version = "1830e1561e0a23a0c599cd56300cc2021160fff1d00902bf09fab73a55fed4b4"
+date = 2026-12-27T16:37:57Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen: a flag, and the entry can stay"
+
+[entry.set]
+status = "active"
+group = ["terms"]
+labels = ["format", "llr"]
+rationale = ""
+
+[[entry]]
+id = "6ed93b726377adb859499f62dd2963f28f007fa9263e01a2ed2c372f1ad52ed9"
+prev = [
+    "1d474af7ec7c70c2b6751b484bf1ae12084adb4cdf013d48f56d81ce4b92de58",
+]
+version = "1830e1561e0a23a0c599cd56300cc2021160fff1d00902bf09fab73a55fed4b4"
+date = 2026-12-27T16:37:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines sttgjpxpxrstmyzh",
+]

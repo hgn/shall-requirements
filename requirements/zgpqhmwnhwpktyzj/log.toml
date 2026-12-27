@@ -1,0 +1,43 @@
+[[entry]]
+id = "d4f4465b67e7c6a36701e7eb5b84597a91820e546c9ecedaa399d6dc89ca0a7f"
+prev = []
+version = "b1975699faf889ca1b0d78acaa7b85dcbbfdb028d55c1e3f8896b3c07bf13fdb"
+date = 2026-12-26T14:19:46Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the specification"
+
+[entry.set]
+status = "draft"
+group = ["exchange", "sync"]
+labels = ["cli", "llr", "safety"]
+rationale = "Rewriting the origin is not supported. All copies then have to be replaced by hand."
+
+[[entry]]
+id = "416f00f802a3c022a7c3a75022ba5eecd4f3c0049a8bc6c1739af87168c0d81e"
+prev = [
+    "d4f4465b67e7c6a36701e7eb5b84597a91820e546c9ecedaa399d6dc89ca0a7f",
+]
+version = "b1975699faf889ca1b0d78acaa7b85dcbbfdb028d55c1e3f8896b3c07bf13fdb"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "refines kvhhmtngxnrqhvgn",
+    "refines pqnphtwxrwvpztny",
+]
+
+[[entry]]
+id = "d8d5dd4cf88a3f01f459e10ce42b9d6e19265f33879e890fb9c01a341bcf61d0"
+prev = [
+    "416f00f802a3c022a7c3a75022ba5eecd4f3c0049a8bc6c1739af87168c0d81e",
+]
+version = "b1975699faf889ca1b0d78acaa7b85dcbbfdb028d55c1e3f8896b3c07bf13fdb"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"

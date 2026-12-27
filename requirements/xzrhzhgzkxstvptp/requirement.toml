@@ -1,0 +1,16 @@
+id = "xzrhzhgzkxstvptp"
+status = "active"
+group = ["commands", "read"]
+labels = ["cli", "llr"]
+rationale = "A typing error must not look like an empty result."
+
+[content]
+text = "shall list fails if --group or --labels names something that is not declared. With --snapshot, the configuration of the snapshot counts."
+
+[[link]]
+type = "refines"
+target = "jqsnsjknhvhkhhmy"
+
+[[link]]
+type = "refines"
+target = "kthghysgktwxtjzv"

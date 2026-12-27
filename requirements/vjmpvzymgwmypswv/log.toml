@@ -1,0 +1,70 @@
+[[entry]]
+id = "65dddb38a0288186e795ede6e6a8c737d622bb34c4f4d104fa4afd0673c2367a"
+prev = []
+version = "64986b4b80d3048cbc8c6adec5185cbd6190598a16b0dc1ac9dfd9ec07dffef1"
+date = 2026-12-26T14:10:27Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the specification, sections 1 to 3"
+
+[entry.set]
+status = "draft"
+group = ["identity"]
+labels = ["llr"]
+rationale = ""
+
+[[entry]]
+id = "09ac93fd7f44ef922b7ed19bafc29ccff6e17b996949de0a84e4ead193eabdd1"
+prev = [
+    "65dddb38a0288186e795ede6e6a8c737d622bb34c4f4d104fa4afd0673c2367a",
+]
+version = "64986b4b80d3048cbc8c6adec5185cbd6190598a16b0dc1ac9dfd9ec07dffef1"
+date = 2026-12-26T14:10:27Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes it concrete"
+link-add = [
+    "refines qmtwtzrjyrnwvpnp",
+]
+
+[[entry]]
+id = "3b3323d55ac7eab609a065b2892b91c7aa9195b93a432d24982c7c47c04fb278"
+prev = [
+    "09ac93fd7f44ef922b7ed19bafc29ccff6e17b996949de0a84e4ead193eabdd1",
+]
+version = "64986b4b80d3048cbc8c6adec5185cbd6190598a16b0dc1ac9dfd9ec07dffef1"
+date = 2026-12-26T14:14:16Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26"
+
+[entry.set]
+status = "active"
+
+[[entry]]
+id = "8e53861baa6cfc877412e27e68fbd77a4c7a69a6ef187934e86c314660cc8224"
+prev = [
+    "3b3323d55ac7eab609a065b2892b91c7aa9195b93a432d24982c7c47c04fb278",
+]
+version = "64986b4b80d3048cbc8c6adec5185cbd6190598a16b0dc1ac9dfd9ec07dffef1"
+date = 2026-12-26T14:20:05Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Sort the requirement into the extended groups and labels"
+
+[entry.set]
+labels = ["format", "llr"]
+
+[[entry]]
+id = "5ade25bfe60b1d178d3a33da425723e81e12cd9c7e9e3f65c86f46489203f5ad"
+prev = [
+    "8e53861baa6cfc877412e27e68fbd77a4c7a69a6ef187934e86c314660cc8224",
+]
+version = "5e248095edfea3d6808a162713a4ebce7b781e84c2c72a930f56a94927bf4870"
+date = 2026-12-27T17:16:19Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen decided for 16 letters instead of a UUID"
+
+[entry.set]
+rationale = "None of these letters occurs in a hexadecimal number, so even a shortened ID cannot be confused with a commit, a snapshot or a version. Letters that look like digits and most vowels are left out. 64 random bits make a collision among a million requirements less likely than 1 in 30 million."

@@ -1,0 +1,16 @@
+id = "xspnyqysxrngrxpk"
+status = "active"
+group = ["log"]
+labels = ["adr", "git"]
+rationale = "Everyone who uses Git has it set already."
+
+[content]
+text = "The author of a change is the author configured in Git."
+
+[[link]]
+type = "refines"
+target = "jzzhmhrtqkjrswwt"
+
+[[link]]
+type = "refines"
+target = "zqjntttkygpwjnhs"

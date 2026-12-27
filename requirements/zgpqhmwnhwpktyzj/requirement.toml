@@ -1,0 +1,16 @@
+id = "zgpqhmwnhwpktyzj"
+status = "active"
+group = ["exchange", "sync"]
+labels = ["cli", "llr", "safety"]
+rationale = "Rewriting the origin is not supported. All copies then have to be replaced by hand."
+
+[content]
+text = "If the newest commit at the origin does not descend from the one fetched before, shall sync keeps the earlier state and fails. There is no option to accept a rewritten origin."
+
+[[link]]
+type = "refines"
+target = "kvhhmtngxnrqhvgn"
+
+[[link]]
+type = "refines"
+target = "pqnphtwxrwvpztny"

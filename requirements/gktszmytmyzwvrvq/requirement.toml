@@ -1,0 +1,12 @@
+id = "gktszmytmyzwvrvq"
+status = "active"
+group = ["exchange", "sync"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "An address given to shall sync later replaces the origin once the exchange has succeeded."
+
+[[link]]
+type = "refines"
+target = "mjwgpvrxjwnjgsjg"

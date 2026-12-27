@@ -1,0 +1,12 @@
+id = "rwwhyptykkzszxth"
+status = "active"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = "New keys can then be added without breaking anything."
+
+[content]
+text = "Programs ignore keys that they do not know."
+
+[[link]]
+type = "refines"
+target = "stnxnwqpmpnqykjv"

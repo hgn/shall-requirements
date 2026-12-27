@@ -1,0 +1,2 @@
+[content]
+text = "shall outdated compares with the commit that is checked out, or with the snapshot, commit or branch given with --against. A snapshot comes before a branch with the same name."

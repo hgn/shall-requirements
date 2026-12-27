@@ -1,0 +1,42 @@
+[[entry]]
+id = "5ce9da67de37bcc7306dce094a027324c4c3d2a1cf28436a9bc8f7260905ae81"
+prev = []
+version = "c04dcce30bb261220142eed56b74d9baff08dff0dc1397b1f8713b6af3d69011"
+date = 2026-12-27T16:38:05Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "A removed term is not changed by accident"
+
+[entry.set]
+status = "active"
+group = ["commands", "terms"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[[entry]]
+id = "6aa78e913c93f44b39ea7888cd589f17a9f35a21bb3d8a34449924d1a57b6763"
+prev = [
+    "5ce9da67de37bcc7306dce094a027324c4c3d2a1cf28436a9bc8f7260905ae81",
+]
+version = "c04dcce30bb261220142eed56b74d9baff08dff0dc1397b1f8713b6af3d69011"
+date = 2026-12-27T16:38:06Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines rnjhyggkrkhkswnj",
+]
+
+[[entry]]
+id = "8ad623ab9b12768b1d7d80cd20451ac3f39ec01488ee468850bab5701cb560f5"
+prev = [
+    "6aa78e913c93f44b39ea7888cd589f17a9f35a21bb3d8a34449924d1a57b6763",
+]
+version = "c04dcce30bb261220142eed56b74d9baff08dff0dc1397b1f8713b6af3d69011"
+date = 2026-12-27T16:38:06Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines nyqzvnqwrhpntptv",
+]

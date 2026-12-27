@@ -1,0 +1,12 @@
+id = "wtpyhgwghsqgshhq"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall label add <label> declares a label, shall label remove <label> removes the declaration. Without an action, all labels are listed."
+
+[[link]]
+type = "refines"
+target = "wqzvhzvhttpytzvs"

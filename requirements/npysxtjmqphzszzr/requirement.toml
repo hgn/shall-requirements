@@ -1,0 +1,16 @@
+id = "npysxtjmqphzszzr"
+status = "active"
+group = ["commands", "compare"]
+labels = ["cli", "llr"]
+rationale = "The reader learns why the requirement changed, not only that it did."
+
+[content]
+text = "For changed, shall outdated outputs the current version and the messages of the log entries that changed the content, except for all entries with the version of the anchor and all their predecessors."
+
+[[link]]
+type = "refines"
+target = "jzzhmhrtqkjrswwt"
+
+[[link]]
+type = "refines"
+target = "sgmjsmyytszzwvgq"

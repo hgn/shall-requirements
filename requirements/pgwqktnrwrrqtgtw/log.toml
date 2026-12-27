@@ -1,0 +1,43 @@
+[[entry]]
+id = "375de97a80f99ae53ea3c21e819830981a0a9fd06ed48ca6a3074083c682aaef"
+prev = []
+version = "2979fc4a3fb035664d527ebe7d3ffe1849847003c9b2cb5a42d673c78d095c08"
+date = 2026-12-26T14:19:08Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Decision made while designing the standard"
+
+[entry.set]
+status = "draft"
+group = ["fields"]
+labels = ["adr"]
+rationale = "A better explanation does not change what is required, so nobody has to look at tests or code again."
+
+[[entry]]
+id = "1774818ac8123ad5b343c01113f5d310f248505004d65558652828449585ca31"
+prev = [
+    "375de97a80f99ae53ea3c21e819830981a0a9fd06ed48ca6a3074083c682aaef",
+]
+version = "2979fc4a3fb035664d527ebe7d3ffe1849847003c9b2cb5a42d673c78d095c08"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "refines qjvrmhjkxzxghkmg",
+    "refines sqzqzhznpgjzrrnk",
+]
+
+[[entry]]
+id = "f654e43d83046916ffb77a48e91d4d1df5ec90b229fb907b13ac042dd60669f8"
+prev = [
+    "1774818ac8123ad5b343c01113f5d310f248505004d65558652828449585ca31",
+]
+version = "2979fc4a3fb035664d527ebe7d3ffe1849847003c9b2cb5a42d673c78d095c08"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"

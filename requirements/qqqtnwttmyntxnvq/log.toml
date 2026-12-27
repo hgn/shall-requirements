@@ -1,0 +1,28 @@
+[[entry]]
+id = "7c4862a11722d220f3d7f5b30f376df6df549fe081d48c5184fbcf6a9da96f56"
+prev = []
+version = "156123d2e8a7227363d02780e0a71fb9c3f02ef0b3ee40d5d78bd99c9402a0e4"
+date = 2026-12-26T19:12:25Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The two implementations counted differently on a new branch"
+
+[entry.set]
+status = "active"
+group = ["exchange", "sync"]
+labels = ["cli", "llr"]
+rationale = "On a new branch, the commits that it shares with another one have been sent already."
+
+[[entry]]
+id = "3cf577f56aa58f314129038179c4e02e7182f94a8d00bc88d989e7c17f9710ce"
+prev = [
+    "7c4862a11722d220f3d7f5b30f376df6df549fe081d48c5184fbcf6a9da96f56",
+]
+version = "156123d2e8a7227363d02780e0a71fb9c3f02ef0b3ee40d5d78bd99c9402a0e4"
+date = 2026-12-26T19:12:26Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The rule makes this requirement concrete"
+link-add = [
+    "refines xsyxyyvppgqvptzm",
+]

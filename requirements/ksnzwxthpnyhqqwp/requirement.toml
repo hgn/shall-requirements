@@ -1,0 +1,12 @@
+id = "ksnzwxthpnyhqqwp"
+status = "active"
+group = ["identity"]
+labels = ["format", "llr"]
+rationale = "The hash depends on the values and not on the formatting of a file."
+
+[content]
+text = "The hash of a value is the SHA-256 of its canonical JSON according to RFC 8785, encoded as UTF-8, and written as 64 lowercase hexadecimal digits."
+
+[[link]]
+type = "refines"
+target = "qmtwtzrjyrnwvpnp"

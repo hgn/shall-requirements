@@ -1,0 +1,42 @@
+[[entry]]
+id = "ace24c5130be4812188202be64cab156fca3066dbee370425e2d4310364d4d26"
+prev = []
+version = "e5c08b2f13ed1596041c1a38205bfb6bd98b060208b173bfcb52e69250627b3a"
+date = 2026-12-27T15:51:05Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The two implementations used a different order"
+
+[entry.set]
+status = "active"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = "The same state then gives the same output in every implementation, and outputs can be compared."
+
+[[entry]]
+id = "bfa6ef4c60ce23bbbb8fe418f3495b03cf706f18555dac2fa4fa479a0d90ce0f"
+prev = [
+    "ace24c5130be4812188202be64cab156fca3066dbee370425e2d4310364d4d26",
+]
+version = "e5c08b2f13ed1596041c1a38205bfb6bd98b060208b173bfcb52e69250627b3a"
+date = 2026-12-27T15:51:06Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The rule makes this requirement concrete"
+link-add = [
+    "refines kxqwynszjszjkngy",
+]
+
+[[entry]]
+id = "361d373d7342d299a8fcb0ab942aacf9d56b49785e45d8f7e86811cc8002c098"
+prev = [
+    "bfa6ef4c60ce23bbbb8fe418f3495b03cf706f18555dac2fa4fa479a0d90ce0f",
+]
+version = "e5c08b2f13ed1596041c1a38205bfb6bd98b060208b173bfcb52e69250627b3a"
+date = 2026-12-27T15:51:06Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The rule makes this requirement concrete"
+link-add = [
+    "refines sgpwzvkvqxqqqggj",
+]

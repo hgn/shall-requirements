@@ -1,0 +1,8 @@
+[content]
+text = "The JSON output of shall plumbing merge follows the attached schema."
+
+[[content.attachment]]
+name = "plumbing-merge"
+type = "application/json"
+hash = "d53e2f3cc6c80a1b6e698dd7fe1dc3dc702a4e931d7ecbff2630538f136898fd"
+description = "JSON Schema (draft 2020-12). References to common.json mean the schema with the shared definitions."

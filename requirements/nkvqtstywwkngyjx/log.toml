@@ -1,0 +1,28 @@
+[[entry]]
+id = "23e338668c925b5a8386660d305cdde035de6d47ce5848d630fcc50445d1b625"
+prev = []
+version = "bf9b3b3208cca005b5982eb5b9a1d29eb471826d93fdf07306be77d04a2365a1"
+date = 2026-12-27T16:38:03Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The form of the table was agreed on"
+
+[entry.set]
+status = "active"
+group = ["commands", "terms"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[[entry]]
+id = "d6fff412c16a613cd1c0c66e10240992f55bc06a54b8a38863d56b55aee231ba"
+prev = [
+    "23e338668c925b5a8386660d305cdde035de6d47ce5848d630fcc50445d1b625",
+]
+version = "bf9b3b3208cca005b5982eb5b9a1d29eb471826d93fdf07306be77d04a2365a1"
+date = 2026-12-27T16:38:03Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines nhrzstmngzwqnvyq",
+]

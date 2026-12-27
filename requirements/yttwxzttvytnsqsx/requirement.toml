@@ -1,0 +1,12 @@
+id = "yttwxzttvytnsqsx"
+status = "active"
+group = ["snapshots"]
+labels = ["adr", "safety"]
+rationale = "It is small and has to stay valid as long as the product it belongs to."
+
+[content]
+text = "The number of snapshots is not limited, and a snapshot is never changed or removed."
+
+[[link]]
+type = "refines"
+target = "qyqjmrjkkgpkzjzn"

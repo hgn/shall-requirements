@@ -1,0 +1,16 @@
+id = "prynyqqjhgrhsgjg"
+status = "active"
+group = ["exchange", "merge"]
+labels = ["llr"]
+rationale = ""
+
+[content]
+text = "shall.index is written anew after a merge and never causes a conflict. Every requirement that is listed on either side is present in the result."
+
+[[link]]
+type = "refines"
+target = "nvjhqkmtmzswrqnp"
+
+[[link]]
+type = "refines"
+target = "vvmtmygnmxvgpqnq"

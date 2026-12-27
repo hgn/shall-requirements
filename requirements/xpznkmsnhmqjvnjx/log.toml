@@ -1,0 +1,42 @@
+[[entry]]
+id = "6f759dd00232163d0b12d27258cbc486d20a22e0fcabab1570eb17647dcce295"
+prev = []
+version = "b3e1184f3bdf82ac0da41f09c6db1a20926e3101c9c37c8185f032a9656b7240"
+date = 2026-12-27T16:37:53Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen decided that the glossary only explains"
+
+[entry.set]
+status = "active"
+group = ["terms"]
+labels = ["adr"]
+rationale = "If a definition were binding, changing it would silently change every requirement that uses the word, although its version stays the same. Rejected: binding definitions with versions, snapshots and affected requirements."
+
+[[entry]]
+id = "d1056096c4d5a4f9689267d53f66a5e53812caea800f2b152d62f82cd8a547d4"
+prev = [
+    "6f759dd00232163d0b12d27258cbc486d20a22e0fcabab1570eb17647dcce295",
+]
+version = "b3e1184f3bdf82ac0da41f09c6db1a20926e3101c9c37c8185f032a9656b7240"
+date = 2026-12-27T16:37:53Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines nnrvskjzyqrkpzmr",
+]
+
+[[entry]]
+id = "b8ddfb4e8e14dda349e3dc3942c2daec8b99580e6366332867f7763955949e80"
+prev = [
+    "d1056096c4d5a4f9689267d53f66a5e53812caea800f2b152d62f82cd8a547d4",
+]
+version = "b3e1184f3bdf82ac0da41f09c6db1a20926e3101c9c37c8185f032a9656b7240"
+date = 2026-12-27T16:37:53Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines krqpszjmvphskqnk",
+]

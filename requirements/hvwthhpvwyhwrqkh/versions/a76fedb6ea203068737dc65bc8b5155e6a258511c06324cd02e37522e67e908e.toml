@@ -1,0 +1,2 @@
+[content]
+text = "shall diff of snapshots reports a requirement as affected if its content is the same in both states, it is draft or active in the second one, and it refines or depends on a requirement whose content differs or that became rejected or retired."

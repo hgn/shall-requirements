@@ -1,0 +1,12 @@
+id = "nnrvskjzyqrkpzmr"
+status = "active"
+group = ["terms"]
+labels = ["hlr"]
+rationale = "The same word otherwise means different things to different readers, and an AI agent picks a meaning without saying so."
+
+[content]
+text = "People and AI agents find the meaning of the terms, abbreviations and keywords of a project in one place."
+
+[[link]]
+type = "refines"
+target = "qjvrmhjkxzxghkmg"

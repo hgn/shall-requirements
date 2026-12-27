@@ -1,0 +1,12 @@
+id = "qxgprnwqzkgpwqmg"
+status = "active"
+group = ["identity"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "shall rejects a string that contains a control character other than LF and tab after normalization."
+
+[[link]]
+type = "refines"
+target = "vyzzjhptwyppxzyg"

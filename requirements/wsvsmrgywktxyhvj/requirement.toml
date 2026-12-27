@@ -1,0 +1,16 @@
+id = "wsvsmrgywktxyhvj"
+status = "active"
+group = ["links"]
+labels = ["format", "llr"]
+rationale = "refines: makes the target more concrete. depends-on: only makes sense as long as the target holds. replaces: takes the place of the target."
+
+[content]
+text = "The type of a link is refines, depends-on or replaces."
+
+[[link]]
+type = "refines"
+target = "qjvrmhjkxzxghkmg"
+
+[[link]]
+type = "refines"
+target = "ywyhtpvyrjgvrhpp"

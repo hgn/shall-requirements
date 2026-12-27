@@ -1,0 +1,16 @@
+id = "xyjwpwgmshkvmgrt"
+status = "active"
+group = ["commands", "prime"]
+labels = ["adr", "cli"]
+rationale = "The introduction always fits the installed version, and no agent needs prior knowledge or a file that has to be maintained. Rejected: a description in every repository."
+
+[content]
+text = "shall explains itself to AI agents: shall prime prints everything an agent has to know to work with the repository."
+
+[[link]]
+type = "refines"
+target = "pjtnzhhzznkvsmwq"
+
+[[link]]
+type = "refines"
+target = "zqjntttkygpwjnhs"

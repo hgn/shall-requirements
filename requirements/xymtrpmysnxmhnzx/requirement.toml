@@ -1,0 +1,16 @@
+id = "xymtrpmysnxmhnzx"
+status = "active"
+group = ["attachments"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "The hash of an attachment is the SHA-256 of the bytes of the file, as 64 lowercase hexadecimal digits."
+
+[[link]]
+type = "refines"
+target = "pqnphtwxrwvpztny"
+
+[[link]]
+type = "refines"
+target = "zrtqhtntgtwtpkyn"

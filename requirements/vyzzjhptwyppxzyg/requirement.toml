@@ -1,0 +1,12 @@
+id = "vyzzjhptwyppxzyg"
+status = "active"
+group = ["identity"]
+labels = ["format", "llr"]
+rationale = "The same text entered on different systems then has the same version."
+
+[content]
+text = "Before shall stores a string, it converts it to Unicode Normalization Form C, converts CR LF and single CR to LF, and removes characters with the Unicode property White_Space at the beginning and the end."
+
+[[link]]
+type = "refines"
+target = "qmtwtzrjyrnwvpnp"

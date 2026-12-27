@@ -1,0 +1,12 @@
+id = "vgmrrpxxhyssrnpk"
+status = "active"
+group = ["fields"]
+labels = ["format", "llr"]
+rationale = "It was set on purpose and does not change if the declaration is replaced later."
+
+[content]
+text = "A custom field that is set back to its default stays in the requirement with this value."
+
+[[link]]
+type = "refines"
+target = "ggzkvtqnxmkqjtvz"

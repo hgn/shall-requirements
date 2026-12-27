@@ -1,0 +1,43 @@
+[[entry]]
+id = "72b9a06d574bd9176b0c5c14a6a37c8c0baa804f38e929846eea57dec1b8103e"
+prev = []
+version = "e5333da83397b3d45734e6f9a99716325a204cee3c7e7f968af3da5e075e1097"
+date = 2026-12-26T14:19:09Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Decision made while designing the standard"
+
+[entry.set]
+status = "draft"
+group = ["config"]
+labels = ["adr", "format"]
+rationale = "Every tool finds everything without a configuration."
+
+[[entry]]
+id = "dcd8f7f7303ec3566c76e762ecd90d4bd1ec3ac139bd49d1819192d80196714f"
+prev = [
+    "72b9a06d574bd9176b0c5c14a6a37c8c0baa804f38e929846eea57dec1b8103e",
+]
+version = "e5333da83397b3d45734e6f9a99716325a204cee3c7e7f968af3da5e075e1097"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "refines nzhhzhtxrvsghmgk",
+    "refines qjvrmhjkxzxghkmg",
+]
+
+[[entry]]
+id = "0ca76f4def81c43c88476802776d8fbb4d1fa8f2f96eb46dc812d7cf08afb698"
+prev = [
+    "dcd8f7f7303ec3566c76e762ecd90d4bd1ec3ac139bd49d1819192d80196714f",
+]
+version = "e5333da83397b3d45734e6f9a99716325a204cee3c7e7f968af3da5e075e1097"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"

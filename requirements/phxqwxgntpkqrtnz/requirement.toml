@@ -1,0 +1,16 @@
+id = "phxqwxgntpkqrtnz"
+status = "active"
+group = ["log"]
+labels = ["llr"]
+rationale = ""
+
+[content]
+text = "The state after a log entry results from the state after the first entry in prev, or from an empty state. To it are applied set, then link-remove, then link-add, then version."
+
+[[link]]
+type = "refines"
+target = "ysmzkmxjwnjhmxyr"
+
+[[link]]
+type = "refines"
+target = "zwnttmnmtvmzqsyw"

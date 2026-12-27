@@ -1,0 +1,12 @@
+id = "mwjnrvmkrskwvrpw"
+status = "active"
+group = ["commands", "read"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall show --attachment refuses to write binary data to a terminal. Data is binary if it is not valid UTF-8 or contains control characters other than LF, CR and tab."
+
+[[link]]
+type = "refines"
+target = "tjhrngnvzjkyjmwv"

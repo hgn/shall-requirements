@@ -1,0 +1,12 @@
+id = "jjwnxyxphsyrgvkr"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall link <id> <type> <id> -m <message> adds a link from the first requirement to the second one."
+
+[[link]]
+type = "refines"
+target = "nrxshgyxhygqpmth"

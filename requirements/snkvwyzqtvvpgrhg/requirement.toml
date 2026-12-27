@@ -1,0 +1,16 @@
+id = "snkvwyzqtvvpgrhg"
+status = "active"
+group = ["integrity", "recovery"]
+labels = ["cli", "llr", "safety"]
+rationale = ""
+
+[content]
+text = "All write commands except shall recover fail in an invalid repository."
+
+[[link]]
+type = "refines"
+target = "hrqntysgmvpqmjwt"
+
+[[link]]
+type = "refines"
+target = "twwszyyjxrjrqtjr"

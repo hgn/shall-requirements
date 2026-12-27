@@ -1,0 +1,16 @@
+id = "ggpgvgnjtsvjjgnj"
+status = "active"
+group = ["integrity", "checks"]
+labels = ["check", "llr"]
+rationale = ""
+
+[content]
+text = "The error log-hash is reported if the ID of a log entry does not match the entry."
+
+[[link]]
+type = "refines"
+target = "hvpnvhnyzsyvnkwn"
+
+[[link]]
+type = "refines"
+target = "nnhpgpwjnvmskkxk"

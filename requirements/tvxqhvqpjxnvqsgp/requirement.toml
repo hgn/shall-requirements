@@ -1,0 +1,16 @@
+id = "tvxqhvqpjxnvqsgp"
+status = "active"
+group = ["exchange", "sync"]
+labels = ["check", "cli", "llr"]
+rationale = "The copy may be needed to repair the repository."
+
+[content]
+text = "shall clone compares the whole history. It reports findings but still succeeds."
+
+[[link]]
+type = "refines"
+target = "mtxmnwqpnpjjnsmv"
+
+[[link]]
+type = "refines"
+target = "thtttvzwnwkrqqkp"

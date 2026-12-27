@@ -1,0 +1,12 @@
+id = "rwnrhqqntmwkszsn"
+status = "active"
+group = ["partners"]
+labels = ["adr"]
+rationale = "They belong to somebody else. They are changed where they are at home."
+
+[content]
+text = "Requirements of a partner are read-only."
+
+[[link]]
+type = "refines"
+target = "xznmsgywhxpvsvyv"

@@ -1,0 +1,12 @@
+id = "kknnxhswsqxzgqjz"
+status = "active"
+group = ["identity"]
+labels = ["adr", "format"]
+rationale = "The files stay readable without shall, and Git shows changes line by line. Rejected: JSON, because long texts are hard to read in it, and a database, because Git could not merge it."
+
+[content]
+text = "All structured data is stored in TOML 1.0 files, one directory per requirement and one file per term."
+
+[[link]]
+type = "refines"
+target = "nzhhzhtxrvsghmgk"

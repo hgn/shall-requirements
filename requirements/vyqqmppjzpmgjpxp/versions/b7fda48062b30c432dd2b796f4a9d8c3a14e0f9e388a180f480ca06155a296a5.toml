@@ -1,0 +1,8 @@
+[content]
+text = "The JSON output of shall sync follows the attached schema."
+
+[[content.attachment]]
+name = "sync"
+type = "application/json"
+hash = "e659e37cfc4f79e50d22028ee9b70ac4970f5fc53acc358a60f3ea45fe5ad208"
+description = "JSON Schema (draft 2020-12). References to common.json mean the schema with the shared definitions."

@@ -1,0 +1,16 @@
+id = "grsngpmnmktsqstg"
+status = "active"
+group = ["config"]
+labels = ["format", "llr", "safety"]
+rationale = "An old program could destroy what it does not understand."
+
+[content]
+text = "shall refuses to work on a repository with a spec-version it does not know."
+
+[[link]]
+type = "depends-on"
+target = "wrhppswwkrwysqjn"
+
+[[link]]
+type = "refines"
+target = "vvmtmygnmxvgpqnq"

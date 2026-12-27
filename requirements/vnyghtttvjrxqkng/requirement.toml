@@ -1,0 +1,16 @@
+id = "vnyghtttvjrxqkng"
+status = "active"
+group = ["commands", "terms"]
+labels = ["cli", "llr"]
+rationale = "The term is the key of the entry and decides the name of its file."
+
+[content]
+text = "A term cannot be renamed. A different term is a new entry, and the old one is removed."
+
+[[link]]
+type = "refines"
+target = "qgwthqvyxwhkpxnv"
+
+[[link]]
+type = "refines"
+target = "rnjhyggkrkhkswnj"

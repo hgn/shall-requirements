@@ -1,0 +1,28 @@
+[[entry]]
+id = "c02b7fbf482028e0aa8eb3dfcc81369c7504167992dfec8c189c895b86a2710b"
+prev = []
+version = "3c40783e30d8b722298177875cd81e3050da4a8db06231f9f55ce83fdcf30848"
+date = 2026-12-26T13:29:56Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the principles in the README"
+
+[entry.set]
+status = "draft"
+group = ["interface"]
+labels = ["hlr"]
+rationale = "Agents are the main users."
+
+[[entry]]
+id = "25743812297711cba2c46a8e847853714a22d50d61d0a065b2795a3fca7a4c8f"
+prev = [
+    "c02b7fbf482028e0aa8eb3dfcc81369c7504167992dfec8c189c895b86a2710b",
+]
+version = "3c40783e30d8b722298177875cd81e3050da4a8db06231f9f55ce83fdcf30848"
+date = 2026-12-26T14:14:17Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26"
+
+[entry.set]
+status = "active"

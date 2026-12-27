@@ -1,0 +1,20 @@
+id = "hjqmsktynsymtpwm"
+status = "active"
+group = ["exchange", "sync"]
+labels = ["llr", "safety"]
+rationale = ""
+
+[content]
+text = "If a write command that needs the network fails, commits it has fetched can stay in the repository. The Shall files and the current branch are unchanged, with the only exception that shall sync keeps a finished merge that could not be sent."
+
+[[link]]
+type = "refines"
+target = "gknnrshnyqtjqqkp"
+
+[[link]]
+type = "refines"
+target = "pqstrnpryqytnsrp"
+
+[[link]]
+type = "refines"
+target = "txsyzvtkxhyqpzqs"

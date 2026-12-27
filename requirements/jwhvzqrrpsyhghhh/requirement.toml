@@ -1,0 +1,16 @@
+id = "jwhvzqrrpsyhghhh"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "Changes that arrive with shall sync, shall plumbing merge or shall remote update report affected requirements in the same way."
+
+[[link]]
+type = "refines"
+target = "grypkswppzyzwhzg"
+
+[[link]]
+type = "refines"
+target = "vpwnvmvshshxtrmn"

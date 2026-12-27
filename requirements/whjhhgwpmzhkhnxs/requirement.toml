@@ -1,0 +1,16 @@
+id = "whjhhgwpmzhkhnxs"
+status = "active"
+group = ["exchange", "conflicts"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall sync asks for a message for each decision, unless -m is given."
+
+[[link]]
+type = "refines"
+target = "jzzhmhrtqkjrswwt"
+
+[[link]]
+type = "refines"
+target = "pswqwyyhyyntthys"

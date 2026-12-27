@@ -1,0 +1,12 @@
+id = "zxgkqqmzwpzwxvmg"
+status = "active"
+group = ["attachments"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "The file of an attachment is stored unchanged as attachments/<hash> in the directory of the requirement."
+
+[[link]]
+type = "refines"
+target = "xymtrpmysnxmhnzx"

@@ -1,0 +1,12 @@
+id = "sqhmsvnhnznjsqkt"
+status = "active"
+group = ["links"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "The links of a requirement are sorted by type and then by target."
+
+[[link]]
+type = "refines"
+target = "nrxshgyxhygqpmth"

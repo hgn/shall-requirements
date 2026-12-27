@@ -1,0 +1,16 @@
+id = "pxvmjxzhmskxhpxm"
+status = "active"
+group = ["attachments"]
+labels = ["check", "format", "llr"]
+rationale = ""
+
+[content]
+text = "In attachments there is a file for every attachment that is named in the current state, in versions or in the log, and no other file."
+
+[[link]]
+type = "refines"
+target = "qyqjmrjkkgpkzjzn"
+
+[[link]]
+type = "refines"
+target = "zxgkqqmzwpzwxvmg"

@@ -1,0 +1,26 @@
+id = "grxzpgzmtvsjpxzr"
+status = "active"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = ""
+
+[content]
+text = "The JSON output of shall show follows the attached schema."
+
+[[content.attachment]]
+name = "show"
+type = "application/json"
+hash = "6b25285287a9aae270bf321882f052818c452c079d08d7f54a134f8eaa7794bd"
+description = "JSON Schema (draft 2020-12). References to common.json mean the schema with the shared definitions."
+
+[[link]]
+type = "depends-on"
+target = "mghmqtgrypmwhqwt"
+
+[[link]]
+type = "refines"
+target = "hmmpnxmrgpwgqszm"
+
+[[link]]
+type = "refines"
+target = "knxwggrvykwthnjy"

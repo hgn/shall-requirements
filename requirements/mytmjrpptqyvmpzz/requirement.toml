@@ -1,0 +1,12 @@
+id = "mytmjrpptqyvmpzz"
+status = "active"
+group = ["config"]
+labels = ["format", "llr"]
+rationale = "They can be typed on every keyboard and need no quotes in a shell."
+
+[content]
+text = "The names of groups, labels, partners and attachments, and the part of the name of a custom field after x-, match [a-z0-9]+(-[a-z0-9]+)*."
+
+[[link]]
+type = "refines"
+target = "qjvrmhjkxzxghkmg"

@@ -1,0 +1,42 @@
+[[entry]]
+id = "0943b258f9b4729f073c6547ebda133508d82ecd583ea6114caa7fdeb9b0072e"
+prev = []
+version = "bea6eff5c705483bc34343853e2ad5c34afd412e61b4e5d67aad82fc0bba561d"
+date = 2026-12-26T17:48:05Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Question 7 of the first implementation: the code for such violations was not defined"
+
+[entry.set]
+status = "active"
+group = ["integrity", "checks"]
+labels = ["check", "llr"]
+rationale = ""
+
+[[entry]]
+id = "4db8a07d4f86eccb9c383e40302f8d1e65b630787672c116aa5240eb60ce3df0"
+prev = [
+    "0943b258f9b4729f073c6547ebda133508d82ecd583ea6114caa7fdeb9b0072e",
+]
+version = "bea6eff5c705483bc34343853e2ad5c34afd412e61b4e5d67aad82fc0bba561d"
+date = 2026-12-26T17:48:06Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The rule makes this requirement concrete"
+link-add = [
+    "refines sqhmrtjjszsnzjgs",
+]
+
+[[entry]]
+id = "ab886d8f6d2402cd034ab746154db387b2db5cb88a04178efb3d8fc0006712ee"
+prev = [
+    "4db8a07d4f86eccb9c383e40302f8d1e65b630787672c116aa5240eb60ce3df0",
+]
+version = "bea6eff5c705483bc34343853e2ad5c34afd412e61b4e5d67aad82fc0bba561d"
+date = 2026-12-26T17:48:06Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The rule makes this requirement concrete"
+link-add = [
+    "refines wnkhxztgnhrqrswt",
+]

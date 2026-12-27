@@ -1,0 +1,14 @@
+[content]
+text = "The attached files show a snapshot and the canonical JSON its ID is computed from. The hashes are real."
+
+[[content.attachment]]
+name = "meta"
+type = "application/toml"
+hash = "ab99033f07a211e3f298df03c57133c4e805d32647bcb25c715ef65e6b560e88"
+description = "The file meta.toml of the snapshot."
+
+[[content.attachment]]
+name = "refs"
+type = "text/plain"
+hash = "14f23825523c10d73c30f11ea6ed521546c7f2ea50aa5bda80551fe71631d7e2"
+description = "The file refs.txt of the snapshot, byte for byte."

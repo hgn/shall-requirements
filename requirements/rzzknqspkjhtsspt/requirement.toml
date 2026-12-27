@@ -1,0 +1,20 @@
+id = "rzzknqspkjhtsspt"
+status = "retired"
+group = ["commands", "compare"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall diff takes an argument as a complete name or directory name of a snapshot first, then as an anchor, then as a shortened ID of a snapshot."
+
+[[link]]
+type = "refines"
+target = "hpqvnzwzjvqvxkst"
+
+[[link]]
+type = "refines"
+target = "mysvssjtspntjzsh"
+
+[[link]]
+type = "refines"
+target = "xqxxgjxqthgprgxy"

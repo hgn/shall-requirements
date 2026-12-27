@@ -1,0 +1,12 @@
+id = "tthqkjhrgkpgrgww"
+status = "active"
+group = ["exchange", "merge"]
+labels = ["llr"]
+rationale = ""
+
+[content]
+text = "A term counts as changed on one side if its log has entries there that the log of the other side lacks. If only one side changed it, the term is taken over from that side. If both sides changed it and its state is the same afterwards, only the logs are merged."
+
+[[link]]
+type = "refines"
+target = "tygqhgxqnmzhsjjv"

@@ -1,0 +1,20 @@
+id = "kvwzgqsrgvrkywnj"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "git", "llr"]
+rationale = ""
+
+[content]
+text = "shall init extends an existing .gitattributes instead of replacing it."
+
+[[link]]
+type = "refines"
+target = "rnjmtwkrnwzpvsjt"
+
+[[link]]
+type = "refines"
+target = "vvmtmygnmxvgpqnq"
+
+[[link]]
+type = "refines"
+target = "wgrmvywvpnkqzwgt"

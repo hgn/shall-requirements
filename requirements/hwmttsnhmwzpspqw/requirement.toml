@@ -1,0 +1,12 @@
+id = "hwmttsnhmwzpspqw"
+status = "active"
+group = ["exchange", "sync"]
+labels = ["cli", "git", "llr"]
+rationale = ""
+
+[content]
+text = "If only one side has changes, shall sync creates no merge commit."
+
+[[link]]
+type = "refines"
+target = "kvhhmtngxnrqhvgn"

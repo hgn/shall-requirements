@@ -1,0 +1,16 @@
+id = "pthysqtwkvmzgktm"
+status = "active"
+group = ["exchange", "sync"]
+labels = ["check", "cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall sync compares the result with the history from the last common commit on. If it is not sound, it names the requirements and fails. Nothing is taken over and nothing is sent."
+
+[[link]]
+type = "refines"
+target = "ghqmxxmvvmjwxgxq"
+
+[[link]]
+type = "refines"
+target = "hnqqpnyhykgtqrnq"

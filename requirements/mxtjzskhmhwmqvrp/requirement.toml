@@ -1,0 +1,16 @@
+id = "mxtjzskhmhwmqvrp"
+status = "active"
+group = ["partners"]
+labels = ["llr"]
+rationale = "It is never exchanged and can be fetched again."
+
+[content]
+text = "Where and how the fetched state of a partner is stored in a copy is up to the implementation."
+
+[[link]]
+type = "refines"
+target = "nzhhzhtxrvsghmgk"
+
+[[link]]
+type = "refines"
+target = "zyqxxgrqnwjjjkqs"

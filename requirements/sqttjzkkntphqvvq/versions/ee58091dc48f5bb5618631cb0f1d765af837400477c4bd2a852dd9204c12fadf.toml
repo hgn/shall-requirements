@@ -1,0 +1,2 @@
+[content]
+text = "The version of a requirement is the hash of its table content, with exactly the keys that are present."

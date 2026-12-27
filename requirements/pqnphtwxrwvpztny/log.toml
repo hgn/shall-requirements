@@ -1,0 +1,42 @@
+[[entry]]
+id = "6595098aec6fd25af42c701a74638e5387f4b8badee154da4ad96cbc17fb27e2"
+prev = []
+version = "b444cd4660e08ce90545a16303f745b25c0f177dd0f5c769df7703c2eb4648d9"
+date = 2026-12-26T13:29:55Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the principles in the README"
+
+[entry.set]
+status = "draft"
+group = ["integrity"]
+labels = ["hlr"]
+rationale = "Requirements are only worth something if they can be trusted."
+
+[[entry]]
+id = "4db6d784696b98703d73b77ef5b6adeaedf943ae4dd332dd7a6ac87e0969f49a"
+prev = [
+    "6595098aec6fd25af42c701a74638e5387f4b8badee154da4ad96cbc17fb27e2",
+]
+version = "b444cd4660e08ce90545a16303f745b25c0f177dd0f5c769df7703c2eb4648d9"
+date = 2026-12-26T14:14:17Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26"
+
+[entry.set]
+status = "active"
+
+[[entry]]
+id = "f1f5ea0c5229d4a175d420013c022a1dd01d4760f6e50140ce33c747c1ed76a8"
+prev = [
+    "4db6d784696b98703d73b77ef5b6adeaedf943ae4dd332dd7a6ac87e0969f49a",
+]
+version = "b444cd4660e08ce90545a16303f745b25c0f177dd0f5c769df7703c2eb4648d9"
+date = 2026-12-26T14:20:05Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Sort the requirement into the extended groups and labels"
+
+[entry.set]
+labels = ["hlr", "safety"]

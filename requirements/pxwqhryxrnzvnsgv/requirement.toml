@@ -1,0 +1,8 @@
+id = "pxwqhryxrnzvnsgv"
+status = "active"
+group = ["interface"]
+labels = ["hlr"]
+rationale = "People read it, programs use JSON."
+
+[content]
+text = "Text output is short and easy to read for people."

@@ -1,0 +1,16 @@
+id = "xwqzhwkkhyvxwjkv"
+status = "active"
+group = ["terms"]
+labels = ["adr"]
+rationale = "A search would miss inflected forms and find other uses of the word, so its result would be misleading."
+
+[content]
+text = "shall does not examine whether a requirement uses a term."
+
+[[link]]
+type = "refines"
+target = "wzzjhzntsqgqqwrp"
+
+[[link]]
+type = "refines"
+target = "xpznkmsnhmqjvnjx"

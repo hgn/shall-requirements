@@ -1,0 +1,209 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Output of shall diff --json",
+  "type": "object",
+  "properties": {
+    "from": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "anchor": {
+              "$ref": "common.json#/$defs/anchor"
+            },
+            "content": {
+              "$ref": "common.json#/$defs/content"
+            }
+          },
+          "required": [
+            "anchor",
+            "content"
+          ]
+        },
+        {
+          "type": "object",
+          "properties": {
+            "snapshot": {
+              "$ref": "common.json#/$defs/hash"
+            }
+          },
+          "required": [
+            "snapshot"
+          ]
+        },
+        {
+          "type": "object",
+          "properties": {
+            "commit": {
+              "$ref": "common.json#/$defs/commit"
+            }
+          },
+          "required": [
+            "commit"
+          ]
+        }
+      ]
+    },
+    "to": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "anchor": {
+              "$ref": "common.json#/$defs/anchor"
+            },
+            "content": {
+              "$ref": "common.json#/$defs/content"
+            }
+          },
+          "required": [
+            "anchor",
+            "content"
+          ]
+        },
+        {
+          "type": "object",
+          "properties": {
+            "snapshot": {
+              "$ref": "common.json#/$defs/hash"
+            }
+          },
+          "required": [
+            "snapshot"
+          ]
+        },
+        {
+          "type": "object",
+          "properties": {
+            "commit": {
+              "$ref": "common.json#/$defs/commit"
+            }
+          },
+          "required": [
+            "commit"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "new": {
+      "type": "array",
+      "items": {
+        "$ref": "common.json#/$defs/uuid"
+      },
+      "uniqueItems": true
+    },
+    "missing": {
+      "type": "array",
+      "items": {
+        "$ref": "common.json#/$defs/uuid"
+      },
+      "uniqueItems": true
+    },
+    "changed": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "$ref": "common.json#/$defs/uuid"
+          },
+          "from": {
+            "$ref": "common.json#/$defs/hash"
+          },
+          "to": {
+            "$ref": "common.json#/$defs/hash"
+          },
+          "fields": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "id",
+          "from",
+          "to",
+          "fields"
+        ]
+      }
+    },
+    "affected": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "$ref": "common.json#/$defs/uuid"
+          },
+          "links": {
+            "type": "array",
+            "items": {
+              "$ref": "common.json#/$defs/link"
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "id",
+          "links"
+        ]
+      }
+    },
+    "notices": {
+      "$ref": "common.json#/$defs/findings"
+    },
+    "errors": {
+      "$ref": "common.json#/$defs/findings"
+    },
+    "sync-needed": {
+      "$ref": "common.json#/$defs/sync-needed"
+    }
+  },
+  "required": [
+    "from",
+    "to"
+  ],
+  "oneOf": [
+    {
+      "description": "Two anchors.",
+      "not": {
+        "anyOf": [
+          {
+            "required": [
+              "new"
+            ]
+          },
+          {
+            "required": [
+              "missing"
+            ]
+          },
+          {
+            "required": [
+              "changed"
+            ]
+          },
+          {
+            "required": [
+              "affected"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "description": "Snapshots, to is null for the current state.",
+      "required": [
+        "new",
+        "missing",
+        "changed",
+        "affected"
+      ]
+    }
+  ]
+}

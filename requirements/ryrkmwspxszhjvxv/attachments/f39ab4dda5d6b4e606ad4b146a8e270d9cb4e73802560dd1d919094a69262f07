@@ -1,0 +1,42 @@
+[[entry]]
+id = "501bf66616da1118d2f4b50375a8e5a63a8d19b8d66d0123fd0cdaf2190badc8"
+prev = []
+version = "70c1ca606f4b6b5500852dd788d151c7af49a6b98a7fd90e600c0980e2b01c5d"
+date = 2026-12-25T18:00:00Z
+author = "Hagen <hagen@example.org>"
+message = "Initial version, 100 ms."
+link-add = [
+    "refines vjhgqzmxryknwsth",
+]
+
+[entry.set]
+status = "draft"
+group = ["gui", "left"]
+labels = ["llr"]
+rationale = ""
+x-team = "network"
+
+[[entry]]
+id = "45ea79e14276bb52e0f7be9df051e601ea0e26790d12b3dd2326c677a0a4fd5a"
+prev = [
+    "501bf66616da1118d2f4b50375a8e5a63a8d19b8d66d0123fd0cdaf2190badc8",
+]
+version = "0d6ee7369bd088f0ee6f912a19a6a4c5d36c1c381e91f38656a19c233dbbabb9"
+date = 2027-01-14T10:30:00Z
+author = "Hagen <hagen@example.org>"
+agent = "claude-code"
+message = "User tests: input feels sluggish above 60 ms."
+
+[[entry]]
+id = "30aebdf0f427d930e9ef70e748f84f6f3c3561fb6184db63a334b2a865bf8df5"
+prev = [
+    "45ea79e14276bb52e0f7be9df051e601ea0e26790d12b3dd2326c677a0a4fd5a",
+]
+version = "0d6ee7369bd088f0ee6f912a19a6a4c5d36c1c381e91f38656a19c233dbbabb9"
+date = 2027-01-15T19:00:00Z
+author = "Hagen <hagen@example.org>"
+message = "Reviewed against the user tests."
+
+[entry.set]
+status = "active"
+rationale = "Tests with 80 ms and 60 ms showed that users notice the delay."

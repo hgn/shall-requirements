@@ -1,0 +1,12 @@
+id = "xyyxstmwszktzxxv"
+status = "active"
+group = ["commands", "general"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "The exit code 0 means success, also if there are notices."
+
+[[link]]
+type = "refines"
+target = "pjtnzhhzznkvsmwq"

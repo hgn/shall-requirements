@@ -1,0 +1,43 @@
+[[entry]]
+id = "229cbe7d4ccdc1ed5eeb6e91fea841274da86ffa2f468c673087ba36c8d1a598"
+prev = []
+version = "f2b105c5223077ac511ffdb1c0807d9439b099878cc9c4fc2691a89b76173a19"
+date = 2026-12-26T14:19:08Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Decision made while designing the standard"
+
+[entry.set]
+status = "draft"
+group = ["exchange", "sync"]
+labels = ["adr", "cli"]
+rationale = "One command is easy to remember. Rejected: exchanging in the background after every change, because it can fail at any time and nobody is there to decide a conflict."
+
+[[entry]]
+id = "e7aab99d97b3b4469b8d84c120c69fda4d0ce7e2a544f9e3ba805d44e5ad3879"
+prev = [
+    "229cbe7d4ccdc1ed5eeb6e91fea841274da86ffa2f468c673087ba36c8d1a598",
+]
+version = "f2b105c5223077ac511ffdb1c0807d9439b099878cc9c4fc2691a89b76173a19"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "refines vpwnvmvshshxtrmn",
+    "refines zqjntttkygpwjnhs",
+]
+
+[[entry]]
+id = "3fc4aec1ef03af0a620b33e02bccbbd2c7850fa3f114f738829659c7633a0c02"
+prev = [
+    "e7aab99d97b3b4469b8d84c120c69fda4d0ce7e2a544f9e3ba805d44e5ad3879",
+]
+version = "f2b105c5223077ac511ffdb1c0807d9439b099878cc9c4fc2691a89b76173a19"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"

@@ -1,0 +1,12 @@
+id = "xghmmtpkvgghnsxs"
+status = "active"
+group = ["interface", "text"]
+labels = ["llr"]
+rationale = ""
+
+[content]
+text = "If a shortened value is ambiguous, all IDs or all hashes of the output are extended to the same length, until each one is unique: an ID in the repository, a version or log entry within its requirement, a commit within Git, and any other hash within the output."
+
+[[link]]
+type = "refines"
+target = "ryktsxtxpnhwhphz"

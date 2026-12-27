@@ -1,0 +1,7 @@
+id = "b5636bb219d9aff4f7d674ebd04db9f38f9c5077151a637552641314a5c1434c"
+name = "release-1.0"
+description = "As delivered."
+date = 2027-01-16T08:00:00Z
+author = "Hagen <hagen@example.org>"
+refs = "14f23825523c10d73c30f11ea6ed521546c7f2ea50aa5bda80551fe71631d7e2"
+config = "5eb0eb30f038dd7232bf725ae51e2841657bbae34afce170404a7334ba48b727"

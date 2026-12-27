@@ -1,0 +1,12 @@
+id = "kxqskzzwyqpsxqxw"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "llr"]
+rationale = "The same holds for links and attachments. A typing error must not look like success."
+
+[content]
+text = "Removing a group, a label, a custom field or a partner that is not declared fails."
+
+[[link]]
+type = "refines"
+target = "hsvkzszzktyjyqqm"

@@ -1,0 +1,16 @@
+id = "hysyvpvsmrjqjxnk"
+status = "active"
+group = ["terms"]
+labels = ["format", "llr"]
+rationale = "Rejected: an entry of its own for every abbreviation, because it would only point to the other one."
+
+[content]
+text = "A term can have one abbreviation. The abbreviation and the term are two names of the same entry."
+
+[[link]]
+type = "refines"
+target = "sttgjpxpxrstmyzh"
+
+[[link]]
+type = "refines"
+target = "wnyhkrhypqrtjwwr"

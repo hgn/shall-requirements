@@ -1,0 +1,28 @@
+[[entry]]
+id = "bd601c0accbac1276bd96a921ae4e6c749a2c0219b7b2a96fc545855e422482c"
+prev = []
+version = "e521a672e96228a89f01221986da2493fb772501312beb342e21b83c391de0ea"
+date = 2026-12-26T19:12:24Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The two implementations differed: one failed, the other one reported success"
+
+[entry.set]
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "llr"]
+rationale = "The same holds for links and attachments. A typing error must not look like success."
+
+[[entry]]
+id = "f5c71e738da864060c243005fca0c8269a2d4e67e7e8d197a9dfc33222f115a0"
+prev = [
+    "bd601c0accbac1276bd96a921ae4e6c749a2c0219b7b2a96fc545855e422482c",
+]
+version = "e521a672e96228a89f01221986da2493fb772501312beb342e21b83c391de0ea"
+date = 2026-12-26T19:12:24Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The rule makes this requirement concrete"
+link-add = [
+    "refines hsvkzszzktyjyqqm",
+]

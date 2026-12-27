@@ -1,0 +1,16 @@
+id = "rmrkysmwjpxswqrr"
+status = "active"
+group = ["commands", "plumbing"]
+labels = ["cli", "git", "llr"]
+rationale = ""
+
+[content]
+text = "shall plumbing push only sends the current branch to the origin. It fails if the origin has news."
+
+[[link]]
+type = "refines"
+target = "vvmtmygnmxvgpqnq"
+
+[[link]]
+type = "refines"
+target = "wvtvvyvmszkzjsph"

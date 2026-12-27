@@ -1,0 +1,12 @@
+id = "vkkknzrgwhzvnqxp"
+status = "active"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = ""
+
+[content]
+text = "By default shall show also outputs attachment and links, shall list does not."
+
+[[link]]
+type = "refines"
+target = "pkpmkrqktnssqhnp"

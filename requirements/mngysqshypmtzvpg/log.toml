@@ -1,0 +1,28 @@
+[[entry]]
+id = "daeb2d18429240533f311129ec9730e314b39faf4860b8528ce32ad7c7206063"
+prev = []
+version = "afb256d8806d5321c4dec8d69393e169402fbb7841810c6d33047a2764677761"
+date = 2026-12-26T19:12:25Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The two implementations reported a different number of findings for the same damage"
+
+[entry.set]
+status = "active"
+group = ["integrity", "checks"]
+labels = ["check", "llr"]
+rationale = "The reader sees what has to be repaired. Several findings for one cause hide it."
+
+[[entry]]
+id = "91ffec158e967454ff85d134633251aa1d9f463a48750112ece1166f6639aa5a"
+prev = [
+    "daeb2d18429240533f311129ec9730e314b39faf4860b8528ce32ad7c7206063",
+]
+version = "afb256d8806d5321c4dec8d69393e169402fbb7841810c6d33047a2764677761"
+date = 2026-12-26T19:12:25Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The rule makes this requirement concrete"
+link-add = [
+    "refines hvpnvhnyzsyvnkwn",
+]

@@ -1,0 +1,43 @@
+[[entry]]
+id = "943b73944b61c398f8ac6d84a385cf65b38e75e9206d9e1c881fe98a0132a0ee"
+prev = []
+version = "2ca8ed36c31316d0f1fcc545163c61ac81ca419d35ebfaec51ad1c4ca057bf49"
+date = 2026-12-26T14:19:09Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Decision made while designing the standard"
+
+[entry.set]
+status = "draft"
+group = ["partners"]
+labels = ["adr"]
+rationale = "What a repository means must not change because somebody else has changed something."
+
+[[entry]]
+id = "108822f1d8b27c3ef3c17ebb2b361b12cabd44cac7667ebb1828a59258fcef17"
+prev = [
+    "943b73944b61c398f8ac6d84a385cf65b38e75e9206d9e1c881fe98a0132a0ee",
+]
+version = "2ca8ed36c31316d0f1fcc545163c61ac81ca419d35ebfaec51ad1c4ca057bf49"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "refines hpqvnzwzjvqvxkst",
+    "refines xznmsgywhxpvsvyv",
+]
+
+[[entry]]
+id = "65efe7ba4bff33eae574688461614cd7158c42b526b97894aee83ed14e4fadd2"
+prev = [
+    "108822f1d8b27c3ef3c17ebb2b361b12cabd44cac7667ebb1828a59258fcef17",
+]
+version = "2ca8ed36c31316d0f1fcc545163c61ac81ca419d35ebfaec51ad1c4ca057bf49"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"

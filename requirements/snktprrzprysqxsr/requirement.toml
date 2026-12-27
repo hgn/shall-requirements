@@ -1,0 +1,16 @@
+id = "snktprrzprysqxsr"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "llr"]
+rationale = "A binding attachment never becomes an illustration by accident."
+
+[content]
+text = "If the requirement has an attachment with the same name in the same place, shall attach replaces it. If it is in the other place, the command fails."
+
+[[link]]
+type = "refines"
+target = "hgnhjsjyhksrvxpw"
+
+[[link]]
+type = "refines"
+target = "qmnrxykqtnvtnrkp"

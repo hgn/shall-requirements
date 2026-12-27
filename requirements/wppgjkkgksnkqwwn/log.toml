@@ -1,0 +1,28 @@
+[[entry]]
+id = "78fca44cee52c5563a58b39f6238a3467f2635fb6119adc3c7fbb967d61edaf1"
+prev = []
+version = "eba3448dac1cc85cf1171a01426342408d8dc73eea23e41c0074de97ec1f9883"
+date = 2026-12-26T14:19:07Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the principles in the README"
+
+[entry.set]
+status = "draft"
+group = ["scope"]
+labels = ["hlr"]
+rationale = "Every project classifies its requirements differently."
+
+[[entry]]
+id = "e62f4b8813ead18857c9aff9c33e99df0994064eded7f59c54e7658ac1a8ff90"
+prev = [
+    "78fca44cee52c5563a58b39f6238a3467f2635fb6119adc3c7fbb967d61edaf1",
+]
+version = "eba3448dac1cc85cf1171a01426342408d8dc73eea23e41c0074de97ec1f9883"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"

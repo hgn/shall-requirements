@@ -1,0 +1,12 @@
+id = "hsvkzszzktyjyqqm"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "Removing a link or an attachment that does not exist fails."
+
+[[link]]
+type = "refines"
+target = "hpqvnzwzjvqvxkst"

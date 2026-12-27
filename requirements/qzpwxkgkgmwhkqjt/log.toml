@@ -1,0 +1,28 @@
+[[entry]]
+id = "e622a2bc807a9feb344d985449f6ad481a2c7a2304000c6a09f41244dc719665"
+prev = []
+version = "90b318e6283c6892bc71729f68647257a3dbc0432db2c9b41c9a326ab9789376"
+date = 2026-12-27T16:38:07Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "LHS should lead to Linkes Hauptsystem"
+
+[entry.set]
+status = "active"
+group = ["commands", "terms"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[[entry]]
+id = "0f509685ef5376aaf8e77dc039340b908334c9e9f972f3ca8296e861c6afcd4c"
+prev = [
+    "e622a2bc807a9feb344d985449f6ad481a2c7a2304000c6a09f41244dc719665",
+]
+version = "90b318e6283c6892bc71729f68647257a3dbc0432db2c9b41c9a326ab9789376"
+date = 2026-12-27T16:38:07Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines hysyvpvsmrjqjxnk",
+]

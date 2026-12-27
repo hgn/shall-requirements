@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Output of shall check --json",
+  "type": "object",
+  "properties": {
+    "errors": {
+      "$ref": "common.json#/$defs/findings"
+    },
+    "notices": {
+      "$ref": "common.json#/$defs/findings"
+    },
+    "sync-needed": {
+      "$ref": "common.json#/$defs/sync-needed"
+    }
+  },
+  "required": [
+    "errors"
+  ]
+}

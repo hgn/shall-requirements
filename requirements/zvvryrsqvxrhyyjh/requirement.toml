@@ -1,0 +1,16 @@
+id = "zvvryrsqvxrhyyjh"
+status = "active"
+group = ["interface", "text"]
+labels = ["llr"]
+rationale = ""
+
+[content]
+text = "Text output shows times in UTC in the form 2026-12-26 12:05Z, regardless of the settings of the computer."
+
+[[link]]
+type = "refines"
+target = "hpqvnzwzjvqvxkst"
+
+[[link]]
+type = "refines"
+target = "pxwqhryxrnzvnsgv"

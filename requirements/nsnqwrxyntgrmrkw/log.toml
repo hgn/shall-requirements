@@ -1,0 +1,42 @@
+[[entry]]
+id = "2d176ef77985776eaf9f6b5cb747aeb9a8f5784c67959d71ee8125b5b7dff3c5"
+prev = []
+version = "9bc0f6bf4725cc862643cef18d0004d98466705ada674d466d88472b60b6958d"
+date = 2026-12-26T14:19:13Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the specification"
+
+[entry.set]
+status = "draft"
+group = ["attachments"]
+labels = ["format", "llr"]
+rationale = ""
+
+[[entry]]
+id = "5e369227c5500d122d608f8c276160972848946166b99b1b4ad2d92badbe7f89"
+prev = [
+    "2d176ef77985776eaf9f6b5cb747aeb9a8f5784c67959d71ee8125b5b7dff3c5",
+]
+version = "9bc0f6bf4725cc862643cef18d0004d98466705ada674d466d88472b60b6958d"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "refines vgvrgzrjgkrtwtjm",
+]
+
+[[entry]]
+id = "a2dda0a95dcf52613f4c1f757d9b8c86e0d34e21842268f6ab115062e84a7c2b"
+prev = [
+    "5e369227c5500d122d608f8c276160972848946166b99b1b4ad2d92badbe7f89",
+]
+version = "9bc0f6bf4725cc862643cef18d0004d98466705ada674d466d88472b60b6958d"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"

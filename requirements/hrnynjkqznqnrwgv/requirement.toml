@@ -1,0 +1,16 @@
+id = "hrnynjkqznqnrwgv"
+status = "active"
+group = ["exchange", "conflicts"]
+labels = ["cli", "llr", "safety"]
+rationale = ""
+
+[content]
+text = "If shall sync ends without success after an editor was used, the temporary file is kept and its path is named."
+
+[[link]]
+type = "refines"
+target = "kwgjvkjnmnrkmpmp"
+
+[[link]]
+type = "refines"
+target = "vvmtmygnmxvgpqnq"

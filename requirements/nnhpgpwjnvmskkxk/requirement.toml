@@ -1,0 +1,20 @@
+id = "nnhpgpwjnvmskkxk"
+status = "active"
+group = ["log"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "The id of a log entry is the hash of the entry without the key id."
+
+[[link]]
+type = "refines"
+target = "ksnzwxthpnyhqqwp"
+
+[[link]]
+type = "refines"
+target = "pqnphtwxrwvpztny"
+
+[[link]]
+type = "refines"
+target = "sqjhygyjzytrwxpr"

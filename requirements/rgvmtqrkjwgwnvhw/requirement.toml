@@ -1,0 +1,16 @@
+id = "rgvmtqrkjwgwnvhw"
+status = "active"
+group = ["commands", "partners"]
+labels = ["cli", "llr", "safety"]
+rationale = ""
+
+[content]
+text = "shall remote remove <name> disconnects a partner. It fails if a link needs the partner, or if this cannot be determined because a partner is missing."
+
+[[link]]
+type = "refines"
+target = "jghgpzmsvpnszprw"
+
+[[link]]
+type = "refines"
+target = "vvmtmygnmxvgpqnq"

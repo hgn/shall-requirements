@@ -1,0 +1,28 @@
+[[entry]]
+id = "496eda68684f06f34322ce06fbcedec99dc2018820fa80041b4881210960fff7"
+prev = []
+version = "2be2f92ddcf26ac601847a9243ffa1d27193c42ed5a6845de241641573ba012c"
+date = 2026-12-27T16:37:54Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen: the glossary is not part of snapshots"
+
+[entry.set]
+status = "active"
+group = ["terms"]
+labels = ["adr"]
+rationale = "They only explain. The glossary grows over time, and the log of a term shows its earlier descriptions."
+
+[[entry]]
+id = "46b839ec1f467be05ad2bdbdd3f645dbcdacf67c9ec9e75a94fc46625fd3928b"
+prev = [
+    "496eda68684f06f34322ce06fbcedec99dc2018820fa80041b4881210960fff7",
+]
+version = "2be2f92ddcf26ac601847a9243ffa1d27193c42ed5a6845de241641573ba012c"
+date = 2026-12-27T16:37:54Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines xpznkmsnhmqjvnjx",
+]

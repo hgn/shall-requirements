@@ -1,0 +1,12 @@
+id = "wtystjpmywvkyqhk"
+status = "active"
+group = ["commands", "read"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall remote without an action lists the partners and says whether a newer commit has been fetched."
+
+[[link]]
+type = "refines"
+target = "xznmsgywhxpvsvyv"

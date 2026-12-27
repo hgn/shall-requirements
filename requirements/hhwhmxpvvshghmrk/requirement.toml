@@ -1,0 +1,16 @@
+id = "hhwhmxpvvshghmrk"
+status = "active"
+group = ["exchange", "merge"]
+labels = ["llr"]
+rationale = ""
+
+[content]
+text = "If both sides moved a partner and one of the commits descends from the other, a merge uses the later one."
+
+[[link]]
+type = "refines"
+target = "nzwwxskzvzzqvwjz"
+
+[[link]]
+type = "refines"
+target = "vpwnvmvshshxtrmn"

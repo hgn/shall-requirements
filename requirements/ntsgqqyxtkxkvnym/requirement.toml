@@ -1,0 +1,36 @@
+id = "ntsgqqyxtkxkvnym"
+status = "active"
+group = ["integrity", "recovery"]
+labels = ["llr", "safety"]
+rationale = "The states taken back stay in the Git history."
+
+[content]
+text = "shall recover is the only command that can return to a state without requirements, log entries, lines of shall.index, stored versions, attachments, terms or snapshots that existed before. All requirements that forbid to change or remove them have this exception."
+
+[[link]]
+type = "refines"
+target = "gyrtgnqkpnrwhwmv"
+
+[[link]]
+type = "refines"
+target = "hyxwyywxpsvtpyrw"
+
+[[link]]
+type = "refines"
+target = "jknjqqqhpvhvvnyw"
+
+[[link]]
+type = "refines"
+target = "qwtngkxwrxqzngmx"
+
+[[link]]
+type = "refines"
+target = "sqkgmpqnvxvqwhtr"
+
+[[link]]
+type = "refines"
+target = "yttwxzttvytnsqsx"
+
+[[link]]
+type = "refines"
+target = "zthwyrmjgqnwzrkj"

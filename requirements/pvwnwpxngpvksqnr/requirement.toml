@@ -1,0 +1,16 @@
+id = "pvwnwpxngpvksqnr"
+status = "active"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = ""
+
+[content]
+text = "In JSON, conflicts is a list of requirements with both sides, mine and theirs. Each side has the form of a requirement with --full, without backlinks. The list is empty if there are no conflicts."
+
+[[link]]
+type = "refines"
+target = "hqkqrzprmhpkxkmq"
+
+[[link]]
+type = "refines"
+target = "vyqqmppjzpmgjpxp"

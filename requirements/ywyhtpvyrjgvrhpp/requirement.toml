@@ -1,0 +1,16 @@
+id = "ywyhtpvyrjgvrhpp"
+status = "active"
+group = ["links"]
+labels = ["adr"]
+rationale = "Links to versions had to be confirmed after every change of the target. Whoever needs a fixed state takes a snapshot."
+
+[content]
+text = "A link points to a requirement, not to a version of it."
+
+[[link]]
+type = "depends-on"
+target = "qyqjmrjkkgpkzjzn"
+
+[[link]]
+type = "refines"
+target = "sqzqzhznpgjzrrnk"

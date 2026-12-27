@@ -1,0 +1,26 @@
+id = "tyjxqvtxzhxyvpns"
+status = "active"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = ""
+
+[content]
+text = "The JSON output of shall outdated follows the attached schema."
+
+[[content.attachment]]
+name = "outdated"
+type = "application/json"
+hash = "f853b955987e2a46c57c26c4172ebf197a01de5d9e5b659d0e245e7e983c320a"
+description = "JSON Schema (draft 2020-12). References to common.json mean the schema with the shared definitions."
+
+[[link]]
+type = "depends-on"
+target = "mghmqtgrypmwhqwt"
+
+[[link]]
+type = "refines"
+target = "hmmpnxmrgpwgqszm"
+
+[[link]]
+type = "refines"
+target = "kpqtwnhhqxsvyzkg"

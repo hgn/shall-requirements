@@ -1,0 +1,16 @@
+id = "zptxsxpnpzjkygtp"
+status = "active"
+group = ["integrity", "checks"]
+labels = ["check", "llr"]
+rationale = ""
+
+[content]
+text = "The error version-missing is reported if there is no content for a version that a log names."
+
+[[link]]
+type = "refines"
+target = "hvpnvhnyzsyvnkwn"
+
+[[link]]
+type = "refines"
+target = "jmnxkjzjjjgmhxtw"

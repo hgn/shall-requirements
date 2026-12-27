@@ -1,0 +1,42 @@
+[[entry]]
+id = "656cd945b9a58cffb631d29231c156c23e5861937102b39d5ab166863adc24c5"
+prev = []
+version = "78989a239e42ddbf4b3f3a5342e7e7d69de527361eb019b9238c97039bd585bb"
+date = 2026-12-27T16:16:18Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Git guesses the kind too, so its other forms are not allowed"
+
+[entry.set]
+status = "active"
+group = ["commands", "general"]
+labels = ["cli", "llr"]
+rationale = "Git would otherwise guess, for example if the name of a branch looks like a shortened ID."
+
+[[entry]]
+id = "d95ea741d0ac21211a34d7a3f8b5e528dc485a5a5216b237e88892f39d48a30c"
+prev = [
+    "656cd945b9a58cffb631d29231c156c23e5861937102b39d5ab166863adc24c5",
+]
+version = "78989a239e42ddbf4b3f3a5342e7e7d69de527361eb019b9238c97039bd585bb"
+date = 2026-12-27T16:16:18Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines yprmyrmnvvsgntqw",
+]
+
+[[entry]]
+id = "41d4d4e180728931d5ba945d19ddb5eeea412ef54d5bf81bdd119562161e66a2"
+prev = [
+    "d95ea741d0ac21211a34d7a3f8b5e528dc485a5a5216b237e88892f39d48a30c",
+]
+version = "78989a239e42ddbf4b3f3a5342e7e7d69de527361eb019b9238c97039bd585bb"
+date = 2026-12-27T16:16:19Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines yjzrnjwjhmyhvmkv",
+]

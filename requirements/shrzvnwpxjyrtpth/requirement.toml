@@ -1,0 +1,16 @@
+id = "shrzvnwpxjyrtpth"
+status = "active"
+group = ["commands", "plumbing"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall plumbing --help lists the plumbing commands."
+
+[[link]]
+type = "refines"
+target = "qnzmnsktzmmqzgnr"
+
+[[link]]
+type = "refines"
+target = "wvtvvyvmszkzjsph"

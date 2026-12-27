@@ -1,0 +1,16 @@
+id = "nkzzkxmmzywnmzyt"
+status = "active"
+group = ["terms"]
+labels = ["check", "llr"]
+rationale = "LHS must not have two meanings. Two copies can cause this when they are merged, although each of them was valid."
+
+[content]
+text = "In a repository, the terms and abbreviations of all active terms are different from each other. A violation is the error term-duplicate. Names of removed terms can be used again."
+
+[[link]]
+type = "refines"
+target = "hysyvpvsmrjqjxnk"
+
+[[link]]
+type = "refines"
+target = "qgwthqvyxwhkpxnv"

@@ -1,0 +1,16 @@
+id = "xyzqssxgqkzpgxkv"
+status = "active"
+group = ["exchange", "conflicts"]
+labels = ["cli", "llr", "safety"]
+rationale = ""
+
+[content]
+text = "If a marker is left, a value is not valid or the editor fails, shall says so and asks about the same conflict again. The edited text is not lost."
+
+[[link]]
+type = "refines"
+target = "kwgjvkjnmnrkmpmp"
+
+[[link]]
+type = "refines"
+target = "vvmtmygnmxvgpqnq"

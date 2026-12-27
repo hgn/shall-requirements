@@ -1,0 +1,24 @@
+id = "mvrqrknvrykvzmzh"
+status = "active"
+group = ["commands", "general"]
+labels = ["cli", "llr"]
+rationale = "Rules for one of the two kinds do not apply to them unless they name them."
+
+[content]
+text = "shall clone and shall plumbing fetch are neither write commands nor commands that only read. They change no Shall files of an existing repository and do not output the reminder."
+
+[[link]]
+type = "refines"
+target = "nmtkxthyhwhmvxsy"
+
+[[link]]
+type = "refines"
+target = "thtttvzwnwkrqqkp"
+
+[[link]]
+type = "refines"
+target = "wxxnthvqkkqxhmrg"
+
+[[link]]
+type = "refines"
+target = "wznjnmnmxmygxrsz"

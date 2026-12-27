@@ -1,0 +1,16 @@
+id = "njshqjmtgjgwvkzj"
+status = "active"
+group = ["commands", "prime"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall prime tells agents that a description of a term states nothing that has to hold, that they propose a missing or unclear term to a person instead of inventing a meaning, and that they add, change or remove a term only if a person decided so."
+
+[[link]]
+type = "refines"
+target = "xpznkmsnhmqjvnjx"
+
+[[link]]
+type = "refines"
+target = "xyjwpwgmshkvmgrt"

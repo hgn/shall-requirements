@@ -1,0 +1,8 @@
+id = "khqpkxzrqxwpvwkv"
+status = "active"
+group = ["scope"]
+labels = ["hlr"]
+rationale = "Small specialized tools with a clean interface can be combined and replaced. This is the Unix philosophy."
+
+[content]
+text = "Shall manages requirements, the relations between them and the terms they use, and nothing else."

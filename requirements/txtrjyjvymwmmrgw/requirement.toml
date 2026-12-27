@@ -1,0 +1,16 @@
+id = "txtrjyjvymwmmrgw"
+status = "active"
+group = ["links"]
+labels = ["llr"]
+rationale = "Two stored directions could contradict each other."
+
+[content]
+text = "The opposite direction of a link is never stored, it is computed."
+
+[[link]]
+type = "refines"
+target = "nrxshgyxhygqpmth"
+
+[[link]]
+type = "refines"
+target = "sqzqzhznpgjzrrnk"

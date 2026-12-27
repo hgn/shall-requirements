@@ -1,0 +1,18 @@
+id = "pywrrwwnmjxyvxhk"
+status = "active"
+group = ["identity"]
+labels = ["format", "llr"]
+rationale = "The log is kept in a file of its own, so that this file stays short."
+
+[content]
+text = "The file requirement.toml in the directory of a requirement holds its current state. It contains the keys id, status, group, labels, rationale and content. It can also contain attachment, link and custom fields. Any other key is an error."
+
+[[attachment]]
+name = "requirement"
+type = "application/toml"
+hash = "21e301eab50ea0ff81b41bf4d1a9582b44cf40a4cec9b32d5603364c9c6f4cbc"
+description = "An example of a complete file."
+
+[[link]]
+type = "refines"
+target = "kknnxhswsqxzgqjz"

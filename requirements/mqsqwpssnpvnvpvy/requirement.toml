@@ -1,0 +1,16 @@
+id = "mqsqwpssnpvnvpvy"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "For all other write commands except shall sync and shall plumbing merge, -m is optional. The default is the command with its arguments, for example group add gui:left."
+
+[[link]]
+type = "refines"
+target = "kskwvwrstxnztsqs"
+
+[[link]]
+type = "refines"
+target = "zqjntttkygpwjnhs"

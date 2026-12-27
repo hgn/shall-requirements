@@ -1,0 +1,24 @@
+id = "zzwwzztrtrynxshn"
+status = "active"
+group = ["integrity", "checks"]
+labels = ["check", "llr"]
+rationale = ""
+
+[content]
+text = "The error undeclared is reported if the current state of a requirement uses a group, a label or a custom field that is not declared."
+
+[[link]]
+type = "refines"
+target = "hvpnvhnyzsyvnkwn"
+
+[[link]]
+type = "refines"
+target = "kmhwggvkggtwzymm"
+
+[[link]]
+type = "refines"
+target = "mpnsyzkthwpmtjwy"
+
+[[link]]
+type = "refines"
+target = "njrhnksvrhwptwpp"

@@ -1,0 +1,16 @@
+id = "rgvqsnyjjmptkvxh"
+status = "active"
+group = ["commands", "compare"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall diff <anchor> <anchor> shows the differences between the contents of two anchors."
+
+[[link]]
+type = "refines"
+target = "sgkwkpnswxnkyzsw"
+
+[[link]]
+type = "refines"
+target = "sqzqzhznpgjzrrnk"

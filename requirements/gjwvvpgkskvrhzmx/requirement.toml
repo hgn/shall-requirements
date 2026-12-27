@@ -1,0 +1,12 @@
+id = "gjwvvpgkskvrhzmx"
+status = "active"
+group = ["partners"]
+labels = ["cli", "json", "llr"]
+rationale = ""
+
+[content]
+text = "shall show also finds requirements of partners. In JSON the key partner then contains the name of the partner."
+
+[[link]]
+type = "refines"
+target = "xznmsgywhxpvsvyv"

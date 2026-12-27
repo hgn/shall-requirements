@@ -1,0 +1,28 @@
+[[entry]]
+id = "dd1e8bf7e78cb71a628d5ed4a13095515dcbf968f82464cfabbf46d65e7538e2"
+prev = []
+version = "7dee2ab5026d99250fb7c1bc7d11b68ae0e841efa706b43e47ccc0c8074d0080"
+date = 2026-12-26T17:48:07Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Question 9 of the first implementation: left open on purpose"
+
+[entry.set]
+status = "active"
+group = ["exchange", "conflicts"]
+labels = ["llr"]
+rationale = "Only a person sees it, and it is never exchanged."
+
+[[entry]]
+id = "6e50ff2db48f4dd2ba3136da3cca93fc3ac0be7d8da65d1782c8b7e05283578f"
+prev = [
+    "dd1e8bf7e78cb71a628d5ed4a13095515dcbf968f82464cfabbf46d65e7538e2",
+]
+version = "7dee2ab5026d99250fb7c1bc7d11b68ae0e841efa706b43e47ccc0c8074d0080"
+date = 2026-12-26T17:48:08Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The rule makes this requirement concrete"
+link-add = [
+    "refines kwgjvkjnmnrkmpmp",
+]

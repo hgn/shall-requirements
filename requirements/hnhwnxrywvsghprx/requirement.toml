@@ -1,0 +1,12 @@
+id = "hnhwnxrywvsghprx"
+status = "active"
+group = ["commands", "general"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall --version prints the version of the program and the spec-version it supports, as text."
+
+[[link]]
+type = "refines"
+target = "nzhhzhtxrvsghmgk"

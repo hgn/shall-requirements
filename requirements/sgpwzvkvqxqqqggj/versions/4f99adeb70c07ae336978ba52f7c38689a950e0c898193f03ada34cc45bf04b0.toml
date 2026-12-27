@@ -1,0 +1,2 @@
+[content]
+text = "A finding in JSON has the keys code, message and ids. Notices are in the key notices, errors in the key errors."

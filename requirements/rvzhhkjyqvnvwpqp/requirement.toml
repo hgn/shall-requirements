@@ -1,0 +1,12 @@
+id = "rvzhhkjyqvnvwpqp"
+status = "active"
+group = ["commands", "general"]
+labels = ["cli", "llr"]
+rationale = "It is most likely a typing error, and another label is missing."
+
+[content]
+text = "shall fails if --labels names a label twice."
+
+[[link]]
+type = "refines"
+target = "yvthprmxngwykngq"

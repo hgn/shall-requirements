@@ -1,0 +1,16 @@
+id = "xtswmrntrpttjyyh"
+status = "active"
+group = ["interface", "text"]
+labels = ["llr"]
+rationale = ""
+
+[content]
+text = "The text output of shall list is a table with a heading and the columns ID with version, status, group, labels, last change and text."
+
+[[link]]
+type = "refines"
+target = "kzrmstwxtwyqygps"
+
+[[link]]
+type = "refines"
+target = "pxwqhryxrnzvnsgv"

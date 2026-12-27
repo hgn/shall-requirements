@@ -1,0 +1,20 @@
+id = "wkshxvtwvxmvjxsx"
+status = "active"
+group = ["partners"]
+labels = ["llr"]
+rationale = "A requirement of a partner has to be read with the meaning the partner gives to its words."
+
+[content]
+text = "The terms of partners are visible, separate from the own ones and marked with the name of the partner. They are read-only and may use the same names as own terms with a different meaning."
+
+[[link]]
+type = "refines"
+target = "qgwthqvyxwhkpxnv"
+
+[[link]]
+type = "refines"
+target = "rwnrhqqntmwkszsn"
+
+[[link]]
+type = "refines"
+target = "zyqxxgrqnwjjjkqs"

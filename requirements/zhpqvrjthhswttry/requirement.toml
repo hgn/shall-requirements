@@ -1,0 +1,12 @@
+id = "zhpqvrjthhswttry"
+status = "active"
+group = ["commands", "read"]
+labels = ["check", "cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall check examines the whole repository and reports all findings."
+
+[[link]]
+type = "refines"
+target = "pqnphtwxrwvpztny"

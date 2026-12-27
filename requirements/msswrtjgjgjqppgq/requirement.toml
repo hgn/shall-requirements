@@ -1,0 +1,26 @@
+id = "msswrtjgjgjqppgq"
+status = "active"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = ""
+
+[content]
+text = "The JSON output of shall recover follows the attached schema."
+
+[[content.attachment]]
+name = "recover"
+type = "application/json"
+hash = "b1c28665155cec8a95b5ca255fcb8989e7d550ee3198e08d3d6941932acd73e0"
+description = "JSON Schema (draft 2020-12). References to common.json mean the schema with the shared definitions."
+
+[[link]]
+type = "depends-on"
+target = "mghmqtgrypmwhqwt"
+
+[[link]]
+type = "refines"
+target = "hmmpnxmrgpwgqszm"
+
+[[link]]
+type = "refines"
+target = "jknjqqqhpvhvvnyw"

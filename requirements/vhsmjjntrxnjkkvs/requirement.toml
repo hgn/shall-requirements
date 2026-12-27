@@ -1,0 +1,16 @@
+id = "vhsmjjntrxnjkkvs"
+status = "active"
+group = ["commands", "write"]
+labels = ["check", "cli", "llr"]
+rationale = ""
+
+[content]
+text = "A write command reports the notices about links that start or end at a requirement it changed."
+
+[[link]]
+type = "refines"
+target = "sqzqzhznpgjzrrnk"
+
+[[link]]
+type = "refines"
+target = "tkjkqmkhqphvhwms"

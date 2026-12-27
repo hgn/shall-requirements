@@ -1,0 +1,12 @@
+id = "vsvxkwvryzmqhmsm"
+status = "active"
+group = ["commands", "general"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "The exit code is 2 if the command failed."
+
+[[link]]
+type = "refines"
+target = "pjtnzhhzznkvsmwq"

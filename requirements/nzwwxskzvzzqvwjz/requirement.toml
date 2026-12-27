@@ -1,0 +1,16 @@
+id = "nzwwxskzvzzqvwjz"
+status = "active"
+group = ["partners"]
+labels = ["adr"]
+rationale = "What a repository means must not change because somebody else has changed something."
+
+[content]
+text = "A partner is always used at a recorded commit."
+
+[[link]]
+type = "refines"
+target = "hpqvnzwzjvqvxkst"
+
+[[link]]
+type = "refines"
+target = "xznmsgywhxpvsvyv"

@@ -1,0 +1,16 @@
+id = "pswqwyyhyyntthys"
+status = "active"
+group = ["exchange", "conflicts"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "In a terminal, shall sync asks about one conflict after the other. The answers are to take the own side, to take the other side, to combine both in an editor, or to quit, which changes nothing."
+
+[[link]]
+type = "refines"
+target = "vnmvyqrqthyxnvnz"
+
+[[link]]
+type = "refines"
+target = "zqjntttkygpwjnhs"

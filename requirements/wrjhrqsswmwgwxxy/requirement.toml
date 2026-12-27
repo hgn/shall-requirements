@@ -1,0 +1,12 @@
+id = "wrjhrqsswmwgwxxy"
+status = "active"
+group = ["log"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "date is the author date of the Git commit, as a TOML date and time in UTC with whole seconds. For the hash it is a string of the form 2026-12-25T18:00:00Z."
+
+[[link]]
+type = "refines"
+target = "sqjhygyjzytrwxpr"

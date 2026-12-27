@@ -1,0 +1,42 @@
+[[entry]]
+id = "ea857bf394d99ffcc00b3cc434a1e97aebc8ff025dd8768fd8e4c61d505cc61e"
+prev = []
+version = "6b3d86e402525075b4a039a82b801e60056f15621dc0797e84d1ca4bddabe250"
+date = 2026-12-26T14:36:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Gap found when comparing the requirements with the specification"
+
+[entry.set]
+status = "draft"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = ""
+
+[[entry]]
+id = "5829abe8c54af8b1e31a759d85b0664df28a995999230ded78d09e2c81fea49e"
+prev = [
+    "ea857bf394d99ffcc00b3cc434a1e97aebc8ff025dd8768fd8e4c61d505cc61e",
+]
+version = "6b3d86e402525075b4a039a82b801e60056f15621dc0797e84d1ca4bddabe250"
+date = 2026-12-26T14:37:00Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with what it makes concrete"
+link-add = [
+    "refines zpjywrjzpzrpwsvh",
+]
+
+[[entry]]
+id = "c13a58f8fa83be3b29392426ee1e8fa04e137d2d147b242793344128796470ec"
+prev = [
+    "5829abe8c54af8b1e31a759d85b0664df28a995999230ded78d09e2c81fea49e",
+]
+version = "6b3d86e402525075b4a039a82b801e60056f15621dc0797e84d1ca4bddabe250"
+date = 2026-12-26T14:38:17Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen approved the additions from the comparison with the specification"
+
+[entry.set]
+status = "active"

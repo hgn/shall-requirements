@@ -1,0 +1,12 @@
+id = "kmhwggvkggtwzymm"
+status = "active"
+group = ["fields"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "labels is a list of declared labels without duplicates, in sorted order. It can be empty."
+
+[[link]]
+type = "refines"
+target = "wppgjkkgksnkqwwn"

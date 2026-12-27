@@ -1,0 +1,8 @@
+[content]
+text = "The JSON output of shall outdated follows the attached schema."
+
+[[content.attachment]]
+name = "outdated"
+type = "application/json"
+hash = "0b2d04198f7ac2982a3cdc34ae3f7e7e00c736143895936ceb2eaec5e542ebb7"
+description = "JSON Schema (draft 2020-12). References to common.json mean the schema with the shared definitions."

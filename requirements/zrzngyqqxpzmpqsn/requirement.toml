@@ -1,0 +1,12 @@
+id = "zrzngyqqxpzmpqsn"
+status = "active"
+group = ["commands", "compare"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall diff of two states reports requirements as new if they are only in the second state, and as missing if they are only in the first one."
+
+[[link]]
+type = "refines"
+target = "mysvssjtspntjzsh"

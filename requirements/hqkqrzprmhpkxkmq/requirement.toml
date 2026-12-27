@@ -1,0 +1,26 @@
+id = "hqkqrzprmhpkxkmq"
+status = "active"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = ""
+
+[content]
+text = "The JSON output of shall plumbing merge follows the attached schema."
+
+[[content.attachment]]
+name = "plumbing-merge"
+type = "application/json"
+hash = "404ef694f4d162bb165df069f3fdfdd95b056e5e421900714bd66f6b299930d5"
+description = "JSON Schema (draft 2020-12). References to common.json mean the schema with the shared definitions."
+
+[[link]]
+type = "depends-on"
+target = "mghmqtgrypmwhqwt"
+
+[[link]]
+type = "refines"
+target = "hmmpnxmrgpwgqszm"
+
+[[link]]
+type = "refines"
+target = "jzmyrnvyppvpvkjg"

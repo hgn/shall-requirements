@@ -1,0 +1,12 @@
+id = "xgrnvhjgtgpqzwhx"
+status = "active"
+group = ["fields"]
+labels = ["format", "llr"]
+rationale = "The fields of a project never collide with later versions of the standard."
+
+[content]
+text = "The standard never defines a field that starts with x-."
+
+[[link]]
+type = "refines"
+target = "mpnsyzkthwpmtjwy"

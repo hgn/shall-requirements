@@ -1,0 +1,67 @@
+[[entry]]
+id = "6a2f98c65388edb9fdc48c773dff3fdd7ca0cf6a1efeaae2cc737bb2414a2486"
+prev = []
+version = "145f022bc3e40dc3f305d8e35d2e8b5f73d0dc298b7e5c32c8099d8f12a1c9a5"
+date = 2026-12-26T14:19:39Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the specification"
+
+[entry.set]
+status = "draft"
+group = ["commands", "compare"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[[entry]]
+id = "50b6ff309228204d0fe77e0acc92074d5be7413dea83be204c8d4b0d3d43c38e"
+prev = [
+    "6a2f98c65388edb9fdc48c773dff3fdd7ca0cf6a1efeaae2cc737bb2414a2486",
+]
+version = "145f022bc3e40dc3f305d8e35d2e8b5f73d0dc298b7e5c32c8099d8f12a1c9a5"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "refines kpqtwnhhqxsvyzkg",
+]
+
+[[entry]]
+id = "c37c6f452a1dc6abdfa3190e0473db6d1a514f198026bd87c35c7b42272352c2"
+prev = [
+    "50b6ff309228204d0fe77e0acc92074d5be7413dea83be204c8d4b0d3d43c38e",
+]
+version = "145f022bc3e40dc3f305d8e35d2e8b5f73d0dc298b7e5c32c8099d8f12a1c9a5"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"
+
+[[entry]]
+id = "d63dd32c14c93c8371d51d84622c247f034f786746fec19e30eeb7a74b4b4e60"
+prev = [
+    "c37c6f452a1dc6abdfa3190e0473db6d1a514f198026bd87c35c7b42272352c2",
+]
+version = "ee1ffe4fe582f42a03abf771be350164c674b72e2013f67eb72ab82f6f9fb9e3"
+date = 2026-12-27T16:04:49Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The option --against accepted three kinds and needed a rule for equal names"
+
+[[entry]]
+id = "d025628e7fc14773f3f95d1d4d24aaca46867896c19c1a09c3a1f584163ddafc"
+prev = [
+    "d63dd32c14c93c8371d51d84622c247f034f786746fec19e30eeb7a74b4b4e60",
+]
+version = "ee1ffe4fe582f42a03abf771be350164c674b72e2013f67eb72ab82f6f9fb9e3"
+date = 2026-12-27T16:04:49Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Applies the decision to shall outdated"
+link-add = [
+    "refines yprmyrmnvvsgntqw",
+]

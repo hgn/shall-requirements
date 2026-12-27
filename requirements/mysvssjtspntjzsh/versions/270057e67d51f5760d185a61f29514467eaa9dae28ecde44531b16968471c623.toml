@@ -1,0 +1,2 @@
+[content]
+text = "shall diff <snapshot> [<snapshot>] compares the state of the first snapshot with the second one, or with the current state if only one is given."

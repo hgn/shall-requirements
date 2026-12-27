@@ -1,0 +1,12 @@
+id = "gsknkjsjnxvrjvzm"
+status = "active"
+group = ["integrity", "history"]
+labels = ["check", "llr"]
+rationale = "A manipulation must not become the new reference."
+
+[content]
+text = "Commits that are not sound are skipped when looking for the nearest sound ones."
+
+[[link]]
+type = "refines"
+target = "ghqmxxmvvmjwxgxq"

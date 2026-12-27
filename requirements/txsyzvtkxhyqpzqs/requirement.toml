@@ -1,0 +1,16 @@
+id = "txsyzvtkxhyqpzqs"
+status = "active"
+group = ["exchange", "sync"]
+labels = ["cli", "llr", "safety"]
+rationale = ""
+
+[content]
+text = "If shall sync fails or a conflict stays undecided, the current branch stays as it was, and only what was fetched is kept."
+
+[[link]]
+type = "refines"
+target = "gknnrshnyqtjqqkp"
+
+[[link]]
+type = "refines"
+target = "wntwqhrvhsvnywhs"

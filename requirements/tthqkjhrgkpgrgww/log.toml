@@ -1,0 +1,39 @@
+[[entry]]
+id = "c36400d4e5aab4ba2e834f0811c3b48e74bc6c8cc3d819815151bcabfe4d905b"
+prev = []
+version = "733e1a73a3e55df7ea8c8f79f5d2f2374b9659f14b8593aa2d4cc48087c8f59d"
+date = 2026-12-27T16:38:42Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Defines when there is nothing to decide"
+
+[entry.set]
+status = "active"
+group = ["exchange", "merge"]
+labels = ["llr"]
+rationale = ""
+
+[[entry]]
+id = "f120d0ea66aadc99417bd03e7a63c7b4a2d250acb8c34755234416b0d2b48560"
+prev = [
+    "c36400d4e5aab4ba2e834f0811c3b48e74bc6c8cc3d819815151bcabfe4d905b",
+]
+version = "733e1a73a3e55df7ea8c8f79f5d2f2374b9659f14b8593aa2d4cc48087c8f59d"
+date = 2026-12-27T16:38:42Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines tygqhgxqnmzhsjjv",
+]
+
+[[entry]]
+id = "62a1a55c6c3ad72552fb2b697563d14af587173772f48620e7ca075d9990a10f"
+prev = [
+    "f120d0ea66aadc99417bd03e7a63c7b4a2d250acb8c34755234416b0d2b48560",
+]
+version = "d1f781534ddecd21dca9eaf5175887b40ad8e53c41a2bc1362df5a92abed2a21"
+date = 2026-12-27T17:00:24Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "It was not defined when a term counts as changed"

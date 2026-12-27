@@ -1,0 +1,16 @@
+id = "gpkyztrxxrksmzwq"
+status = "active"
+group = ["snapshots"]
+labels = ["llr"]
+rationale = ""
+
+[content]
+text = "A snapshot contains the configuration that was valid at its time."
+
+[[link]]
+type = "depends-on"
+target = "yhjvtvzvqgnpnxqm"
+
+[[link]]
+type = "refines"
+target = "qyqjmrjkkgpkzjzn"

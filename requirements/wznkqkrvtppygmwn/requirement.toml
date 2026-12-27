@@ -1,0 +1,12 @@
+id = "wznkqkrvtppygmwn"
+status = "active"
+group = ["interface", "text"]
+labels = ["llr"]
+rationale = ""
+
+[content]
+text = "In the table of shall list, the text is shortened to the width of the terminal and marked if it was. If the output is not a terminal, the width is 100 characters. At least 10 characters of text are shown, even if a row then gets too long."
+
+[[link]]
+type = "refines"
+target = "xtswmrntrpttjyyh"

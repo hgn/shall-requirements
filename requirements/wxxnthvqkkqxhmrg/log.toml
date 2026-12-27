@@ -1,0 +1,28 @@
+[[entry]]
+id = "cf5263ac99756f9e0472d0a74fd40e013bbaa39135b9cb43eb25ee483150051a"
+prev = []
+version = "a1d8566c421544cd4e1f16a9216604fba5cac60bbfd7ec2b74c18d6ab71a99e6"
+date = 2026-12-26T17:48:06Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Question 11 of the first implementation: the schemas allow the key everywhere"
+
+[entry.set]
+status = "active"
+group = ["exchange", "sync"]
+labels = ["cli", "llr"]
+rationale = "Agents read often, and the reminder would cost context every time."
+
+[[entry]]
+id = "58330cea8b3167ed015b79838c08e43f6240e344800e77cd46142ebf6c6ffcd6"
+prev = [
+    "cf5263ac99756f9e0472d0a74fd40e013bbaa39135b9cb43eb25ee483150051a",
+]
+version = "a1d8566c421544cd4e1f16a9216604fba5cac60bbfd7ec2b74c18d6ab71a99e6"
+date = 2026-12-26T17:48:06Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The rule makes this requirement concrete"
+link-add = [
+    "refines xsyxyyvppgqvptzm",
+]

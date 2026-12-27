@@ -1,0 +1,16 @@
+id = "sqjhygyjzytrwxpr"
+status = "active"
+group = ["log"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "A log entry has the keys id, prev, version, date, author and message, and, only if they are not empty, agent, link-add, link-remove and set. Any other key is an error."
+
+[[link]]
+type = "refines"
+target = "mxswzjmyhzzztkrq"
+
+[[link]]
+type = "refines"
+target = "zsnzwxnwzxhgjgmr"

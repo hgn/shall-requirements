@@ -1,0 +1,16 @@
+id = "jqsnsjknhvhkhhmy"
+status = "active"
+group = ["commands", "read"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall list --group <group> outputs only the requirements of this group and of all groups below it."
+
+[[link]]
+type = "refines"
+target = "kzrmstwxtwyqygps"
+
+[[link]]
+type = "refines"
+target = "njrhnksvrhwptwpp"

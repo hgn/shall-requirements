@@ -1,0 +1,16 @@
+id = "ymxjrjsvvmjrjmrw"
+status = "active"
+group = ["commands", "filter"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall list fails if a filter does not yield a boolean, uses an unknown key or a wrong type, even if this shows for only one requirement."
+
+[[link]]
+type = "refines"
+target = "hpqvnzwzjvqvxkst"
+
+[[link]]
+type = "refines"
+target = "jytxznjsrxxsskpr"

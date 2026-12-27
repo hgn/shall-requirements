@@ -1,0 +1,28 @@
+[[entry]]
+id = "9b9a36dbe32ea23507af47c1379850210db33803a204b06b9a53b36c5821e913"
+prev = []
+version = "cdfba17e93ef1b7e5d390627afe4fab3a11bc83d0073a50369a3b8e6e8c8d62b"
+date = 2026-12-27T16:42:12Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen: users can delete them"
+
+[entry.set]
+status = "active"
+group = ["commands", "terms"]
+labels = ["cli", "llr"]
+rationale = "A project may use other words or another language."
+
+[[entry]]
+id = "8cdac899c7a2b32e0796ee0ca2d6df024b16e84e07921720fac3717db200dfdb"
+prev = [
+    "9b9a36dbe32ea23507af47c1379850210db33803a204b06b9a53b36c5821e913",
+]
+version = "cdfba17e93ef1b7e5d390627afe4fab3a11bc83d0073a50369a3b8e6e8c8d62b"
+date = 2026-12-27T16:42:12Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines ryvhrqzqtsnmyxwt",
+]

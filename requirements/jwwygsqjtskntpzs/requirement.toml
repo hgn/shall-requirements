@@ -1,0 +1,12 @@
+id = "jwwygsqjtskntpzs"
+status = "active"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = ""
+
+[content]
+text = "In the JSON output of shall sync, received and sent are the numbers of commits that were taken over from the origin and sent to it."
+
+[[link]]
+type = "refines"
+target = "vyqqmppjzpmgjpxp"

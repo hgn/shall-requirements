@@ -1,0 +1,8 @@
+id = "jzzhmhrtqkjrswwt"
+status = "active"
+group = ["log"]
+labels = ["hlr"]
+rationale = "The reason for a change is lost first, and it is what matters most later."
+
+[content]
+text = "For every change to a requirement it can be determined who made it, when and why."

@@ -1,0 +1,42 @@
+[[entry]]
+id = "86f3b114a3ee153bcc74dff9b89fd7826688ba38478df61de44ae04c64f34268"
+prev = []
+version = "4454b580db056245807ad23281ac4fdc057cccce7d3555ab4a8f46ea85a81e72"
+date = 2026-12-27T16:38:41Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen: a conflict like with requirements"
+
+[entry.set]
+status = "active"
+group = ["exchange", "conflicts"]
+labels = ["adr"]
+rationale = "That two people understand something different by a word is exactly what a glossary has to uncover. Rejected: the newer description wins, because nobody would notice."
+
+[[entry]]
+id = "2946be3832c9fa2cd0430e76673aff5da92bcb1451491e84a98c4a2c422dcf62"
+prev = [
+    "86f3b114a3ee153bcc74dff9b89fd7826688ba38478df61de44ae04c64f34268",
+]
+version = "4454b580db056245807ad23281ac4fdc057cccce7d3555ab4a8f46ea85a81e72"
+date = 2026-12-27T16:38:41Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines qgwthqvyxwhkpxnv",
+]
+
+[[entry]]
+id = "5ab03c9ae374aa69d51e33309a0563e7760eb5dd16812c2ddd05f8dcf9c7c311"
+prev = [
+    "2946be3832c9fa2cd0430e76673aff5da92bcb1451491e84a98c4a2c422dcf62",
+]
+version = "4454b580db056245807ad23281ac4fdc057cccce7d3555ab4a8f46ea85a81e72"
+date = 2026-12-27T16:38:42Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines vnmvyqrqthyxnvnz",
+]

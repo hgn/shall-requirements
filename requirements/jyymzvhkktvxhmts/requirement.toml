@@ -1,0 +1,16 @@
+id = "jyymzvhkktvxhmts"
+status = "active"
+group = ["exchange", "conflicts"]
+labels = ["cli", "llr", "safety"]
+rationale = "Nobody decides about something they have not seen."
+
+[content]
+text = "A decision given as an option only counts for what was fetched before. If shall sync fetches a further change to a requirement named in the call, it decides nothing and reports the conflict."
+
+[[link]]
+type = "refines"
+target = "vvmtmygnmxvgpqnq"
+
+[[link]]
+type = "refines"
+target = "xjpqgxnzhwspqvsr"

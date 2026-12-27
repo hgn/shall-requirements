@@ -1,0 +1,42 @@
+[[entry]]
+id = "23bd6370b84503ad2ab5b159fde3a2225387d1a9de04ab5da5b4b30f097ff00f"
+prev = []
+version = "dd7bd2f62de63eb56d91cc88612a95471e7b5539adee77dad305653015c97f92"
+date = 2026-12-27T16:38:54Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "As with the key ended of shall list, nothing is left out silently"
+
+[entry.set]
+status = "active"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = ""
+
+[[entry]]
+id = "2f5106dada06206683d75de1107ff7263da8e57a45af55b8823b806ce7b33e30"
+prev = [
+    "23bd6370b84503ad2ab5b159fde3a2225387d1a9de04ab5da5b4b30f097ff00f",
+]
+version = "dd7bd2f62de63eb56d91cc88612a95471e7b5539adee77dad305653015c97f92"
+date = 2026-12-27T16:38:55Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines nhrzstmngzwqnvyq",
+]
+
+[[entry]]
+id = "0afddf8598fae8ad047fe10d9e73680bfb856e528e7ad117dd38a13be9584809"
+prev = [
+    "2f5106dada06206683d75de1107ff7263da8e57a45af55b8823b806ce7b33e30",
+]
+version = "dd7bd2f62de63eb56d91cc88612a95471e7b5539adee77dad305653015c97f92"
+date = 2026-12-27T16:38:55Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines wxphsxnmkrxwxzkm",
+]

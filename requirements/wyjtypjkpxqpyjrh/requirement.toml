@@ -1,0 +1,20 @@
+id = "wyjtypjkpxqpyjrh"
+status = "active"
+group = ["terms"]
+labels = ["check", "llr"]
+rationale = ""
+
+[content]
+text = "The error format is reported if the name of the file of a term does not match the term, or if one of the rules for the form, the length or the characters is violated."
+
+[[link]]
+type = "refines"
+target = "jyqswvxkwzssqsmm"
+
+[[link]]
+type = "refines"
+target = "sqhmrtjjszsnzjgs"
+
+[[link]]
+type = "refines"
+target = "sttgjpxpxrstmyzh"

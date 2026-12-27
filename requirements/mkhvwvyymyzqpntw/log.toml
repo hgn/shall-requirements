@@ -1,0 +1,28 @@
+[[entry]]
+id = "f18a03bf5a09b6de19fe3cf4f79039cbac2d95af1329ea4237c15016f33549af"
+prev = []
+version = "b2547c431c3cf4d7b9609df185249b25f617e6a66cd4571ccf3fd7fc82f0acf2"
+date = 2026-12-27T16:38:03Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen: terms, abbreviations and keywords should be defined in one place"
+
+[entry.set]
+status = "active"
+group = ["commands", "terms"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[[entry]]
+id = "822f189b7c61b251717b315a2751519a30f1e11dbe38e5bf2ad418c68ef08606"
+prev = [
+    "f18a03bf5a09b6de19fe3cf4f79039cbac2d95af1329ea4237c15016f33549af",
+]
+version = "b2547c431c3cf4d7b9609df185249b25f617e6a66cd4571ccf3fd7fc82f0acf2"
+date = 2026-12-27T16:38:04Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines nnrvskjzyqrkpzmr",
+]

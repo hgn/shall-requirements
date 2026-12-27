@@ -1,0 +1,16 @@
+id = "rjvkpwzpzzrrvvvy"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "llr", "safety"]
+rationale = ""
+
+[content]
+text = "shall init changes nothing in an existing Shall repository, and fails if --object-format contradicts its format."
+
+[[link]]
+type = "refines"
+target = "vvmtmygnmxvgpqnq"
+
+[[link]]
+type = "refines"
+target = "wgrmvywvpnkqzwgt"

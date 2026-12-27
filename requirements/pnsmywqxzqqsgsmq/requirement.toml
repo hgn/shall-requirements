@@ -1,0 +1,16 @@
+id = "pnsmywqxzqqsgsmq"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "If the file to attach is read from standard input, --name and --type are required."
+
+[[link]]
+type = "refines"
+target = "qmnrxykqtnvtnrkp"
+
+[[link]]
+type = "refines"
+target = "txnmskzhphhxspsp"

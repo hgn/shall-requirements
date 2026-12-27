@@ -1,0 +1,12 @@
+id = "typxyzqrqttvmjmp"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "json", "llr"]
+rationale = "It is a hint about this change, not a state of the repository, so shall check does not report it."
+
+[content]
+text = "Affected requirements are reported with the notice affected. A requirement whose content the same command changed is not named."
+
+[[link]]
+type = "refines"
+target = "grypkswppzyzwhzg"

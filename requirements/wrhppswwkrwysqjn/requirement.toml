@@ -1,0 +1,12 @@
+id = "wrhppswwkrwysqjn"
+status = "active"
+group = ["config"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "shall.toml contains the key spec-version, a string with the version of the standard the repository follows. The version described here is 0.1."
+
+[[link]]
+type = "refines"
+target = "qjmzhkvvkgjrqpxg"

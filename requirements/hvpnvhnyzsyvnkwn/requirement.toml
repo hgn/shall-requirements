@@ -1,0 +1,12 @@
+id = "hvpnvhnyzsyvnkwn"
+status = "active"
+group = ["integrity", "checks"]
+labels = ["check", "llr"]
+rationale = ""
+
+[content]
+text = "A finding is either an error, which makes the repository invalid, or a notice, which does not."
+
+[[link]]
+type = "refines"
+target = "pqnphtwxrwvpztny"

@@ -1,0 +1,16 @@
+id = "grjmxsxskwqmwmpj"
+status = "active"
+group = ["identity"]
+labels = ["cli", "llr"]
+rationale = "A collision is very unlikely, and within reach it can be ruled out completely."
+
+[content]
+text = "A command that creates a requirement chooses an ID that no requirement in the repository or in a partner that has been fetched has."
+
+[[link]]
+type = "refines"
+target = "vjmpvzymgwmypswv"
+
+[[link]]
+type = "refines"
+target = "zvwvyxxwhghqwpxq"

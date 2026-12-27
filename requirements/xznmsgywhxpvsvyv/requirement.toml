@@ -1,0 +1,8 @@
+id = "xznmsgywhxpvsvyv"
+status = "active"
+group = ["scope"]
+labels = ["hlr"]
+rationale = "A product is made of parts, and each part has its own requirements."
+
+[content]
+text = "A repository can refer to requirements of other repositories."

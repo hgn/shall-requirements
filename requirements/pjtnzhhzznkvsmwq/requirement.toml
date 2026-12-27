@@ -1,0 +1,8 @@
+id = "pjtnzhhzznkvsmwq"
+status = "active"
+group = ["interface"]
+labels = ["hlr"]
+rationale = "Agents are the main users."
+
+[content]
+text = "An AI agent can use every function of shall through an exact, machine-readable interface."

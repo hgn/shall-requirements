@@ -1,0 +1,43 @@
+[[entry]]
+id = "60671a8a4aec31ba0346d7dfa9c77e8702f3030fb40681d09f44e1bda360c1c8"
+prev = []
+version = "e357d9eae1dd415d846c9c589c81cb24094d03896a9c1dafbfdc66cf6c5e60c5"
+date = 2026-12-26T14:19:09Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Decision made while designing the standard"
+
+[entry.set]
+status = "draft"
+group = ["config"]
+labels = ["adr", "git"]
+rationale = "A repository can only be a submodule of a project with the same format, and hosting services support sha1 everywhere. The hashes of Shall itself are SHA-256 in any case."
+
+[[entry]]
+id = "7febfd811dae27e9ec5235f871113533ca67168ba6f88be787ecbbf1532604f6"
+prev = [
+    "60671a8a4aec31ba0346d7dfa9c77e8702f3030fb40681d09f44e1bda360c1c8",
+]
+version = "e357d9eae1dd415d846c9c589c81cb24094d03896a9c1dafbfdc66cf6c5e60c5"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "refines nzhhzhtxrvsghmgk",
+    "refines sprztgtpxhyjygkz",
+]
+
+[[entry]]
+id = "d6ce96e97036076fea6b98835bed9dede1e18498ce8db53bc72ff335d3f3bdaf"
+prev = [
+    "7febfd811dae27e9ec5235f871113533ca67168ba6f88be787ecbbf1532604f6",
+]
+version = "e357d9eae1dd415d846c9c589c81cb24094d03896a9c1dafbfdc66cf6c5e60c5"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"

@@ -1,0 +1,12 @@
+id = "wzzjhzntsqgqqwrp"
+status = "active"
+group = ["integrity", "checks"]
+labels = ["check", "llr"]
+rationale = ""
+
+[content]
+text = "Checks do not use a model and do not judge what a requirement says."
+
+[[link]]
+type = "refines"
+target = "hpqvnzwzjvqvxkst"

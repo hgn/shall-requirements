@@ -1,0 +1,12 @@
+id = "wnyhkrhypqrtjwwr"
+status = "active"
+group = ["terms"]
+labels = ["adr"]
+rationale = "Rejected: separate lists for keywords, because one system is enough."
+
+[content]
+text = "Terms, abbreviations and keywords such as must or should are all the same kind of entry, called a term. A term can consist of several words."
+
+[[link]]
+type = "refines"
+target = "nnrvskjzyqrkpzmr"

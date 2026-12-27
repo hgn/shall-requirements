@@ -1,0 +1,12 @@
+id = "nhgmjzkwzzvgtxhs"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "A command that sets the status of a requirement to rejected or retired names the same requirements as a change of its content."
+
+[[link]]
+type = "refines"
+target = "grypkswppzyzwhzg"

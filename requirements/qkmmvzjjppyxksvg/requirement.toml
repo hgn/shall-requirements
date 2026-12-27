@@ -1,0 +1,12 @@
+id = "qkmmvzjjppyxksvg"
+status = "active"
+group = ["commands", "plumbing"]
+labels = ["cli", "git", "llr"]
+rationale = ""
+
+[content]
+text = "shall plumbing branch lists the branches. shall plumbing branch <name> [--worktree <directory>] switches to a branch and creates it if necessary, optionally in its own worktree."
+
+[[link]]
+type = "refines"
+target = "wvtvvyvmszkzjsph"

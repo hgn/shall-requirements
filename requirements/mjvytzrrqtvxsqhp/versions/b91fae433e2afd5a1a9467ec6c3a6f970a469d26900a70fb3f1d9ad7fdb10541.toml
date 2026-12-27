@@ -1,0 +1,8 @@
+[content]
+text = "The JSON output of shall diff follows the attached schema."
+
+[[content.attachment]]
+name = "diff"
+type = "application/json"
+hash = "beb4e5f2828ba888a4065cf4774cfbd1f806d9f4748023e2c92dea08c18286ac"
+description = "JSON Schema (draft 2020-12). References to common.json mean the schema with the shared definitions."

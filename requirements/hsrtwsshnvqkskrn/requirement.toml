@@ -1,0 +1,12 @@
+id = "hsrtwsshnvqkskrn"
+status = "active"
+group = ["attachments"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "The type of an attachment is a media type according to RFC 6838, in lowercase and without parameters."
+
+[[link]]
+type = "refines"
+target = "zrtqhtntgtwtpkyn"

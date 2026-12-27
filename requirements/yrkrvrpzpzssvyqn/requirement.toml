@@ -1,0 +1,16 @@
+id = "yrkrvrpzpzssvyqn"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "llr", "safety"]
+rationale = "Requirements would otherwise end up next to code."
+
+[content]
+text = "shall init fails inside the working tree of a Git repository that has commits but no shall.toml."
+
+[[link]]
+type = "refines"
+target = "sprztgtpxhyjygkz"
+
+[[link]]
+type = "refines"
+target = "wgrmvywvpnkqzwgt"

@@ -1,0 +1,16 @@
+id = "qjmzhkvvkgjrqpxg"
+status = "active"
+group = ["config"]
+labels = ["adr", "format"]
+rationale = "Every tool finds everything without a configuration."
+
+[content]
+text = "shall fixes the names and places of all its files."
+
+[[link]]
+type = "refines"
+target = "nzhhzhtxrvsghmgk"
+
+[[link]]
+type = "refines"
+target = "qjvrmhjkxzxghkmg"

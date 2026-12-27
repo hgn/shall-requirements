@@ -1,0 +1,12 @@
+id = "wssrjrtjrpyykwmp"
+status = "active"
+group = ["log"]
+labels = ["check", "llr"]
+rationale = ""
+
+[content]
+text = "It is an error if a log entry removes a link that does not exist, or adds one that does."
+
+[[link]]
+type = "refines"
+target = "phxqwxgntpkqrtnz"

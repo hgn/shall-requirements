@@ -1,0 +1,16 @@
+id = "vtrtqvtyzqkkkppq"
+status = "active"
+group = ["identity"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "What counts in a TOML file are its values. Formatting, comments and the order of keys have no meaning."
+
+[[link]]
+type = "refines"
+target = "hpqvnzwzjvqvxkst"
+
+[[link]]
+type = "refines"
+target = "kknnxhswsqxzgqjz"

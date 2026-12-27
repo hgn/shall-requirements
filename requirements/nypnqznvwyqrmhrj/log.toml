@@ -1,0 +1,56 @@
+[[entry]]
+id = "1d6e4343cb6f0df2e61258ac7268e475f5c4ee9af00ab23cd1c960dab8c2271b"
+prev = []
+version = "870e8560f4366ac28aaf2384402e270ebf8960eda00203c63f123f3531bf21b5"
+date = 2026-12-26T19:12:24Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The two implementations differed: one ignored GIT_AUTHOR_DATE"
+
+[entry.set]
+status = "active"
+group = ["log"]
+labels = ["format", "git", "llr"]
+rationale = "shall then behaves like Git, and tests can use a fixed time."
+
+[[entry]]
+id = "845c9eec44b0c48fa7d4d205357526fe15e22f0fa060d1bc3b5a7ef25643b0b2"
+prev = [
+    "1d6e4343cb6f0df2e61258ac7268e475f5c4ee9af00ab23cd1c960dab8c2271b",
+]
+version = "870e8560f4366ac28aaf2384402e270ebf8960eda00203c63f123f3531bf21b5"
+date = 2026-12-26T19:12:24Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The rule makes this requirement concrete"
+link-add = [
+    "refines xspnyqysxrngrxpk",
+]
+
+[[entry]]
+id = "49d63f575dd48c7b6e8a78963df79457ebbf9d4975e987fe42a34d75589dada5"
+prev = [
+    "845c9eec44b0c48fa7d4d205357526fe15e22f0fa060d1bc3b5a7ef25643b0b2",
+]
+version = "870e8560f4366ac28aaf2384402e270ebf8960eda00203c63f123f3531bf21b5"
+date = 2026-12-26T19:12:24Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The rule makes this requirement concrete"
+link-add = [
+    "refines wrjhrqsswmwgwxxy",
+]
+
+[[entry]]
+id = "1bfe5632ef1dcd58ec8490a1e09a701df16e5c2200279c9cbd2cbf8ec2a5dd0e"
+prev = [
+    "49d63f575dd48c7b6e8a78963df79457ebbf9d4975e987fe42a34d75589dada5",
+]
+version = "870e8560f4366ac28aaf2384402e270ebf8960eda00203c63f123f3531bf21b5"
+date = 2026-12-26T19:12:24Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The rule makes this requirement concrete"
+link-add = [
+    "refines tngwztzsnxqtjhtp",
+]

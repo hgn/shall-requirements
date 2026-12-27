@@ -1,0 +1,77 @@
+[[entry]]
+id = "ffccd1f3910efd4d04c2d5091c5aa2fa2f4b81ab7d02d9d5bfe0edfe84f5f35d"
+prev = []
+version = "893234af3e79514b405e15ca15fd691d632e16dde4e5f33ac833ce6b9aecb91f"
+date = 2026-12-26T14:19:57Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the specification"
+
+[entry.set]
+status = "draft"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = ""
+
+[[entry]]
+id = "92481bdab0770a9128d3f5f5b130c7c6238cd01cbd47df53849089e6297c5fe0"
+prev = [
+    "ffccd1f3910efd4d04c2d5091c5aa2fa2f4b81ab7d02d9d5bfe0edfe84f5f35d",
+]
+version = "893234af3e79514b405e15ca15fd691d632e16dde4e5f33ac833ce6b9aecb91f"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "depends-on mghmqtgrypmwhqwt",
+    "refines hmmpnxmrgpwgqszm",
+    "refines kpqtwnhhqxsvyzkg",
+]
+
+[[entry]]
+id = "b8c3710c74a66a97287eb94e7fe28865fbaefbe716117f497638fc6fc021fc78"
+prev = [
+    "92481bdab0770a9128d3f5f5b130c7c6238cd01cbd47df53849089e6297c5fe0",
+]
+version = "2544be2e6e2ecb4e4a9779b0f47cccfdf0d12d9ce38b0122949089dbc27f1353"
+date = 2026-12-26T14:20:01Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Exact form to check an implementation against"
+
+[[entry]]
+id = "5afe79653766e0551f15b5977f20ae8f29467bc937bfcfc186238f7603bf0773"
+prev = [
+    "b8c3710c74a66a97287eb94e7fe28865fbaefbe716117f497638fc6fc021fc78",
+]
+version = "2544be2e6e2ecb4e4a9779b0f47cccfdf0d12d9ce38b0122949089dbc27f1353"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"
+
+[[entry]]
+id = "9ea4981141d841033d9e71b051eab26b39775eda9ae53d09c2cec5601be303ab"
+prev = [
+    "5afe79653766e0551f15b5977f20ae8f29467bc937bfcfc186238f7603bf0773",
+]
+version = "a82a57b732dc3eeac0c25d510c3f117522edcbf44d330ec4975f9253104898a0"
+date = 2026-12-27T16:04:52Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "compared-with says which kind of state it names"
+
+[[entry]]
+id = "5dc0b0a66d86ce6ef55999a325b9f0bbfc7e3ec50fe41b5a2610ac1db3a606fe"
+prev = [
+    "9ea4981141d841033d9e71b051eab26b39775eda9ae53d09c2cec5601be303ab",
+]
+version = "f14116e1571574e6b82c419d5dbffacce2aff50d871ef49b55a620d547a67e18"
+date = 2026-12-27T16:05:02Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The first attempt did not allow keys to be added later"

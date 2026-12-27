@@ -1,0 +1,12 @@
+id = "sgmjsmyytszzwvgq"
+status = "active"
+group = ["commands", "compare"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall outdated reports an anchor as changed if the requirement has a different current version."
+
+[[link]]
+type = "refines"
+target = "kpqtwnhhqxsvyzkg"

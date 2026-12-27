@@ -1,0 +1,43 @@
+[[entry]]
+id = "47944ddc0ee4004b61f27d0a87553daf7dc51ed098335d7db8694b873e6785c0"
+prev = []
+version = "77d9a06cf22203046b58ff9c7d4d3292bdf701fab8e5649f99e3218accd2deb2"
+date = 2026-12-26T14:19:08Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Decision made while designing the standard"
+
+[entry.set]
+status = "draft"
+group = ["fields"]
+labels = ["adr", "format"]
+rationale = "draft: being worked on, not binding yet. active: in force, this is what counts. rejected: considered and turned down, kept together with the reason. retired: was in force once, no longer is."
+
+[[entry]]
+id = "b4b1a6130eaaa3c17e530d42c8ce9f5d71e9bfc413bfd59a37d26ebb27fe799c"
+prev = [
+    "47944ddc0ee4004b61f27d0a87553daf7dc51ed098335d7db8694b873e6785c0",
+]
+version = "77d9a06cf22203046b58ff9c7d4d3292bdf701fab8e5649f99e3218accd2deb2"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "refines jzzhmhrtqkjrswwt",
+    "refines qjvrmhjkxzxghkmg",
+]
+
+[[entry]]
+id = "92d9103d8db14a07d21f9bc0c4217533f6faabe1506fce4eadb95745dd2e5c60"
+prev = [
+    "b4b1a6130eaaa3c17e530d42c8ce9f5d71e9bfc413bfd59a37d26ebb27fe799c",
+]
+version = "77d9a06cf22203046b58ff9c7d4d3292bdf701fab8e5649f99e3218accd2deb2"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"

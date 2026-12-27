@@ -1,0 +1,12 @@
+id = "jzwvnrqgtxwqkzzr"
+status = "active"
+group = ["terms"]
+labels = ["format", "llr"]
+rationale = "Whoever needs more room is about to write a requirement."
+
+[content]
+text = "A term has 1 to 128 characters, its abbreviation 1 to 32 and its description 1 to 512. Characters are Unicode code points after normalization."
+
+[[link]]
+type = "refines"
+target = "sttgjpxpxrstmyzh"

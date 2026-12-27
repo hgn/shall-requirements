@@ -1,0 +1,43 @@
+[[entry]]
+id = "ce89ad95bca38c94a2d18f54ab93af07e26bde1b527596e0b8bd725d4cd81f6a"
+prev = []
+version = "ec2c2dfdd78ec482ac5d8328c35577a6789902496533bf92f6ce00dd07b30e50"
+date = 2026-12-26T14:19:30Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the specification"
+
+[entry.set]
+status = "draft"
+group = ["commands", "write"]
+labels = ["cli", "llr"]
+rationale = "A binding attachment never becomes an illustration by accident."
+
+[[entry]]
+id = "c882cf7efa51d8ce74cb702b5ca387c7d033b24a2e5215aad6c74b37c486956f"
+prev = [
+    "ce89ad95bca38c94a2d18f54ab93af07e26bde1b527596e0b8bd725d4cd81f6a",
+]
+version = "ec2c2dfdd78ec482ac5d8328c35577a6789902496533bf92f6ce00dd07b30e50"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "refines hgnhjsjyhksrvxpw",
+    "refines qmnrxykqtnvtnrkp",
+]
+
+[[entry]]
+id = "51e3076c8ccf943d9195362b41fb2899843135f58b795ef22797052dc86f26d0"
+prev = [
+    "c882cf7efa51d8ce74cb702b5ca387c7d033b24a2e5215aad6c74b37c486956f",
+]
+version = "ec2c2dfdd78ec482ac5d8328c35577a6789902496533bf92f6ce00dd07b30e50"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"

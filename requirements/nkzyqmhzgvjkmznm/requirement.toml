@@ -1,0 +1,12 @@
+id = "nkzyqmhzgvjkmznm"
+status = "active"
+group = ["scope"]
+labels = ["format", "llr"]
+rationale = "Other requirements use this term."
+
+[content]
+text = "Shall files are shall.toml, shall.index, .gitattributes, and everything in the directories requirements, snapshots and terms."
+
+[[link]]
+type = "refines"
+target = "mvqxkrqhvryxkmwh"

@@ -1,0 +1,16 @@
+id = "nymmzmkrkxjjrtkg"
+status = "active"
+group = ["integrity", "checks"]
+labels = ["check", "llr"]
+rationale = ""
+
+[content]
+text = "The error link-duplicate is reported if a requirement has two links with the same type and target."
+
+[[link]]
+type = "refines"
+target = "hvpnvhnyzsyvnkwn"
+
+[[link]]
+type = "refines"
+target = "xwhkpsqhnjwwmhrk"

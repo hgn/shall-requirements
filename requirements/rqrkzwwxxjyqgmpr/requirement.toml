@@ -1,0 +1,16 @@
+id = "rqrkzwwxxjyqgmpr"
+status = "active"
+group = ["commands", "terms"]
+labels = ["cli", "llr"]
+rationale = "This is also the way to correct the spelling, for example the use of capital letters."
+
+[content]
+text = "shall term add with a removed term makes it active again, with the spelling, description and abbreviation given in the call. Its log goes on."
+
+[[link]]
+type = "refines"
+target = "mkhvwvyymyzqpntw"
+
+[[link]]
+type = "refines"
+target = "qnkqvszprxrqrzyr"

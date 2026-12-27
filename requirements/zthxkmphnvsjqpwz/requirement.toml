@@ -1,0 +1,16 @@
+id = "zthxkmphnvsjqpwz"
+status = "active"
+group = ["exchange", "sync"]
+labels = ["cli", "git", "llr"]
+rationale = ""
+
+[content]
+text = "shall sync also fetches the commits of partners that snapshots name."
+
+[[link]]
+type = "refines"
+target = "kvhhmtngxnrqhvgn"
+
+[[link]]
+type = "refines"
+target = "qrpwwmgnmqnvspww"

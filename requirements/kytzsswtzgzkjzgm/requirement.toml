@@ -1,0 +1,16 @@
+id = "kytzsswtzgzkjzgm"
+status = "active"
+group = ["config"]
+labels = ["llr", "safety"]
+rationale = ""
+
+[content]
+text = "A group or label cannot be removed while the current state of a requirement uses it. Old log entries do not count."
+
+[[link]]
+type = "refines"
+target = "vvmtmygnmxvgpqnq"
+
+[[link]]
+type = "refines"
+target = "wppgjkkgksnkqwwn"

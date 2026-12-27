@@ -1,0 +1,12 @@
+id = "jrqwxgtrrqvkvzws"
+status = "active"
+group = ["commands", "general"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall works from every directory inside the working tree of the repository."
+
+[[link]]
+type = "refines"
+target = "zqjntttkygpwjnhs"

@@ -1,0 +1,43 @@
+[[entry]]
+id = "c22953f896c6ee0d3c6607b5fb24ff5dc49054cf12dc1ce7b0524a702fe98eea"
+prev = []
+version = "f5667aeb7a1353d6193bfe755273c798d33bb672e149c20355dd961df2e6c886"
+date = 2026-12-26T14:19:08Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Decision made while designing the standard"
+
+[entry.set]
+status = "draft"
+group = ["log"]
+labels = ["adr", "format"]
+rationale = "The reasons stay readable if files are exported or the history is cut off. Git and the log then also check each other."
+
+[[entry]]
+id = "ed97e49e678884e2af30d8828c363ac2736fe197b4c11867cd5e0ce64b902e64"
+prev = [
+    "c22953f896c6ee0d3c6607b5fb24ff5dc49054cf12dc1ce7b0524a702fe98eea",
+]
+version = "f5667aeb7a1353d6193bfe755273c798d33bb672e149c20355dd961df2e6c886"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "refines jzzhmhrtqkjrswwt",
+    "refines pqnphtwxrwvpztny",
+]
+
+[[entry]]
+id = "e1fc0b68c6be6f5159a49d094391297544170b6443ee8435d432621fb768041a"
+prev = [
+    "ed97e49e678884e2af30d8828c363ac2736fe197b4c11867cd5e0ce64b902e64",
+]
+version = "f5667aeb7a1353d6193bfe755273c798d33bb672e149c20355dd961df2e6c886"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"

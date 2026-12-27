@@ -1,0 +1,12 @@
+id = "mpnsyzkthwpmtjwy"
+status = "active"
+group = ["fields"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "A custom field has a name that starts with x- and is declared in shall.toml as the table field.<name> with the keys type, default, content and optionally retired."
+
+[[link]]
+type = "refines"
+target = "wppgjkkgksnkqwwn"

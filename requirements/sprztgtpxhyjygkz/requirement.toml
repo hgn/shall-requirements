@@ -1,0 +1,12 @@
+id = "sprztgtpxhyjygkz"
+status = "active"
+group = ["scope"]
+labels = ["adr", "git"]
+rationale = "Requirements outlive the code and can apply to several products. Rejected: keeping them next to the code, because both would then share versions and access rights."
+
+[content]
+text = "Requirements live in a Git repository of their own."
+
+[[link]]
+type = "refines"
+target = "khqpkxzrqxwpvwkv"

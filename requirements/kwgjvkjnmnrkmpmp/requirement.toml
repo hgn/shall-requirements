@@ -1,0 +1,12 @@
+id = "kwgjvkjnmnrkmpmp"
+status = "active"
+group = ["exchange", "conflicts"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "To combine both sides, shall opens the editor that Git would use for a commit message with a temporary file outside of the repository. It contains every field in which the sides differ, with both values between the conflict markers of Git."
+
+[[link]]
+type = "refines"
+target = "pswqwyyhyyntthys"

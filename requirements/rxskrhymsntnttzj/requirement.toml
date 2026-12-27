@@ -1,0 +1,24 @@
+id = "rxskrhymsntnttzj"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "The actions add, remove and update of group, label, field and remote output the same data as the command without an action, in JSON together with commit."
+
+[[link]]
+type = "refines"
+target = "ggkwykhpzzyxxxmq"
+
+[[link]]
+type = "refines"
+target = "shrymqyknnzvrtsz"
+
+[[link]]
+type = "refines"
+target = "wtpyhgwghsqgshhq"
+
+[[link]]
+type = "refines"
+target = "wtystjpmywvkyqhk"

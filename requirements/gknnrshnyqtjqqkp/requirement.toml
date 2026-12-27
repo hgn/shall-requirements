@@ -1,0 +1,12 @@
+id = "gknnrshnyqtjqqkp"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "llr", "safety"]
+rationale = ""
+
+[content]
+text = "A write command that fails leaves the repository unchanged."
+
+[[link]]
+type = "refines"
+target = "pqnphtwxrwvpztny"

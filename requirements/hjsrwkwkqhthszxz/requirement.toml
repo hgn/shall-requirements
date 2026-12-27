@@ -1,0 +1,12 @@
+id = "hjsrwkwkqhthszxz"
+status = "active"
+group = ["commands", "plumbing"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall plumbing apply -m <message> reads operations from standard input, one per line: new, modify, link, unlink, attach or detach with their usual arguments, without -m."
+
+[[link]]
+type = "refines"
+target = "wvtvvyvmszkzjsph"

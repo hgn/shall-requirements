@@ -1,0 +1,12 @@
+id = "zmyxkzhpgrnnwjyg"
+status = "active"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = ""
+
+[content]
+text = "In the JSON output of shall recover, restored is the commit whose state was restored, taken-back lists the commits whose changes were taken back, and discarded lists the files whose uncommitted changes were thrown away."
+
+[[link]]
+type = "refines"
+target = "msswrtjgjgjqppgq"

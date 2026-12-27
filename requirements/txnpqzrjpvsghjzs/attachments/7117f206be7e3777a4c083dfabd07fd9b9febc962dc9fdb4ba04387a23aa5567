@@ -1,0 +1,13 @@
+spec-version = "0.1"
+groups = [["gui"], ["gui", "left"]]
+labels = ["adr", "hlr", "llr"]
+
+[field.x-team]
+type = "string"
+default = ""
+content = false
+
+[[remote]]
+name = "router"
+url = "https://git.example.org/router-req.git"
+commit = "a91f4c0d2b7e6358f1a09c4de27b8856031fbd9e"

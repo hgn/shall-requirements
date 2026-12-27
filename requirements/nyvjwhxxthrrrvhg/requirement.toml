@@ -1,0 +1,16 @@
+id = "nyvjwhxxthrrrvhg"
+status = "active"
+group = ["integrity", "history"]
+labels = ["check", "llr"]
+rationale = "If the current commit is not sound for another reason, that error is reported already. A second finding would only follow from it."
+
+[content]
+text = "The error history is reported if log entries, requirements, terms or snapshots are missing in the current commit that the nearest sound commits before it contain. It names them."
+
+[[link]]
+type = "refines"
+target = "hvpnvhnyzsyvnkwn"
+
+[[link]]
+type = "refines"
+target = "mtxmnwqpnpjjnsmv"

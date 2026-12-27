@@ -1,0 +1,44 @@
+[[entry]]
+id = "cf49f556ca3ebc11425687d0c4a1bfa0e7acdc713e14d9191cdb3ec95dbe6533"
+prev = []
+version = "01a5af44cd0928a57d155881064a50318eaa54dabfe56a3a6979c2d565ed6545"
+date = 2026-12-26T14:19:07Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Decision made while designing the standard"
+
+[entry.set]
+status = "draft"
+group = ["scope"]
+labels = ["adr", "git"]
+rationale = "History, distribution and hosting exist already. Rejected: a server or a database of our own."
+
+[[entry]]
+id = "467539a657f9e73469b02f00ba337bf14fb8877e7612b009e25f30399ba7df97"
+prev = [
+    "cf49f556ca3ebc11425687d0c4a1bfa0e7acdc713e14d9191cdb3ec95dbe6533",
+]
+version = "01a5af44cd0928a57d155881064a50318eaa54dabfe56a3a6979c2d565ed6545"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "refines jzzhmhrtqkjrswwt",
+    "refines vpwnvmvshshxtrmn",
+    "refines ynpqjvsmjkjsynzr",
+]
+
+[[entry]]
+id = "8a54702439d5f1fa72db9963c392c89be13e84675f526fa001ba736a61f7bf2e"
+prev = [
+    "467539a657f9e73469b02f00ba337bf14fb8877e7612b009e25f30399ba7df97",
+]
+version = "01a5af44cd0928a57d155881064a50318eaa54dabfe56a3a6979c2d565ed6545"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"

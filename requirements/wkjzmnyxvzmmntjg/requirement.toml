@@ -1,0 +1,12 @@
+id = "wkjzmnyxvzmmntjg"
+status = "active"
+group = ["identity"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "Changing a field outside of the content does not change the version."
+
+[[link]]
+type = "refines"
+target = "qmtwtzrjyrnwvpnp"

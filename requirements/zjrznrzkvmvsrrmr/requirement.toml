@@ -1,0 +1,16 @@
+id = "zjrznrzkvmvsrrmr"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "A group that still has declared subgroups cannot be removed."
+
+[[link]]
+type = "refines"
+target = "ggkwykhpzzyxxxmq"
+
+[[link]]
+type = "refines"
+target = "wnkhxztgnhrqrswt"

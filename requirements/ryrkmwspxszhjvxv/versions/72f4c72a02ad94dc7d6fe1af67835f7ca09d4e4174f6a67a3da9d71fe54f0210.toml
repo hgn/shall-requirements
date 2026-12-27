@@ -1,0 +1,8 @@
+[content]
+text = "The attached files show a log and the canonical JSON of its first entry. The hashes are real."
+
+[[content.attachment]]
+name = "log"
+type = "application/toml"
+hash = "079a70d82092c0fe5ea22138eb646e4cf87ab3ce5913e4d18273f3d30d37d6d7"
+description = "A log with three entries, the second one made by an agent."

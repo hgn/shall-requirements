@@ -1,0 +1,16 @@
+id = "pxprqxqjzywphnwy"
+status = "active"
+group = ["commands", "read"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "For an anchor with an old version, the attachments of the old content come first, then the current illustrations. If both have an attachment with the name, the one in the content is output."
+
+[[link]]
+type = "refines"
+target = "hqtkkkqrwyrpmhrj"
+
+[[link]]
+type = "refines"
+target = "tjhrngnvzjkyjmwv"

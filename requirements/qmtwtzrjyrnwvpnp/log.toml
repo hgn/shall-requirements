@@ -1,0 +1,56 @@
+[[entry]]
+id = "e74567a2ecec01fc519381acc4b26a88b9f195f8e2d26529b2638de8b11cc2ca"
+prev = []
+version = "1d5b8bd657190423bf7c29681a0456497321d1f498d1086e493aaa91dd1102b5"
+date = 2026-12-26T13:29:56Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Decision made while designing the standard"
+
+[entry.set]
+status = "draft"
+group = ["identity"]
+labels = ["adr"]
+rationale = "Neither needs a central authority, so copies can create both independently. Rejected: numbers in sequence, because they collide between copies."
+
+[[entry]]
+id = "4a45ba49810084f43c9f201942927ccbc4f762fb8b2e2a2ec58ed78d553c3e52"
+prev = [
+    "e74567a2ecec01fc519381acc4b26a88b9f195f8e2d26529b2638de8b11cc2ca",
+]
+version = "1d5b8bd657190423bf7c29681a0456497321d1f498d1086e493aaa91dd1102b5"
+date = 2026-12-26T13:29:56Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes the goal concrete"
+link-add = [
+    "refines vpwnvmvshshxtrmn",
+]
+
+[[entry]]
+id = "d86f0d4fda1339415ee63358c2a216e9f18969cbc1903decb6b1db88a4e48957"
+prev = [
+    "4a45ba49810084f43c9f201942927ccbc4f762fb8b2e2a2ec58ed78d553c3e52",
+]
+version = "1d5b8bd657190423bf7c29681a0456497321d1f498d1086e493aaa91dd1102b5"
+date = 2026-12-26T14:14:15Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26"
+
+[entry.set]
+status = "active"
+
+[[entry]]
+id = "555e3d75f0c44cdd957d4f0a13790ea0cef152bc3fc6aca7c91b2470ad6f1b3b"
+prev = [
+    "d86f0d4fda1339415ee63358c2a216e9f18969cbc1903decb6b1db88a4e48957",
+]
+version = "b3e046bebfc5b7e08abc0f10ee7e8c63e4b889eceee644724e0ab2895f5184da"
+date = 2026-12-27T17:16:18Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen: a UUID is needlessly long and complex"
+
+[entry.set]
+rationale = "Neither needs a central authority, so copies can create both independently. The ID says nothing about the requirement, because everything that could be said can change, but the ID never does. Rejected: numbers in sequence, because they collide between copies. Rejected: a UUID, because it is longer than necessary, and shortened it looks like a commit. Rejected: a check character, because a wrong ID is noticed anyway when it is looked up."

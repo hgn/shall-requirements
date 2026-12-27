@@ -1,0 +1,12 @@
+id = "pkvvppmzsqvvsrhg"
+status = "active"
+group = ["scope"]
+labels = ["adr"]
+rationale = "That depends on the product and its version and would become outdated silently. Rejected: a status field, a URL per requirement and a central URL pattern. Other tools point to requirements instead."
+
+[content]
+text = "Shall does not record whether a requirement is implemented or tested."
+
+[[link]]
+type = "refines"
+target = "khqpkxzrqxwpvwkv"

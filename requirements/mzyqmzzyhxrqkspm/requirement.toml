@@ -1,0 +1,12 @@
+id = "mzyqmzzyhxrqkspm"
+status = "active"
+group = ["commands", "filter"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "The evaluation rules of CEL apply to errors in a filter. In false && req.unknown the second part does not matter, so it is no error."
+
+[[link]]
+type = "refines"
+target = "ymxjrjsvvmjrjmrw"

@@ -1,0 +1,12 @@
+id = "qvvpzgptzkpjzyys"
+status = "active"
+group = ["log"]
+labels = ["check", "llr"]
+rationale = ""
+
+[content]
+text = "Exactly one entry of a log has an empty prev, no two entries have the same ID, and every entry stands after the entries that it names in prev."
+
+[[link]]
+type = "refines"
+target = "ysmzkmxjwnjhmxyr"

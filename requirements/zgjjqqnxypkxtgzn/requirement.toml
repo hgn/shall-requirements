@@ -1,0 +1,12 @@
+id = "zgjjqqnxypkxtgzn"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall snapshot new --name <name> [--description <text>] takes a snapshot of the current state and prints the name of its directory and its name."
+
+[[link]]
+type = "refines"
+target = "yhjvtvzvqgnpnxqm"

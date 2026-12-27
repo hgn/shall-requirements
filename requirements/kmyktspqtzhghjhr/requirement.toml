@@ -1,0 +1,16 @@
+id = "kmyktspqtzhghjhr"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "llr", "safety"]
+rationale = "Several agents can work in the same directory."
+
+[content]
+text = "Write commands on the same repository run one after another. A command waits until the one before it has finished."
+
+[[link]]
+type = "refines"
+target = "pjtnzhhzznkvsmwq"
+
+[[link]]
+type = "refines"
+target = "vvmtmygnmxvgpqnq"

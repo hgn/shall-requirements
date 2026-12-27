@@ -1,0 +1,2 @@
+[content]
+text = "A command fails if an option is given twice, is unknown, or does not belong to the command."

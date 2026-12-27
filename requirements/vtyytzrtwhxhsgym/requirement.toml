@@ -1,0 +1,12 @@
+id = "vtyytzrtwhxhsgym"
+status = "active"
+group = ["log"]
+labels = ["format", "llr"]
+rationale = "Otherwise replaying the log would keep the illustration."
+
+[content]
+text = "If the last illustration of a requirement is removed, set contains attachment as an empty list."
+
+[[link]]
+type = "refines"
+target = "ztztvwgpnkjjnmrg"

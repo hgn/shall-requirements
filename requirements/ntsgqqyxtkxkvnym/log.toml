@@ -1,0 +1,59 @@
+[[entry]]
+id = "5f3bbb3264322f055511b85b6fcb83325cb309623fbb45243072147c9c21de82"
+prev = []
+version = "9b60932efbd92f5d3d33b9d02b817903e89efe2e7098ee0f9738a11b5fdf19dc"
+date = 2026-12-26T14:36:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Contradiction between requirements found in a review"
+
+[entry.set]
+status = "draft"
+group = ["integrity", "recovery"]
+labels = ["llr", "safety"]
+rationale = "The states taken back stay in the Git history."
+
+[[entry]]
+id = "86a9ca3e2524e152b5be454d59d1a31a954fb805a422628b055748e9b694c628"
+prev = [
+    "5f3bbb3264322f055511b85b6fcb83325cb309623fbb45243072147c9c21de82",
+]
+version = "9b60932efbd92f5d3d33b9d02b817903e89efe2e7098ee0f9738a11b5fdf19dc"
+date = 2026-12-26T14:37:00Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with what it makes concrete"
+link-add = [
+    "refines gyrtgnqkpnrwhwmv",
+    "refines hyxwyywxpsvtpyrw",
+    "refines jknjqqqhpvhvvnyw",
+    "refines qwtngkxwrxqzngmx",
+    "refines sqkgmpqnvxvqwhtr",
+    "refines yttwxzttvytnsqsx",
+    "refines zthwyrmjgqnwzrkj",
+]
+
+[[entry]]
+id = "4fbaf4b3916d3451532a32c0720c215e28c5028c9e5dd800db10bcb64a26c027"
+prev = [
+    "86a9ca3e2524e152b5be454d59d1a31a954fb805a422628b055748e9b694c628",
+]
+version = "9b60932efbd92f5d3d33b9d02b817903e89efe2e7098ee0f9738a11b5fdf19dc"
+date = 2026-12-26T14:38:17Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen approved the additions from the comparison with the specification"
+
+[entry.set]
+status = "active"
+
+[[entry]]
+id = "e412a10441dc0ceafea88cf2f22679dbd6181854ece808b5f3316d20f4d33873"
+prev = [
+    "4fbaf4b3916d3451532a32c0720c215e28c5028c9e5dd800db10bcb64a26c027",
+]
+version = "011633fb0635010f17417ce289e2fa69df2cea724db43b7bc8879ecf3a341308"
+date = 2026-12-27T16:38:51Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The files of terms are restored as well"

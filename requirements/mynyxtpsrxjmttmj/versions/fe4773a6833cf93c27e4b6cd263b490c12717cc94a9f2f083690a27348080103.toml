@@ -1,0 +1,2 @@
+[content]
+text = "In the JSON output of shall diff of two states, from and to have either the key snapshot with the ID of a snapshot or the key commit with the ID of a commit. to is null for the current state. In changed, fields names everything outside of the content that differs, including links. In affected, links lists the links that lead to the cause."

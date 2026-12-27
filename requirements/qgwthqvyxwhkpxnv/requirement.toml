@@ -1,0 +1,12 @@
+id = "qgwthqvyxwhkpxnv"
+status = "active"
+group = ["terms"]
+labels = ["adr"]
+rationale = "A glossary is there to remove ambiguity. Rejected: a meaning per group, because the reader would have to find out first which one applies. Two meanings need two terms, for example radio channel and air channel."
+
+[content]
+text = "In a repository a term has exactly one meaning. Upper and lower case make no difference when terms or abbreviations are compared."
+
+[[link]]
+type = "refines"
+target = "nnrvskjzyqrkpzmr"

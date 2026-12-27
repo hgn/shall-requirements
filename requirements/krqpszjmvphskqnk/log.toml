@@ -1,0 +1,42 @@
+[[entry]]
+id = "4a1069a801f93988508e614ed907bdc21b38af93678db503ee9bad74e371b14d"
+prev = []
+version = "4915204bce830231b786b6aacfc2d49a8dd399fd3fedab0200770bea71b326f9"
+date = 2026-12-26T17:50:54Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen: there must not be a second source, or the requirements drift apart"
+
+[entry.set]
+status = "active"
+group = ["scope"]
+labels = ["adr"]
+rationale = "Two sources drift apart, and then nobody knows which one is right. Rejected: a specification next to the requirements, even if it only repeats them. Documents may still explain, but they do not decide."
+
+[[entry]]
+id = "692d4de1b8791569933b0adc77286a8a09aad29a28a91a507c2071a5e8ea65b3"
+prev = [
+    "4a1069a801f93988508e614ed907bdc21b38af93678db503ee9bad74e371b14d",
+]
+version = "4915204bce830231b786b6aacfc2d49a8dd399fd3fedab0200770bea71b326f9"
+date = 2026-12-26T17:50:54Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "One source is what makes this goal possible"
+link-add = [
+    "refines khqpkxzrqxwpvwkv",
+]
+
+[[entry]]
+id = "615deed464ab96a7aea57ed97491bfc2c40cf687bf8174c1b1534bd36a9f9329"
+prev = [
+    "692d4de1b8791569933b0adc77286a8a09aad29a28a91a507c2071a5e8ea65b3",
+]
+version = "4915204bce830231b786b6aacfc2d49a8dd399fd3fedab0200770bea71b326f9"
+date = 2026-12-26T17:50:55Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "One source is what makes this goal possible"
+link-add = [
+    "refines sqzqzhznpgjzrrnk",
+]

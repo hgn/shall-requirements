@@ -1,0 +1,12 @@
+id = "jknjqqqhpvhvvnyw"
+status = "active"
+group = ["integrity", "recovery"]
+labels = ["cli", "llr", "safety"]
+rationale = ""
+
+[content]
+text = "shall recover looks for the newest commit without errors, following first parents, and restores all Shall files from it in a new commit."
+
+[[link]]
+type = "refines"
+target = "twwszyyjxrjrqtjr"

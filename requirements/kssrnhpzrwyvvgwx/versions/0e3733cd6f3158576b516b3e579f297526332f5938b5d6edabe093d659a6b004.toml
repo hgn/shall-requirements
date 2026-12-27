@@ -1,0 +1,2 @@
+[content]
+text = "shall init adds the terms in the attached file, a JSON object with the term as key and its description as value. They have no abbreviation. The message in their logs is: Default term. Everything is part of the one commit of shall init."

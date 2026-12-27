@@ -1,0 +1,12 @@
+id = "kyqvrsgwgxhqxwqw"
+status = "active"
+group = ["commands", "filter"]
+labels = ["adr", "cli"]
+rationale = "It has a specification of its own and several implementations. Rejected: an own language, and leaving it to other tools, although the library almost triples the size of the program."
+
+[content]
+text = "Requirements are queried with the Common Expression Language (CEL)."
+
+[[link]]
+type = "refines"
+target = "pjtnzhhzznkvsmwq"

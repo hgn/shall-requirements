@@ -1,0 +1,20 @@
+id = "yjvwjkypxzzrnzpq"
+status = "active"
+group = ["commands", "read"]
+labels = ["check", "cli", "llr"]
+rationale = "A missing entry otherwise looks as if it had never existed."
+
+[content]
+text = "If shall list or shall term cannot output an entry, or only a part of it, because one of its files is damaged, the command reports the error and still succeeds. The same applies to errors of the terms that shall term outputs."
+
+[[link]]
+type = "refines"
+target = "gyyyhjxkrzwnjsjp"
+
+[[link]]
+type = "refines"
+target = "nhrzstmngzwqnvyq"
+
+[[link]]
+type = "refines"
+target = "wyspqxmrqqkkntqx"

@@ -1,0 +1,28 @@
+[[entry]]
+id = "e6cc8f17e9309e0f2d625e64b7d2692fd7717e623418c6389e3d60bdff768573"
+prev = []
+version = "049121d4c6b04b2f1b60c1b4ee9b8115c28d1749ff1e4685483e8fe85814ed56"
+date = 2026-12-27T16:37:54Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen: one system for everything"
+
+[entry.set]
+status = "active"
+group = ["terms"]
+labels = ["adr"]
+rationale = "Rejected: separate lists for keywords, because one system is enough."
+
+[[entry]]
+id = "1811fecdecac62a57cf46a265d8eacdb5342423319cfd5d9ce2772a030f9633b"
+prev = [
+    "e6cc8f17e9309e0f2d625e64b7d2692fd7717e623418c6389e3d60bdff768573",
+]
+version = "049121d4c6b04b2f1b60c1b4ee9b8115c28d1749ff1e4685483e8fe85814ed56"
+date = 2026-12-27T16:37:54Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines nnrvskjzyqrkpzmr",
+]

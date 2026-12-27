@@ -1,0 +1,2 @@
+[content]
+text = "Write commands are all commands that can change Shall files: init, new, modify, link, unlink, attach, detach, recover, sync, the actions add, remove, update and new of group, label, field, remote and snapshot, and apply, branch, merge and push of plumbing."

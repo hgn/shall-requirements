@@ -1,0 +1,16 @@
+id = "rhvwrwhmxkqymhjg"
+status = "active"
+group = ["config"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "The key groups in shall.toml is a list of all declared groups, each one written as a list of names from the outermost group to the group itself."
+
+[[link]]
+type = "refines"
+target = "ppqzzxwtgknjmxjw"
+
+[[link]]
+type = "refines"
+target = "wppgjkkgksnkqwwn"

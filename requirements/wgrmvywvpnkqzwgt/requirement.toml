@@ -1,0 +1,16 @@
+id = "wgrmvywvpnkqzwgt"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall init [<directory>] [--object-format sha1|sha256] creates a repository with an empty configuration, by default in the current directory."
+
+[[link]]
+type = "refines"
+target = "vwjsxvnnmsmkgkqz"
+
+[[link]]
+type = "refines"
+target = "zqjntttkygpwjnhs"

@@ -1,0 +1,16 @@
+id = "pzwhgkwsxvmrynnr"
+status = "active"
+group = ["exchange", "merge"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "When the logs of a term are merged, the entries that both logs have in common at the beginning come first, then the remaining ones of the current branch, then those of the other side that are not there yet. No entry is taken over twice. If the last entry does not agree with the state afterwards, the last entry of the current branch is moved to the end. The decision of a conflict is one further entry at the end."
+
+[[link]]
+type = "refines"
+target = "kvtmjwnwtvjwknxq"
+
+[[link]]
+type = "refines"
+target = "tygqhgxqnmzhsjjv"

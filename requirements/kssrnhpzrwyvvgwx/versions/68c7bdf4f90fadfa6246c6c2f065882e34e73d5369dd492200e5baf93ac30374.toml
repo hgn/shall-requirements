@@ -1,0 +1,8 @@
+[content]
+text = "shall init adds the terms in the attached file, a JSON object with the term as key and its description as value. They have no abbreviation. The message in their logs is: Default term. Everything is part of the one commit of shall init."
+
+[[content.attachment]]
+name = "default-terms"
+type = "application/json"
+hash = "07a4343ddcc8a5ddc7934d1eb91867f7e0911b13e45a02f00138354b29eca112"
+description = "The default terms with their descriptions."

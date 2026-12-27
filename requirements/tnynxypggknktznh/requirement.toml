@@ -1,0 +1,16 @@
+id = "tnynxypggknktznh"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "llr", "safety"]
+rationale = ""
+
+[content]
+text = "A write command fails if a Shall file has uncommitted changes, including new files."
+
+[[link]]
+type = "refines"
+target = "hrqntysgmvpqmjwt"
+
+[[link]]
+type = "refines"
+target = "vvmtmygnmxvgpqnq"

@@ -1,0 +1,12 @@
+id = "sjhzhjyxtqsvsspk"
+status = "active"
+group = ["integrity", "checks"]
+labels = ["check", "json", "llr"]
+rationale = ""
+
+[content]
+text = "A finding names the requirements it concerns. For a link this is the one it starts from, for a cycle and for diverging partners all that are involved."
+
+[[link]]
+type = "refines"
+target = "hvpnvhnyzsyvnkwn"

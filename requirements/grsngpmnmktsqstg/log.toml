@@ -1,0 +1,43 @@
+[[entry]]
+id = "1c360b1985a5016f95ae340a5b7b2de954a1224d1c4e6bfdec4822da8324efb9"
+prev = []
+version = "b7c85abb3dfb676f588f8a444fc70f1c966599851dddc5b157ccaa9af0bcd011"
+date = 2026-12-26T14:19:09Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the specification"
+
+[entry.set]
+status = "draft"
+group = ["config"]
+labels = ["format", "llr", "safety"]
+rationale = "An old program could destroy what it does not understand."
+
+[[entry]]
+id = "d3e5b9cb5d95c79bea0db98773d74638eb5f324adeb98b4df2eec31423a8d7b8"
+prev = [
+    "1c360b1985a5016f95ae340a5b7b2de954a1224d1c4e6bfdec4822da8324efb9",
+]
+version = "b7c85abb3dfb676f588f8a444fc70f1c966599851dddc5b157ccaa9af0bcd011"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "depends-on wrhppswwkrwysqjn",
+    "refines vvmtmygnmxvgpqnq",
+]
+
+[[entry]]
+id = "f57e4165681a444eec03f26ccb01c625c0f7cc4af83dc6b34402452c2fb83532"
+prev = [
+    "d3e5b9cb5d95c79bea0db98773d74638eb5f324adeb98b4df2eec31423a8d7b8",
+]
+version = "b7c85abb3dfb676f588f8a444fc70f1c966599851dddc5b157ccaa9af0bcd011"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"

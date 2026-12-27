@@ -1,0 +1,16 @@
+id = "ggkwykhpzzyxxxmq"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall group add <group> declares a group and all its parents, shall group remove <group> removes the declaration. Without an action, all groups are listed."
+
+[[link]]
+type = "refines"
+target = "rhvwrwhmxkqymhjg"
+
+[[link]]
+type = "refines"
+target = "wnkhxztgnhrqrswt"

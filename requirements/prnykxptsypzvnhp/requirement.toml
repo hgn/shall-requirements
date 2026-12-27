@@ -1,0 +1,20 @@
+id = "prnykxptsypzvnhp"
+status = "active"
+group = ["commands", "terms"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "If shall term add or shall term modify would use a name that already is the term or abbreviation of another active term, it fails and names this term."
+
+[[link]]
+type = "refines"
+target = "mkhvwvyymyzqpntw"
+
+[[link]]
+type = "refines"
+target = "nkzzkxmmzywnmzyt"
+
+[[link]]
+type = "refines"
+target = "rnjhyggkrkhkswnj"

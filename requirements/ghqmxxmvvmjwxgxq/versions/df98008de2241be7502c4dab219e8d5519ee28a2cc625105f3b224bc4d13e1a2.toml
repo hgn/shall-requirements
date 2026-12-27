@@ -1,0 +1,2 @@
+[content]
+text = "A commit is sound if it has no errors except remote-missing, and if it contains all log entries of every requirement and all snapshots that the nearest sound commits before it contain, on each line of parents."

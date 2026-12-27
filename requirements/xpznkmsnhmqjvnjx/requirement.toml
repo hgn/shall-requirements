@@ -1,0 +1,16 @@
+id = "xpznkmsnhmqjvnjx"
+status = "active"
+group = ["terms"]
+labels = ["adr"]
+rationale = "If a definition were binding, changing it would silently change every requirement that uses the word, although its version stays the same. Rejected: binding definitions with versions, snapshots and affected requirements."
+
+[content]
+text = "The description of a term explains what is meant and never states what has to hold. Limits and rules belong in a requirement."
+
+[[link]]
+type = "refines"
+target = "krqpszjmvphskqnk"
+
+[[link]]
+type = "refines"
+target = "nnrvskjzyqrkpzmr"

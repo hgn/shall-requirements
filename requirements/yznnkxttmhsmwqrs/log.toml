@@ -1,0 +1,43 @@
+[[entry]]
+id = "57c3e215c7cbc9476eea4a107e7b2a61411db5026d016f0a11e741beb59fa830"
+prev = []
+version = "f19ae409a7660fd145595669f3de8a558476e7ef2c0113566b6fd93254e070b4"
+date = 2026-12-26T14:19:24Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the specification"
+
+[entry.set]
+status = "draft"
+group = ["integrity", "recovery"]
+labels = ["cli", "llr", "safety"]
+rationale = "An old program must not take back the work of a newer one."
+
+[[entry]]
+id = "306400fce1a7058482a69b407fdb3407b6624855fcb1005386d7c72960aabad4"
+prev = [
+    "57c3e215c7cbc9476eea4a107e7b2a61411db5026d016f0a11e741beb59fa830",
+]
+version = "f19ae409a7660fd145595669f3de8a558476e7ef2c0113566b6fd93254e070b4"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "refines grsngpmnmktsqstg",
+    "refines jknjqqqhpvhvvnyw",
+]
+
+[[entry]]
+id = "6d3968a006f1abe262a7fe2fb1e0863bcc7e5d6f1240189f0466668ea3eafe99"
+prev = [
+    "306400fce1a7058482a69b407fdb3407b6624855fcb1005386d7c72960aabad4",
+]
+version = "f19ae409a7660fd145595669f3de8a558476e7ef2c0113566b6fd93254e070b4"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"

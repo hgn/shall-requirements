@@ -1,0 +1,16 @@
+id = "ptjrhvztzjxtrynx"
+status = "active"
+group = ["exchange", "sync"]
+labels = ["cli", "git", "llr"]
+rationale = ""
+
+[content]
+text = "The message of a merge commit starts with the value of -m. Without it, it starts with the messages of the decisions, or with sync if there were none."
+
+[[link]]
+type = "refines"
+target = "kskwvwrstxnztsqs"
+
+[[link]]
+type = "refines"
+target = "kvhhmtngxnrqhvgn"

@@ -1,0 +1,56 @@
+[[entry]]
+id = "b18693d1c618238734b8d90398394e633ab1360948779c52aa57c8db018c2741"
+prev = []
+version = "de3141aba02857035e9c0343c88ddb24a5907a8eac2744d52b7b180fd2607164"
+date = 2026-12-27T16:04:47Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen: IDs of requirements, states and Git commits are easily confused, the option should say what is meant"
+
+[entry.set]
+status = "active"
+group = ["commands", "general"]
+labels = ["adr", "cli"]
+rationale = "Shortened, a requirement, a snapshot and a commit all look like 4531e865. Rejected: one argument or option for several kinds with an order in which they are tried, because a name could suddenly mean something else. Commands that accept only one kind need no option, for example shall remote update <name> <commit> and shall plumbing merge <branch>."
+
+[[entry]]
+id = "f7f88ad540cfdcf24460750b16700fde94655a6fcacfdf3790db9983d8231760"
+prev = [
+    "b18693d1c618238734b8d90398394e633ab1360948779c52aa57c8db018c2741",
+]
+version = "de3141aba02857035e9c0343c88ddb24a5907a8eac2744d52b7b180fd2607164"
+date = 2026-12-27T16:04:47Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines pjtnzhhzznkvsmwq",
+]
+
+[[entry]]
+id = "7ba950954741ebbcdcaeb306b0d81e277cb24b9fc3b6bffc34c0e00f3af98c64"
+prev = [
+    "f7f88ad540cfdcf24460750b16700fde94655a6fcacfdf3790db9983d8231760",
+]
+version = "de3141aba02857035e9c0343c88ddb24a5907a8eac2744d52b7b180fd2607164"
+date = 2026-12-27T16:04:47Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines hpqvnzwzjvqvxkst",
+]
+
+[[entry]]
+id = "c49e35ee6d65c02471a39494c12a764f23a9e502de3c4fe1a941038bd7eac2ba"
+prev = [
+    "7ba950954741ebbcdcaeb306b0d81e277cb24b9fc3b6bffc34c0e00f3af98c64",
+]
+version = "de3141aba02857035e9c0343c88ddb24a5907a8eac2744d52b7b180fd2607164"
+date = 2026-12-27T17:16:20Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "IDs of requirements cannot be confused with hashes any more"
+
+[entry.set]
+rationale = "A shortened snapshot and a shortened commit both look like 4531e865, and a branch can have any name. Rejected: one argument or option for several kinds with an order in which they are tried, because a name could suddenly mean something else. Commands that accept only one kind need no option, for example shall remote update <name> <commit> and shall plumbing merge <branch>."

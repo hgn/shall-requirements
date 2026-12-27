@@ -1,0 +1,2 @@
+[content]
+text = "In the JSON output of shall outdated, compared-with is the commit or the ID of the snapshot, current is the number of anchors that are current, and outdated contains one entry for each of the others. In an entry, results lists what applies, and current is the current anchor."

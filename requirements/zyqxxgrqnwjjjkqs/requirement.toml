@@ -1,0 +1,12 @@
+id = "zyqxxgrqnwjjjkqs"
+status = "active"
+group = ["partners"]
+labels = ["llr"]
+rationale = ""
+
+[content]
+text = "Partners of partners are included, each one at the commit that its own repository records."
+
+[[link]]
+type = "refines"
+target = "nzwwxskzvzzqvwjz"

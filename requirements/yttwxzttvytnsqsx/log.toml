@@ -1,0 +1,42 @@
+[[entry]]
+id = "df1a4a664e00bf9ca6a8aac3ab3807bb6b942bbf0a03d4f579e48720a17385dd"
+prev = []
+version = "17efe57249ab72b42c0307cce5f5b5c369ad7d9ac89f01966181484d28b93d3c"
+date = 2026-12-26T14:19:08Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Decision made while designing the standard"
+
+[entry.set]
+status = "draft"
+group = ["snapshots"]
+labels = ["adr", "safety"]
+rationale = "It is small and has to stay valid as long as the product it belongs to."
+
+[[entry]]
+id = "0c910e1ceeeef45aff52ac300460a310443bf2b69e8e28a56209605c8e7a506b"
+prev = [
+    "df1a4a664e00bf9ca6a8aac3ab3807bb6b942bbf0a03d4f579e48720a17385dd",
+]
+version = "17efe57249ab72b42c0307cce5f5b5c369ad7d9ac89f01966181484d28b93d3c"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "refines qyqjmrjkkgpkzjzn",
+]
+
+[[entry]]
+id = "89ba48a25879e8430d8c6766fe23819988b36aa3260ffba499a14198423ef668"
+prev = [
+    "0c910e1ceeeef45aff52ac300460a310443bf2b69e8e28a56209605c8e7a506b",
+]
+version = "17efe57249ab72b42c0307cce5f5b5c369ad7d9ac89f01966181484d28b93d3c"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"

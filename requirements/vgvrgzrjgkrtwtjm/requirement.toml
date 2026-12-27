@@ -1,0 +1,16 @@
+id = "vgvrgzrjgkrtwtjm"
+status = "active"
+group = ["attachments"]
+labels = ["adr", "format"]
+rationale = "A picture of a user interface can be the requirement itself or only explain it. The reader has to know which one it is."
+
+[content]
+text = "An attachment is either binding, then it is part of the content, or an illustration, then it is not."
+
+[[link]]
+type = "refines"
+target = "qjvrmhjkxzxghkmg"
+
+[[link]]
+type = "refines"
+target = "sqzqzhznpgjzrrnk"

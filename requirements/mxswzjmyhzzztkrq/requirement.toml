@@ -1,0 +1,12 @@
+id = "mxswzjmyhzzztkrq"
+status = "active"
+group = ["log"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "Every log entry contains the time, the author, the reason and, if one was involved, the agent."
+
+[[link]]
+type = "refines"
+target = "jzzhmhrtqkjrswwt"

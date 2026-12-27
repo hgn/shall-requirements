@@ -1,0 +1,56 @@
+[[entry]]
+id = "f674612b64f4160aab8693f09350cac610f20f2098e5e91f89612a827cbe4fc4"
+prev = []
+version = "22e18ada8a4373a7c6255ccfd303721b64f5233b08f1daf4084d90e15efdfc20"
+date = 2026-12-26T14:19:25Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the specification"
+
+[entry.set]
+status = "draft"
+group = ["integrity", "recovery"]
+labels = ["git", "llr", "safety"]
+rationale = "Git can bypass hooks. They only help against mistakes."
+
+[[entry]]
+id = "5bd1611f6d75b781ffa01aa018be9daf8303741a5788c31605133e081ae73af4"
+prev = [
+    "f674612b64f4160aab8693f09350cac610f20f2098e5e91f89612a827cbe4fc4",
+]
+version = "22e18ada8a4373a7c6255ccfd303721b64f5233b08f1daf4084d90e15efdfc20"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "refines hrqntysgmvpqmjwt",
+]
+
+[[entry]]
+id = "c78038760f3e81273035ba5e0ac6a53c55f14c3d716c9e7c32bf77da657a7b68"
+prev = [
+    "5bd1611f6d75b781ffa01aa018be9daf8303741a5788c31605133e081ae73af4",
+]
+version = "22e18ada8a4373a7c6255ccfd303721b64f5233b08f1daf4084d90e15efdfc20"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"
+
+[[entry]]
+id = "11b2bdbbd54e1cc5f416ad52b94daca20a353fda89229297518340aee8c0d781"
+prev = [
+    "c78038760f3e81273035ba5e0ac6a53c55f14c3d716c9e7c32bf77da657a7b68",
+]
+version = "642717f8f2f3fec2ed89a51f06620ca046e9412fdb515332e578f77ebfc4b22f"
+date = 2026-12-26T17:48:03Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen: hooks belong only into the dedicated repository, not into a submodule"
+
+[entry.set]
+rationale = "Git can bypass hooks. They only help against mistakes. As a submodule, the requirements are only read, and they are changed in their own repository."

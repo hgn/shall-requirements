@@ -1,0 +1,56 @@
+[[entry]]
+id = "8f889bb1447dc1aa42ed6ae4e8b3eb9b7269664253fe77a01679feb513b7a0fb"
+prev = []
+version = "33bbdb2cc7efed0e8a9a075924e47319998737c6bd97eb5079a4dd25796cd115"
+date = 2026-12-26T13:29:56Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Decision made while designing the standard"
+
+[entry.set]
+status = "draft"
+group = ["scope"]
+labels = ["adr"]
+rationale = "Requirements outlive the code and can apply to several products. Rejected: keeping them next to the code, because both would then share versions and access rights."
+
+[[entry]]
+id = "af6c5a2c7c88068e7724b465632d8ad6edce887360cc495584b0a79d21cf2278"
+prev = [
+    "8f889bb1447dc1aa42ed6ae4e8b3eb9b7269664253fe77a01679feb513b7a0fb",
+]
+version = "33bbdb2cc7efed0e8a9a075924e47319998737c6bd97eb5079a4dd25796cd115"
+date = 2026-12-26T13:29:56Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes the goal concrete"
+link-add = [
+    "refines khqpkxzrqxwpvwkv",
+]
+
+[[entry]]
+id = "6519cfca3792b16dfe9bb58bcd69b0ec3754369534e04fea05a1243b445bf844"
+prev = [
+    "af6c5a2c7c88068e7724b465632d8ad6edce887360cc495584b0a79d21cf2278",
+]
+version = "33bbdb2cc7efed0e8a9a075924e47319998737c6bd97eb5079a4dd25796cd115"
+date = 2026-12-26T14:14:18Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26"
+
+[entry.set]
+status = "active"
+
+[[entry]]
+id = "d92d5fb2d1275a3da81b56b970113b7443d7bb407c402d7084f4e13fe2b9cba2"
+prev = [
+    "6519cfca3792b16dfe9bb58bcd69b0ec3754369534e04fea05a1243b445bf844",
+]
+version = "33bbdb2cc7efed0e8a9a075924e47319998737c6bd97eb5079a4dd25796cd115"
+date = 2026-12-26T14:20:05Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Sort the requirement into the extended groups and labels"
+
+[entry.set]
+labels = ["adr", "git"]

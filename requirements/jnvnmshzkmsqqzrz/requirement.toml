@@ -1,0 +1,12 @@
+id = "jnvnmshzkmsqqzrz"
+status = "active"
+group = ["commands", "general"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "--name value and --name=value mean the same, and options and arguments can be given in any order."
+
+[[link]]
+type = "refines"
+target = "zqjntttkygpwjnhs"

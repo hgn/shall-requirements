@@ -1,0 +1,12 @@
+id = "nywgyzwhmzrpszrs"
+status = "active"
+group = ["commands", "prime"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall prime ends with the groups, labels and custom fields of the repository, the number of requirements by status, the number of snapshots, and the number of active terms, the own ones and those of partners separately. The number of own terms is also given if it is zero."
+
+[[link]]
+type = "refines"
+target = "xyjwpwgmshkvmgrt"

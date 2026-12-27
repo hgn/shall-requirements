@@ -1,0 +1,18 @@
+id = "sqttjzkkntphqvvq"
+status = "active"
+group = ["identity"]
+labels = ["format", "llr"]
+rationale = "Identical content has the identical version, and restoring old content restores its version."
+
+[content]
+text = "The version of a requirement is the hash of its table content, with exactly the keys that are present."
+
+[[content.attachment]]
+name = "version-examples"
+type = "application/json"
+hash = "3551a52e2663c0e988c47369eec6afa3e49d4955fda73b30836851514130f1b3"
+description = "Examples: the table content as TOML, its canonical JSON, and the version that results from it."
+
+[[link]]
+type = "refines"
+target = "qmtwtzrjyrnwvpnp"

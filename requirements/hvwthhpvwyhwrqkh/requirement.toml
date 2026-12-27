@@ -1,0 +1,16 @@
+id = "hvwthhpvwyhwrqkh"
+status = "active"
+group = ["commands", "compare"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall diff of two states reports a requirement as affected if its content is the same in both states, it is draft or active in the second one, and it refines or depends on a requirement whose content differs or that became rejected or retired."
+
+[[link]]
+type = "refines"
+target = "grypkswppzyzwhzg"
+
+[[link]]
+type = "refines"
+target = "mysvssjtspntjzsh"

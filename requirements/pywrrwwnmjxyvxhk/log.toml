@@ -1,0 +1,94 @@
+[[entry]]
+id = "13bac37d2bcf02b57734a824778fee7487ca83b7fa9c7ca7a0dd6fb5b33534b1"
+prev = []
+version = "f41ab2a0eb6d0ef75d0491b5183dce6541dbcce8a8cc4aff145475fc07f36091"
+date = 2026-12-26T14:10:28Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the specification, sections 1 to 3"
+
+[entry.set]
+status = "draft"
+group = ["identity"]
+labels = ["llr"]
+rationale = "The log is kept in a file of its own, so that this file stays short."
+
+[[entry]]
+id = "2dd6f8c23714dbb1a101bf6adf8e9c546894b764be813b3f30dfbf1ac0a6af57"
+prev = [
+    "13bac37d2bcf02b57734a824778fee7487ca83b7fa9c7ca7a0dd6fb5b33534b1",
+]
+version = "f41ab2a0eb6d0ef75d0491b5183dce6541dbcce8a8cc4aff145475fc07f36091"
+date = 2026-12-26T14:10:28Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes it concrete"
+link-add = [
+    "refines kknnxhswsqxzgqjz",
+]
+
+[[entry]]
+id = "8f4dcf4987f8a30e5851752ef2b30d254901bf6b726846c0fb7c086d826fe642"
+prev = [
+    "2dd6f8c23714dbb1a101bf6adf8e9c546894b764be813b3f30dfbf1ac0a6af57",
+]
+version = "f41ab2a0eb6d0ef75d0491b5183dce6541dbcce8a8cc4aff145475fc07f36091"
+date = 2026-12-26T14:14:15Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26"
+
+[entry.set]
+status = "active"
+
+[[entry]]
+id = "f3b7e1efe3ac3c56110ed1f7ad913a38e3824fe0ebcee8a809a86f5c33c94c44"
+prev = [
+    "8f4dcf4987f8a30e5851752ef2b30d254901bf6b726846c0fb7c086d826fe642",
+]
+version = "f41ab2a0eb6d0ef75d0491b5183dce6541dbcce8a8cc4aff145475fc07f36091"
+date = 2026-12-26T14:20:05Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Exact form to check an implementation against"
+
+[entry.set]
+
+[[entry.set.attachment]]
+name = "requirement"
+type = "application/toml"
+hash = "1c104956999972647a9a46e4e29af775da67f6336f3c66e5e07a05ddb2dc4f62"
+description = "An example of a complete file."
+
+[[entry]]
+id = "6aa43c16dcc03efcff2b04bd7b64b8d0a79a6a8aa00d35f024e2349ffc5bbbd7"
+prev = [
+    "f3b7e1efe3ac3c56110ed1f7ad913a38e3824fe0ebcee8a809a86f5c33c94c44",
+]
+version = "f41ab2a0eb6d0ef75d0491b5183dce6541dbcce8a8cc4aff145475fc07f36091"
+date = 2026-12-26T14:20:05Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Sort the requirement into the extended groups and labels"
+
+[entry.set]
+labels = ["format", "llr"]
+
+[[entry]]
+id = "c4ff1ff7ef2138b1e50fba5feb1a22fa42d41012c8f3b797e98f8bc88c0f7d71"
+prev = [
+    "6aa43c16dcc03efcff2b04bd7b64b8d0a79a6a8aa00d35f024e2349ffc5bbbd7",
+]
+version = "f41ab2a0eb6d0ef75d0491b5183dce6541dbcce8a8cc4aff145475fc07f36091"
+date = 2026-12-27T17:16:20Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "IDs have the new form"
+
+[entry.set]
+
+[[entry.set.attachment]]
+name = "requirement"
+type = "application/toml"
+hash = "21e301eab50ea0ff81b41bf4d1a9582b44cf40a4cec9b32d5603364c9c6f4cbc"
+description = "An example of a complete file."

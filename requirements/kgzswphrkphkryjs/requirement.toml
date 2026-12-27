@@ -1,0 +1,16 @@
+id = "kgzswphrkphkryjs"
+status = "active"
+group = ["commands", "read"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall list sorts by group and then by ID. Each group comes before its subgroups, and requirements without a group come last."
+
+[[link]]
+type = "refines"
+target = "hpqvnzwzjvqvxkst"
+
+[[link]]
+type = "refines"
+target = "kzrmstwxtwyqygps"

@@ -1,0 +1,12 @@
+id = "zvtmhqqmrqmrkxgh"
+status = "active"
+group = ["partners"]
+labels = ["llr"]
+rationale = ""
+
+[content]
+text = "A relative url of a partner is relative to the repository whose shall.toml contains it."
+
+[[link]]
+type = "refines"
+target = "wzwjmsjxnyzxnhjy"

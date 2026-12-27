@@ -1,0 +1,12 @@
+id = "hyhwxjnyptskxzts"
+status = "active"
+group = ["commands", "terms"]
+labels = ["cli", "llr"]
+rationale = "A project may use other words or another language."
+
+[content]
+text = "The default terms are ordinary terms. They can be changed and removed, and no command except shall init adds them. A repository that exists already does not get them."
+
+[[link]]
+type = "refines"
+target = "ryvhrqzqtsnmyxwt"

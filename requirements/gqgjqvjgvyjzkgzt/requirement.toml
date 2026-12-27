@@ -1,0 +1,12 @@
+id = "gqgjqvjgvyjzkgzt"
+status = "active"
+group = ["log"]
+labels = ["check", "llr"]
+rationale = ""
+
+[content]
+text = "Exactly one entry of a log is not named in prev of any other entry. It is called the head and is the last one in the file."
+
+[[link]]
+type = "refines"
+target = "ysmzkmxjwnjhmxyr"

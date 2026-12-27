@@ -1,0 +1,16 @@
+id = "wxyprzgvmsxszrgw"
+status = "active"
+group = ["integrity", "checks"]
+labels = ["check", "llr"]
+rationale = ""
+
+[content]
+text = "The error link-target is reported if the target of a link does not exist."
+
+[[link]]
+type = "refines"
+target = "hvpnvhnyzsyvnkwn"
+
+[[link]]
+type = "refines"
+target = "jghgpzmsvpnszprw"

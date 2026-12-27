@@ -1,0 +1,8 @@
+id = "qyqjmrjkkgpkzjzn"
+status = "active"
+group = ["snapshots"]
+labels = ["hlr"]
+rationale = "A delivered product needs the requirements that applied to it."
+
+[content]
+text = "The state of all requirements at a chosen point in time can be restored at any later time."

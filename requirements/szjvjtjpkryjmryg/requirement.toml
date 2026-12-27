@@ -1,0 +1,20 @@
+id = "szjvjtjpkryjmryg"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "git", "llr", "safety"]
+rationale = "Whoever edits a README next to the requirements must neither lose this work nor find it in a commit about something else."
+
+[content]
+text = "A commit that shall creates contains only changes of Shall files. The only exception is a merge, which also contains the committed changes of other files from both sides. Uncommitted changes of files that are not Shall files, including staged and untracked ones, stay as they are, whether a command succeeds or fails."
+
+[[link]]
+type = "refines"
+target = "kskwvwrstxnztsqs"
+
+[[link]]
+type = "refines"
+target = "qgqsrhjssxnrjhkz"
+
+[[link]]
+type = "refines"
+target = "vvmtmygnmxvgpqnq"

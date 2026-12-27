@@ -1,0 +1,12 @@
+id = "hsypzxpmqjzgqjkv"
+status = "active"
+group = ["commands", "prime"]
+labels = ["cli", "llr"]
+rationale = "It takes up part of the context in every session."
+
+[content]
+text = "The part of shall prime that does not depend on the repository has at most 5000 characters."
+
+[[link]]
+type = "refines"
+target = "xyjwpwgmshkvmgrt"

@@ -1,0 +1,12 @@
+id = "vnvpxrrxqjgxmxst"
+status = "active"
+group = ["fields"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "The type of a custom field is string, integer or boolean, and default is a value of that type."
+
+[[link]]
+type = "refines"
+target = "mpnsyzkthwpmtjwy"

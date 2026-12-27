@@ -1,0 +1,12 @@
+id = "mmrjtmwzzyxyhnzr"
+status = "active"
+group = ["log"]
+labels = ["llr"]
+rationale = ""
+
+[content]
+text = "A command that changes a requirement adds exactly one entry to its log."
+
+[[link]]
+type = "refines"
+target = "jzzhmhrtqkjrswwt"

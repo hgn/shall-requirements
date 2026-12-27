@@ -1,0 +1,67 @@
+[[entry]]
+id = "f2bd32a7528586537e4dbe951125f8995cfbf51e8a7ff4856579f3f5e30546c7"
+prev = []
+version = "2a70625ff78b97845851cae018296fd946fd8d177e767a448a5460bf0670b019"
+date = 2026-12-26T14:36:57Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Gap found when comparing the requirements with the specification"
+
+[entry.set]
+status = "draft"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = ""
+
+[[entry]]
+id = "23f379100bbe11dba37cfa827cf12fd45d6c2c978cc1c79e3e47a97a26bfd247"
+prev = [
+    "f2bd32a7528586537e4dbe951125f8995cfbf51e8a7ff4856579f3f5e30546c7",
+]
+version = "2a70625ff78b97845851cae018296fd946fd8d177e767a448a5460bf0670b019"
+date = 2026-12-26T14:37:00Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with what it makes concrete"
+link-add = [
+    "refines tyjxqvtxzhxyvpns",
+]
+
+[[entry]]
+id = "6b56a4bb55a7def6673230c315eceade4a33571452301fca31f2478062cc128e"
+prev = [
+    "23f379100bbe11dba37cfa827cf12fd45d6c2c978cc1c79e3e47a97a26bfd247",
+]
+version = "2a70625ff78b97845851cae018296fd946fd8d177e767a448a5460bf0670b019"
+date = 2026-12-26T14:38:17Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen approved the additions from the comparison with the specification"
+
+[entry.set]
+status = "active"
+
+[[entry]]
+id = "06ea244a20e7d1af6f1d0471fb492fd3d65462148a5480974cda16d7317a5039"
+prev = [
+    "6b56a4bb55a7def6673230c315eceade4a33571452301fca31f2478062cc128e",
+]
+version = "890f749322432a38c9094eb2ac6a08122d986ad687eb35859cbf6d70cd1e2a45"
+date = 2026-12-27T16:04:51Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "A hash alone does not tell whether it is a snapshot or a commit"
+
+[[entry]]
+id = "b18fa9b62711440a428bf92d6fca5a5304b2d4ae21ee689091fc8396cef1a523"
+prev = [
+    "06ea244a20e7d1af6f1d0471fb492fd3d65462148a5480974cda16d7317a5039",
+]
+version = "890f749322432a38c9094eb2ac6a08122d986ad687eb35859cbf6d70cd1e2a45"
+date = 2026-12-27T16:04:51Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Applies the decision to the JSON output"
+link-add = [
+    "refines yprmyrmnvvsgntqw",
+]

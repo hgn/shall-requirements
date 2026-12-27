@@ -1,0 +1,12 @@
+id = "srktqxxjtqprqzmg"
+status = "active"
+group = ["links"]
+labels = ["check", "llr"]
+rationale = ""
+
+[content]
+text = "Links never form a cycle."
+
+[[link]]
+type = "refines"
+target = "sqzqzhznpgjzrrnk"

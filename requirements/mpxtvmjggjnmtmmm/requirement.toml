@@ -1,0 +1,16 @@
+id = "mpxtvmjggjnmtmmm"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall detach <id> <name> -m <message> removes an attachment from the current state of a requirement. The file stays."
+
+[[link]]
+type = "refines"
+target = "hyxwyywxpsvtpyrw"
+
+[[link]]
+type = "refines"
+target = "qmnrxykqtnvtnrkp"

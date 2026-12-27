@@ -1,0 +1,56 @@
+[[entry]]
+id = "b9fcd8886fba5376e2afee25fd53ee519bc08fe9b4b040fd1896a4988718450d"
+prev = []
+version = "24e2706ed44802505fbeac0e61efe051c09871ca32fcbf7a9d2da347c2c160eb"
+date = 2026-12-26T14:10:29Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the specification, sections 1 to 3"
+
+[entry.set]
+status = "draft"
+group = ["identity"]
+labels = ["llr"]
+rationale = "The hash depends on the values and not on the formatting of a file."
+
+[[entry]]
+id = "2a314bb02945dca0a91f8e53f055df8a2c61bd8432252d47d83d02ba5377ca78"
+prev = [
+    "b9fcd8886fba5376e2afee25fd53ee519bc08fe9b4b040fd1896a4988718450d",
+]
+version = "24e2706ed44802505fbeac0e61efe051c09871ca32fcbf7a9d2da347c2c160eb"
+date = 2026-12-26T14:10:29Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes it concrete"
+link-add = [
+    "refines qmtwtzrjyrnwvpnp",
+]
+
+[[entry]]
+id = "ae03dc8fb4808e793a6a747e23702c69d66c7ac9f7d96bd2d4e6aeef1794ca47"
+prev = [
+    "2a314bb02945dca0a91f8e53f055df8a2c61bd8432252d47d83d02ba5377ca78",
+]
+version = "24e2706ed44802505fbeac0e61efe051c09871ca32fcbf7a9d2da347c2c160eb"
+date = 2026-12-26T14:14:15Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26"
+
+[entry.set]
+status = "active"
+
+[[entry]]
+id = "ff918fd0f8549f8eadea47ea95b1a3fd5920e5669e156989b276f2d6f5f6a0d7"
+prev = [
+    "ae03dc8fb4808e793a6a747e23702c69d66c7ac9f7d96bd2d4e6aeef1794ca47",
+]
+version = "24e2706ed44802505fbeac0e61efe051c09871ca32fcbf7a9d2da347c2c160eb"
+date = 2026-12-26T14:20:05Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Sort the requirement into the extended groups and labels"
+
+[entry.set]
+labels = ["format", "llr"]

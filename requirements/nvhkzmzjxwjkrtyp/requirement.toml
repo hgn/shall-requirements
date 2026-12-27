@@ -1,0 +1,12 @@
+id = "nvhkzmzjxwjkrtyp"
+status = "active"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = ""
+
+[content]
+text = "With --full, a requirement also has attachment, links, rationale, backlinks and all custom fields outside of the content."
+
+[[link]]
+type = "refines"
+target = "pkpmkrqktnssqhnp"

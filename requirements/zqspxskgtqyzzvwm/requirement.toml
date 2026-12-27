@@ -1,0 +1,30 @@
+id = "zqspxskgtqyzzvwm"
+status = "active"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = ""
+
+[content]
+text = "The JSON output of shall term add, shall term modify and shall term remove follows the attached schema. term is the state after the command."
+
+[[content.attachment]]
+name = "term-change"
+type = "application/json"
+hash = "854a39f94d26701b1ad78e5210fe7e35da89de038c285bece55c92a7bcf65fe4"
+description = "JSON Schema (draft 2020-12). References to common.json mean the schema with the shared definitions."
+
+[[link]]
+type = "refines"
+target = "mkhvwvyymyzqpntw"
+
+[[link]]
+type = "refines"
+target = "nyqzvnqwrhpntptv"
+
+[[link]]
+type = "refines"
+target = "pjtnzhhzznkvsmwq"
+
+[[link]]
+type = "refines"
+target = "rnjhyggkrkhkswnj"

@@ -1,0 +1,16 @@
+id = "hjvgxvwqqskhkgrg"
+status = "active"
+group = ["commands", "compare"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "With a commit, a requirement has the state that the files of this commit contain. The configuration and the commits of the partners are those of this commit, too. A command fails if the commit contains no Shall repository."
+
+[[link]]
+type = "refines"
+target = "mysvssjtspntjzsh"
+
+[[link]]
+type = "refines"
+target = "sxnzkjvzktvvpnsr"

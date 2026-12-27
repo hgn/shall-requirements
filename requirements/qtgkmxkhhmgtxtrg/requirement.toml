@@ -1,0 +1,12 @@
+id = "qtgkmxkhhmgtxtrg"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "If there is nothing to change, a write command succeeds without a commit."
+
+[[link]]
+type = "refines"
+target = "kskwvwrstxnztsqs"

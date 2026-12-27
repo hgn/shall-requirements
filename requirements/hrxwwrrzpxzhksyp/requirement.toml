@@ -1,0 +1,16 @@
+id = "hrxwwrrzpxzhksyp"
+status = "active"
+group = ["fields"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "On the command line and in text output, a group is written as its path joined with colons, for example gui:left."
+
+[[link]]
+type = "refines"
+target = "njrhnksvrhwptwpp"
+
+[[link]]
+type = "refines"
+target = "pxwqhryxrnzvnsgv"

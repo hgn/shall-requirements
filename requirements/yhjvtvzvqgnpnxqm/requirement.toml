@@ -1,0 +1,12 @@
+id = "yhjvtvzvqgnpnxqm"
+status = "active"
+group = ["snapshots"]
+labels = ["adr", "format"]
+rationale = "It then does not depend on the Git history, is covered by the checks, and never conflicts when copies are merged."
+
+[content]
+text = "A snapshot is stored as files in the repository, not as a Git tag."
+
+[[link]]
+type = "refines"
+target = "qyqjmrjkkgpkzjzn"

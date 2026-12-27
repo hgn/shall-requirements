@@ -1,0 +1,16 @@
+id = "ggtwgzmmgqshyznz"
+status = "active"
+group = ["exchange", "merge"]
+labels = ["check", "llr"]
+rationale = ""
+
+[content]
+text = "A merge fails if its result contains an error other than remote-missing, for example a cycle of links that neither side had alone."
+
+[[link]]
+type = "refines"
+target = "khsthjxxkmmsnxtm"
+
+[[link]]
+type = "refines"
+target = "pqnsqsxsxsknpjsh"

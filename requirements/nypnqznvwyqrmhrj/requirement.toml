@@ -1,0 +1,20 @@
+id = "nypnqznvwyqrmhrj"
+status = "active"
+group = ["log"]
+labels = ["format", "git", "llr"]
+rationale = "shall then behaves like Git, and tests can use a fixed time."
+
+[content]
+text = "The author date of a commit that shall creates is the one that Git would use. If the environment variable GIT_AUTHOR_DATE is set, it applies."
+
+[[link]]
+type = "refines"
+target = "tngwztzsnxqtjhtp"
+
+[[link]]
+type = "refines"
+target = "wrjhrqsswmwgwxxy"
+
+[[link]]
+type = "refines"
+target = "xspnyqysxrngrxpk"

@@ -1,0 +1,16 @@
+id = "trrmmwxqxgwynvkv"
+status = "active"
+group = ["log"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "author has the form Name <email>."
+
+[[link]]
+type = "refines"
+target = "sqjhygyjzytrwxpr"
+
+[[link]]
+type = "refines"
+target = "xspnyqysxrngrxpk"

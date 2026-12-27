@@ -1,0 +1,16 @@
+id = "pqstrnpryqytnsrp"
+status = "active"
+group = ["exchange", "sync"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "If only sending fails, the merge is kept, and the next shall sync sends it."
+
+[[link]]
+type = "refines"
+target = "kvhhmtngxnrqhvgn"
+
+[[link]]
+type = "refines"
+target = "vvmtmygnmxvgpqnq"

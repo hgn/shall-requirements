@@ -1,0 +1,16 @@
+id = "jzmyrnvyppvpvkjg"
+status = "active"
+group = ["commands", "plumbing"]
+labels = ["cli", "git", "llr"]
+rationale = ""
+
+[content]
+text = "shall plumbing merge <branch> merges a branch into the current one with the same rules and options as shall sync. It never asks."
+
+[[link]]
+type = "refines"
+target = "vnmvyqrqthyxnvnz"
+
+[[link]]
+type = "refines"
+target = "wvtvvyvmszkzjsph"

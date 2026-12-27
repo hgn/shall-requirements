@@ -1,0 +1,12 @@
+id = "qzpwxkgkgmwhkqjt"
+status = "active"
+group = ["commands", "terms"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "Where shall term expects an existing term, the abbreviation of an active term can be given too. If an active term and a removed one match, the active one counts."
+
+[[link]]
+type = "refines"
+target = "hysyvpvsmrjqjxnk"

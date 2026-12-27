@@ -1,0 +1,12 @@
+id = "pmvskngtwknsnqhs"
+status = "active"
+group = ["interface", "json"]
+labels = ["cli", "json", "llr"]
+rationale = ""
+
+[content]
+text = "shall show outputs the log with --log and all versions with their content with --versions. shall list never outputs them."
+
+[[link]]
+type = "refines"
+target = "pkpmkrqktnssqhnp"

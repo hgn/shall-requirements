@@ -1,0 +1,16 @@
+id = "nxqjgqmksrkszwhp"
+status = "active"
+group = ["snapshots"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "refs.txt has one line per requirement: its anchor, a single space, and the ID of the head of its log. The lines are sorted by the ID of the requirement and end with LF."
+
+[[link]]
+type = "refines"
+target = "qyqjmrjkkgpkzjzn"
+
+[[link]]
+type = "refines"
+target = "tyhxmwspwzwyjzmm"

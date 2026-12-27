@@ -1,0 +1,16 @@
+id = "zsnzwxnwzxhgjgmr"
+status = "active"
+group = ["log"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "The log of a requirement is the file log.toml in its directory. It consists of tables with the heading [[entry]] and nothing else."
+
+[[link]]
+type = "refines"
+target = "kknnxhswsqxzgqjz"
+
+[[link]]
+type = "refines"
+target = "sqzrvnxgznjszhhz"

@@ -1,0 +1,42 @@
+[[entry]]
+id = "44bbe0532749dba0e0fd700e9aaefbaf4c59150d6122c932af337a93cdb3a18d"
+prev = []
+version = "e3c41f8e0a81e6b09038d27e8e9636365cd95ed84eaf7bc29b57980f42c06785"
+date = 2026-12-27T16:38:01Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "A change that bypasses shall has to be noticed"
+
+[entry.set]
+status = "active"
+group = ["terms"]
+labels = ["check", "llr"]
+rationale = ""
+
+[[entry]]
+id = "d97da53f10d7809e8275e4013bfe5665c244948e30be31fd6615478ebc68dd7c"
+prev = [
+    "44bbe0532749dba0e0fd700e9aaefbaf4c59150d6122c932af337a93cdb3a18d",
+]
+version = "e3c41f8e0a81e6b09038d27e8e9636365cd95ed84eaf7bc29b57980f42c06785"
+date = 2026-12-27T16:38:01Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines kvtmjwnwtvjwknxq",
+]
+
+[[entry]]
+id = "312000f87bea4c78fc6c8207d4a48636e31528d28a8e045af0e4a309962eaad5"
+prev = [
+    "d97da53f10d7809e8275e4013bfe5665c244948e30be31fd6615478ebc68dd7c",
+]
+version = "e3c41f8e0a81e6b09038d27e8e9636365cd95ed84eaf7bc29b57980f42c06785"
+date = 2026-12-27T16:38:01Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines pqnphtwxrwvpztny",
+]

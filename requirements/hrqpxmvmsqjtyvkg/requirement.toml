@@ -1,0 +1,16 @@
+id = "hrqpxmvmsqjtyvkg"
+status = "active"
+group = ["exchange", "merge"]
+labels = ["llr"]
+rationale = ""
+
+[content]
+text = "Declarations that were added or removed on one side are taken over in a merge. A declaration that was removed stays if the merged requirements need it."
+
+[[link]]
+type = "refines"
+target = "vpwnvmvshshxtrmn"
+
+[[link]]
+type = "refines"
+target = "wppgjkkgksnkqwwn"

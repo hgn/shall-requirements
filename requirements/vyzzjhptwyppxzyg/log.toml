@@ -1,0 +1,56 @@
+[[entry]]
+id = "8bc9a71da1974f9b22ea945fba8c18ed6f3f7d4ea6eba80aec82a657d8fa4895"
+prev = []
+version = "ec9780365f64f8e00c3fb7b27a8d24262f1056b44205f55bdfe8f92ce0aeccbf"
+date = 2026-12-26T14:10:29Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the specification, sections 1 to 3"
+
+[entry.set]
+status = "draft"
+group = ["identity"]
+labels = ["llr"]
+rationale = "The same text entered on different systems then has the same version."
+
+[[entry]]
+id = "f9b44614a6dcffc6f5c5a727296c94935a73fae0803f14d852352ad128c8d190"
+prev = [
+    "8bc9a71da1974f9b22ea945fba8c18ed6f3f7d4ea6eba80aec82a657d8fa4895",
+]
+version = "ec9780365f64f8e00c3fb7b27a8d24262f1056b44205f55bdfe8f92ce0aeccbf"
+date = 2026-12-26T14:10:29Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes it concrete"
+link-add = [
+    "refines qmtwtzrjyrnwvpnp",
+]
+
+[[entry]]
+id = "7130750d0fcac03c776125d129a316f78b9125efe854f46911e6e64e6387c0d3"
+prev = [
+    "f9b44614a6dcffc6f5c5a727296c94935a73fae0803f14d852352ad128c8d190",
+]
+version = "ec9780365f64f8e00c3fb7b27a8d24262f1056b44205f55bdfe8f92ce0aeccbf"
+date = 2026-12-26T14:14:16Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26"
+
+[entry.set]
+status = "active"
+
+[[entry]]
+id = "be142423f519fea3cba31bc09c62e08d056f2ab0d7c94a8d384307bf426cd5a3"
+prev = [
+    "7130750d0fcac03c776125d129a316f78b9125efe854f46911e6e64e6387c0d3",
+]
+version = "ec9780365f64f8e00c3fb7b27a8d24262f1056b44205f55bdfe8f92ce0aeccbf"
+date = 2026-12-26T14:20:05Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Sort the requirement into the extended groups and labels"
+
+[entry.set]
+labels = ["format", "llr"]

@@ -1,0 +1,16 @@
+id = "jghgpzmsvpnszprw"
+status = "active"
+group = ["links"]
+labels = ["check", "llr"]
+rationale = ""
+
+[content]
+text = "The target of a link exists in the repository or in one of its partners. The repository itself is searched first."
+
+[[link]]
+type = "refines"
+target = "hwgggzqwgxyxpvrg"
+
+[[link]]
+type = "refines"
+target = "xznmsgywhxpvsvyv"

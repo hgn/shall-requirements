@@ -1,0 +1,15 @@
+id = "kzstpwhynjxqvgry"
+status = "active"
+group = ["gui", "left"]
+labels = ["llr"]
+rationale = "Tests with 80 ms and 60 ms showed that users notice the delay."
+x-team = "network"
+
+[content]
+text = "The service responds within 50 ms."
+formal = "G (request -> F[0,50ms] response)"
+formal-language = "mtl"
+
+[[link]]
+type = "refines"
+target = "vjhgqzmxryknwsth"

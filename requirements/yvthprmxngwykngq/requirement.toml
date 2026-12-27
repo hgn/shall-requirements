@@ -1,0 +1,16 @@
+id = "yvthprmxngwykngq"
+status = "active"
+group = ["commands", "general"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "The option --labels takes the complete list of labels, separated by commas."
+
+[[link]]
+type = "refines"
+target = "kmhwggvkggtwzymm"
+
+[[link]]
+type = "refines"
+target = "mswgsjkygspnkmvw"

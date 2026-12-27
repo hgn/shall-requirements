@@ -1,0 +1,12 @@
+id = "hnqqpnyhykgtqrnq"
+status = "active"
+group = ["exchange", "sync"]
+labels = ["llr", "safety"]
+rationale = ""
+
+[content]
+text = "shall sync refuses a state in which log entries, requirements, terms or snapshots are missing that were there before."
+
+[[link]]
+type = "refines"
+target = "pqnphtwxrwvpztny"

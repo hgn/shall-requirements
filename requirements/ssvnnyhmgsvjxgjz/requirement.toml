@@ -1,0 +1,12 @@
+id = "ssvnnyhmgsvjxgjz"
+status = "active"
+group = ["commands", "compare"]
+labels = ["cli", "json", "llr"]
+rationale = "It may be shortened or misspelled."
+
+[content]
+text = "An anchor that shall outdated reports as unknown is output exactly as it was given."
+
+[[link]]
+type = "refines"
+target = "jrjjnhmwnwyhqjnp"

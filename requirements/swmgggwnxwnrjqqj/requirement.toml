@@ -1,0 +1,26 @@
+id = "swmgggwnxwnrjqqj"
+status = "active"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = ""
+
+[content]
+text = "The JSON output of shall plumbing branch follows the attached schema."
+
+[[content.attachment]]
+name = "plumbing-branch"
+type = "application/json"
+hash = "cba7705982ea7e67b62efecdfc13a1a1c00de0f36797a5a844004599a8409970"
+description = "JSON Schema (draft 2020-12). References to common.json mean the schema with the shared definitions."
+
+[[link]]
+type = "depends-on"
+target = "mghmqtgrypmwhqwt"
+
+[[link]]
+type = "refines"
+target = "hmmpnxmrgpwgqszm"
+
+[[link]]
+type = "refines"
+target = "qkmmvzjjppyxksvg"

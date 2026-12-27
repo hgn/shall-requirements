@@ -1,0 +1,16 @@
+id = "jytxznjsrxxsskpr"
+status = "active"
+group = ["commands", "filter"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall list --filter <expression> outputs only requirements for which the CEL expression yields true. All standard functions and macros of CEL are available."
+
+[[link]]
+type = "refines"
+target = "kyqvrsgwgxhqxwqw"
+
+[[link]]
+type = "refines"
+target = "kzrmstwxtwyqygps"

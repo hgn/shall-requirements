@@ -1,0 +1,8 @@
+id = "nzhhzhtxrvsghmgk"
+status = "active"
+group = ["scope"]
+labels = ["hlr"]
+rationale = "A standard lives from being adopted."
+
+[content]
+text = "Shall can be used and implemented by anyone, without depending on a vendor or an AI model."

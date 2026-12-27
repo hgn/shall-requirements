@@ -1,0 +1,56 @@
+[[entry]]
+id = "e83b3d30fb657862fc0cc137344c261a6d14258d48987d3e552c32ff1525f99d"
+prev = []
+version = "c30e7aaccdbcb893416ede61ee98c17375f334701c2f7158528af9e5d5989b05"
+date = 2026-12-27T17:00:23Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "One implementation left out damaged entries without a word"
+
+[entry.set]
+status = "active"
+group = ["commands", "read"]
+labels = ["check", "cli", "llr"]
+rationale = "A missing entry otherwise looks as if it had never existed."
+
+[[entry]]
+id = "fe207f3461b86f68e765098826be805b18c514ee0ca17f9be8046883be5bbf25"
+prev = [
+    "e83b3d30fb657862fc0cc137344c261a6d14258d48987d3e552c32ff1525f99d",
+]
+version = "c30e7aaccdbcb893416ede61ee98c17375f334701c2f7158528af9e5d5989b05"
+date = 2026-12-27T17:00:24Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines gyyyhjxkrzwnjsjp",
+]
+
+[[entry]]
+id = "839591f0d175a3edfc760d73ed7cbeacbe4cc80758fcf96069031aa8a8568b24"
+prev = [
+    "fe207f3461b86f68e765098826be805b18c514ee0ca17f9be8046883be5bbf25",
+]
+version = "c30e7aaccdbcb893416ede61ee98c17375f334701c2f7158528af9e5d5989b05"
+date = 2026-12-27T17:00:24Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines nhrzstmngzwqnvyq",
+]
+
+[[entry]]
+id = "bfe7972c7d798d3f06649a7c55248f270465ef782d9515d94869b2013345572a"
+prev = [
+    "839591f0d175a3edfc760d73ed7cbeacbe4cc80758fcf96069031aa8a8568b24",
+]
+version = "c30e7aaccdbcb893416ede61ee98c17375f334701c2f7158528af9e5d5989b05"
+date = 2026-12-27T17:00:24Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines wyspqxmrqqkkntqx",
+]

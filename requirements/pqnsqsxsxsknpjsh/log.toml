@@ -1,0 +1,43 @@
+[[entry]]
+id = "67ceb1d9a2d7b903f9fd2512d7fd37462337b9f046b23d9f64fef2c48f17a8ec"
+prev = []
+version = "38acf8b64a100220100ab1dfc38aa0332644bb0a868c4c460c3dcd1c5581d564"
+date = 2026-12-26T14:19:23Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the specification"
+
+[entry.set]
+status = "draft"
+group = ["integrity", "checks"]
+labels = ["check", "llr"]
+rationale = "A server that cannot be reached must not stop the work."
+
+[[entry]]
+id = "bddc42ef5673e0b509e4f97018d1ac7dd46836b166b2d54e21ce315e35122eb2"
+prev = [
+    "67ceb1d9a2d7b903f9fd2512d7fd37462337b9f046b23d9f64fef2c48f17a8ec",
+]
+version = "38acf8b64a100220100ab1dfc38aa0332644bb0a868c4c460c3dcd1c5581d564"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "refines grppgmpyxrjqxvhp",
+    "refines gtyqngnxkwnxphwt",
+]
+
+[[entry]]
+id = "eb707b77f45e0eafc0a1ca76792ae0f0f64e451e6ef75d4052ae1caeed982aa9"
+prev = [
+    "bddc42ef5673e0b509e4f97018d1ac7dd46836b166b2d54e21ce315e35122eb2",
+]
+version = "38acf8b64a100220100ab1dfc38aa0332644bb0a868c4c460c3dcd1c5581d564"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"

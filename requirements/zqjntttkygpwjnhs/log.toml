@@ -1,0 +1,28 @@
+[[entry]]
+id = "e337490c81171f0b6d158034b567d905a6e69b655d29db7c27e48f3bca63a513"
+prev = []
+version = "bc7c25649500ab9c432bc4e574587ebfa5fb36ee269eaa8d663b4a8ca5755e21"
+date = 2026-12-26T14:19:07Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the principles in the README"
+
+[entry.set]
+status = "draft"
+group = ["scope"]
+labels = ["hlr"]
+rationale = "Branches, merges and conflicts are rare. Whoever needs them finds them, everybody else does not have to see them."
+
+[[entry]]
+id = "4bb8e8868d3f91d60386e71de5338c28cb12e01e3ebae54601dc97df5a10d770"
+prev = [
+    "e337490c81171f0b6d158034b567d905a6e69b655d29db7c27e48f3bca63a513",
+]
+version = "bc7c25649500ab9c432bc4e574587ebfa5fb36ee269eaa8d663b4a8ca5755e21"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"

@@ -1,0 +1,70 @@
+[[entry]]
+id = "1f1ad6dcd979590b8fa71449a9f98963550b69a50f6a53769919c4962f8aeb15"
+prev = []
+version = "4a9174f59176677589c77399a813c8eef3aa565fe99f407a355dcfb924d54d2d"
+date = 2026-12-27T16:38:43Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Nobody should have to learn a second procedure"
+
+[entry.set]
+status = "active"
+group = ["exchange", "conflicts"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[[entry]]
+id = "8c8ed80b9c86efeedd55940cc663675288ed59d6e075160fcd10e4acae5837fc"
+prev = [
+    "1f1ad6dcd979590b8fa71449a9f98963550b69a50f6a53769919c4962f8aeb15",
+]
+version = "4a9174f59176677589c77399a813c8eef3aa565fe99f407a355dcfb924d54d2d"
+date = 2026-12-27T16:38:44Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines tygqhgxqnmzhsjjv",
+]
+
+[[entry]]
+id = "73a570583c71707e7f3b39c16a48f6026378ec204dbb48311269e187fb9c8ff3"
+prev = [
+    "8c8ed80b9c86efeedd55940cc663675288ed59d6e075160fcd10e4acae5837fc",
+]
+version = "4a9174f59176677589c77399a813c8eef3aa565fe99f407a355dcfb924d54d2d"
+date = 2026-12-27T16:38:44Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines qhktqymqmkpvkmmt",
+]
+
+[[entry]]
+id = "335695ffad8d9c305d2e4b7f0eef381d2f88d6fbefda5ed1f9dcb47255de8a3b"
+prev = [
+    "73a570583c71707e7f3b39c16a48f6026378ec204dbb48311269e187fb9c8ff3",
+]
+version = "4a9174f59176677589c77399a813c8eef3aa565fe99f407a355dcfb924d54d2d"
+date = 2026-12-27T16:38:44Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines hyjtsmnkhwzrgntn",
+]
+
+[[entry]]
+id = "d213ed6540b5f7fe01b6a02d3eda6529be2367ffe7afb62eba2747778608aa05"
+prev = [
+    "335695ffad8d9c305d2e4b7f0eef381d2f88d6fbefda5ed1f9dcb47255de8a3b",
+]
+version = "4a9174f59176677589c77399a813c8eef3aa565fe99f407a355dcfb924d54d2d"
+date = 2026-12-27T16:38:44Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines whnrwmyqnsgtpjyh",
+]

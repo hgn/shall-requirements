@@ -1,0 +1,26 @@
+id = "hwqsrnqqtjgxjwsr"
+status = "active"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = ""
+
+[content]
+text = "The JSON output of shall plumbing push follows the attached schema."
+
+[[content.attachment]]
+name = "plumbing-push"
+type = "application/json"
+hash = "779276a30825ac519b8f2bbbd6523512b0675c9b8c6e48815a9e0db4aec4f2fe"
+description = "JSON Schema (draft 2020-12). References to common.json mean the schema with the shared definitions."
+
+[[link]]
+type = "depends-on"
+target = "mghmqtgrypmwhqwt"
+
+[[link]]
+type = "refines"
+target = "hmmpnxmrgpwgqszm"
+
+[[link]]
+type = "refines"
+target = "rmrkysmwjpxswqrr"

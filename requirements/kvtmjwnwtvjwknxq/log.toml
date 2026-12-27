@@ -1,0 +1,42 @@
+[[entry]]
+id = "05b410e57a97df48d3530dcacda9cbbb3df63f4585f58e2a2cf84e7baf05fca8"
+prev = []
+version = "29251e44536cc14937b39cd4cdaebf7269b8ce0899ce1ad889f5edc9bd211903"
+date = 2026-12-27T16:38:00Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Every change needs a reason here too"
+
+[entry.set]
+status = "active"
+group = ["terms"]
+labels = ["format", "llr"]
+rationale = "The entry contains the complete state after the change. IDs and predecessors are not needed, since no anchor refers to a term."
+
+[[entry]]
+id = "98882c68edfbdb4f2aae18434942eade45f72dd27d80612d6bf987a8c74469d5"
+prev = [
+    "05b410e57a97df48d3530dcacda9cbbb3df63f4585f58e2a2cf84e7baf05fca8",
+]
+version = "29251e44536cc14937b39cd4cdaebf7269b8ce0899ce1ad889f5edc9bd211903"
+date = 2026-12-27T16:38:00Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines sttgjpxpxrstmyzh",
+]
+
+[[entry]]
+id = "3098140b493cdb1798eea9bdec300239c05c6c0ea53321e03388f8a9b48a0125"
+prev = [
+    "98882c68edfbdb4f2aae18434942eade45f72dd27d80612d6bf987a8c74469d5",
+]
+version = "29251e44536cc14937b39cd4cdaebf7269b8ce0899ce1ad889f5edc9bd211903"
+date = 2026-12-27T16:38:00Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines jzzhmhrtqkjrswwt",
+]

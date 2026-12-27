@@ -1,0 +1,12 @@
+id = "rhpkgqqjkphksmjj"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall unlink <id> <type> <id> -m <message> removes a link."
+
+[[link]]
+type = "refines"
+target = "nrxshgyxhygqpmth"

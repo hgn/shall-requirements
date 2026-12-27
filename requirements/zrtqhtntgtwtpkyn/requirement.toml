@@ -1,0 +1,12 @@
+id = "zrtqhtntgtwtpkyn"
+status = "active"
+group = ["attachments"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "An attachment is a table with the keys name, type, hash and description. All of them are required strings and not empty."
+
+[[link]]
+type = "refines"
+target = "vgvrgzrjgkrtwtjm"

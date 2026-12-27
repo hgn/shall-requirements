@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Output of shall show --json",
+  "type": "object",
+  "properties": {
+    "requirement": {
+      "$ref": "common.json#/$defs/requirement"
+    },
+    "current": {
+      "type": "boolean"
+    },
+    "attachment": {
+      "$ref": "common.json#/$defs/attachment-data"
+    },
+    "notices": {
+      "$ref": "common.json#/$defs/findings"
+    },
+    "errors": {
+      "$ref": "common.json#/$defs/findings"
+    },
+    "sync-needed": {
+      "$ref": "common.json#/$defs/sync-needed"
+    }
+  },
+  "required": [],
+  "oneOf": [
+    {
+      "required": [
+        "requirement",
+        "current"
+      ]
+    },
+    {
+      "required": [
+        "attachment"
+      ]
+    }
+  ]
+}

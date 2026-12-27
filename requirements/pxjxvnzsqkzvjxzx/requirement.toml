@@ -1,0 +1,16 @@
+id = "pxjxvnzsqkzvjxzx"
+status = "active"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = "What was added later is not part of that state."
+
+[content]
+text = "If a requirement is output in the state of a snapshot, omitted names versions only if there was more than one version at that time."
+
+[[link]]
+type = "refines"
+target = "vkjrvjqynrtqtynt"
+
+[[link]]
+type = "refines"
+target = "whmwzxxrvzjxrgqk"

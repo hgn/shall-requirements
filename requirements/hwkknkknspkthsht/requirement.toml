@@ -1,0 +1,16 @@
+id = "hwkknkknspkthsht"
+status = "active"
+group = ["partners"]
+labels = ["llr"]
+rationale = ""
+
+[content]
+text = "If a requirement exists several times, the repository itself comes first, then its partners in the order of shall.toml, then their partners."
+
+[[link]]
+type = "refines"
+target = "hpqvnzwzjvqvxkst"
+
+[[link]]
+type = "refines"
+target = "jghgpzmsvpnszprw"

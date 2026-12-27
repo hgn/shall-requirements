@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Output of shall outdated --json",
+  "type": "object",
+  "properties": {
+    "compared-with": {
+      "anyOf": [
+        {
+          "$ref": "common.json#/$defs/commit"
+        },
+        {
+          "$ref": "common.json#/$defs/hash"
+        }
+      ],
+      "description": "The commit, or the ID of the snapshot."
+    },
+    "current": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "outdated": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "anchor": {
+            "type": "string"
+          },
+          "results": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "changed",
+                "ended",
+                "unknown"
+              ]
+            },
+            "minItems": 1
+          },
+          "current": {
+            "$ref": "common.json#/$defs/anchor"
+          },
+          "status": {
+            "$ref": "common.json#/$defs/status"
+          },
+          "messages": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "anchor",
+          "results"
+        ]
+      }
+    },
+    "notices": {
+      "$ref": "common.json#/$defs/findings"
+    },
+    "errors": {
+      "$ref": "common.json#/$defs/findings"
+    },
+    "sync-needed": {
+      "$ref": "common.json#/$defs/sync-needed"
+    }
+  },
+  "required": [
+    "compared-with",
+    "current",
+    "outdated"
+  ]
+}

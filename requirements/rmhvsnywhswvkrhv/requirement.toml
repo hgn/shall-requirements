@@ -1,0 +1,16 @@
+id = "rmhvsnywhswvkrhv"
+status = "active"
+group = ["commands", "read"]
+labels = ["cli", "llr", "safety"]
+rationale = ""
+
+[content]
+text = "shall show --attachment fails if the file does not match its hash."
+
+[[link]]
+type = "refines"
+target = "tjhrngnvzjkyjmwv"
+
+[[link]]
+type = "refines"
+target = "xymtrpmysnxmhnzx"

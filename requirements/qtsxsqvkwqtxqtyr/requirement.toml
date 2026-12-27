@@ -1,0 +1,16 @@
+id = "qtsxsqvkwqtxqtyr"
+status = "active"
+group = ["commands", "prime"]
+labels = ["cli", "llr"]
+rationale = "An agent only knows about the glossary if it is told."
+
+[content]
+text = "shall prime explains what terms are and tells agents to read them with shall term --json before they read or write requirements, and to use them with exactly this meaning."
+
+[[link]]
+type = "refines"
+target = "nnrvskjzyqrkpzmr"
+
+[[link]]
+type = "refines"
+target = "xyjwpwgmshkvmgrt"

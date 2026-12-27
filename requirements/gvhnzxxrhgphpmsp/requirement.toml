@@ -1,0 +1,12 @@
+id = "gvhnzxxrhgphpmsp"
+status = "active"
+group = ["log"]
+labels = ["llr"]
+rationale = ""
+
+[content]
+text = "In a log entry with two predecessors, set, link-add and link-remove are relative to the first one. The second one only records where the other changes came from."
+
+[[link]]
+type = "refines"
+target = "phxqwxgntpkqrtnz"

@@ -1,0 +1,43 @@
+[[entry]]
+id = "e40ca2519090b74830c749562ccb4d19778cfc39f67247ebb3eea43341280c31"
+prev = []
+version = "9848d94df91f26a08dc46cc12a43af09dd039e76edc67096a011a5eec1d819dd"
+date = 2026-12-26T14:19:40Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Decision made while designing the standard"
+
+[entry.set]
+status = "draft"
+group = ["commands", "prime"]
+labels = ["adr", "cli"]
+rationale = "The introduction always fits the installed version, and no agent needs prior knowledge or a file that has to be maintained. Rejected: a description in every repository."
+
+[[entry]]
+id = "393057ad8ee4b51907954846802aff3258420382f083e4f0543cfeb7d43fc2fe"
+prev = [
+    "e40ca2519090b74830c749562ccb4d19778cfc39f67247ebb3eea43341280c31",
+]
+version = "9848d94df91f26a08dc46cc12a43af09dd039e76edc67096a011a5eec1d819dd"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "refines pjtnzhhzznkvsmwq",
+    "refines zqjntttkygpwjnhs",
+]
+
+[[entry]]
+id = "3d72ac0bde36316d3666e07c6127b2387b4ce5b4d19ae9b60710c5002504fc84"
+prev = [
+    "393057ad8ee4b51907954846802aff3258420382f083e4f0543cfeb7d43fc2fe",
+]
+version = "9848d94df91f26a08dc46cc12a43af09dd039e76edc67096a011a5eec1d819dd"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"

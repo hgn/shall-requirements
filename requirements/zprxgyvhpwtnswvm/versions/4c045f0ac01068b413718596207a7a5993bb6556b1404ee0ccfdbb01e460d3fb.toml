@@ -1,0 +1,2 @@
+[content]
+text = "In a filter all keys of req always exist. Missing texts are empty strings, missing attachments are empty lists in both places, and missing custom fields have their default."

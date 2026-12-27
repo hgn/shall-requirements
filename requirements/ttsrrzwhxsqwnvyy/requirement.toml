@@ -1,0 +1,16 @@
+id = "ttsrrzwhxsqwnvyy"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "llr", "safety"]
+rationale = "An agent notices that somebody else has changed the requirement in the meantime."
+
+[content]
+text = "If modify, link, unlink, attach or detach is given an anchor as its first argument, the command fails unless the version is the current one."
+
+[[link]]
+type = "refines"
+target = "sgkwkpnswxnkyzsw"
+
+[[link]]
+type = "refines"
+target = "vvmtmygnmxvgpqnq"

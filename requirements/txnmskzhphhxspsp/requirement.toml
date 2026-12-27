@@ -1,0 +1,12 @@
+id = "txnmskzhphhxspsp"
+status = "active"
+group = ["commands", "general"]
+labels = ["cli", "llr"]
+rationale = "Long texts then need no quoting."
+
+[content]
+text = "The value - of an option or argument is read from standard input. This is possible once per command."
+
+[[link]]
+type = "refines"
+target = "pjtnzhhzznkvsmwq"

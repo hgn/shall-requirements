@@ -1,0 +1,56 @@
+[[entry]]
+id = "f4393e7fb98ea51a837f96eb7d8fdcff7dff140a3371336eaa0798ec7fa28d2c"
+prev = []
+version = "2dfa5e7185c2ffe8bdbda6c4e16ca5888ab8408822ae5e36ef132c54a2247d08"
+date = 2026-12-26T14:10:28Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the specification, sections 1 to 3"
+
+[entry.set]
+status = "draft"
+group = ["identity"]
+labels = ["llr"]
+rationale = "Both text and formal have to say the same thing. This cannot be checked mechanically. If they differ, the requirement is faulty and neither of them wins."
+
+[[entry]]
+id = "c3004ee708b8ed7d72a6e6be83d2d6f138ee5ba6c24421a4cf9c6d7965edd9cc"
+prev = [
+    "f4393e7fb98ea51a837f96eb7d8fdcff7dff140a3371336eaa0798ec7fa28d2c",
+]
+version = "2dfa5e7185c2ffe8bdbda6c4e16ca5888ab8408822ae5e36ef132c54a2247d08"
+date = 2026-12-26T14:10:28Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes it concrete"
+link-add = [
+    "refines kknnxhswsqxzgqjz",
+]
+
+[[entry]]
+id = "004010ae2c64a649e302b56916d825886d0c926d7acdbb2ab50bd00bca8d737f"
+prev = [
+    "c3004ee708b8ed7d72a6e6be83d2d6f138ee5ba6c24421a4cf9c6d7965edd9cc",
+]
+version = "2dfa5e7185c2ffe8bdbda6c4e16ca5888ab8408822ae5e36ef132c54a2247d08"
+date = 2026-12-26T14:14:16Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26"
+
+[entry.set]
+status = "active"
+
+[[entry]]
+id = "e575ee9ec58f0e88f6ecbeb231a041b0ae3dac04a2d878636d0791d926990479"
+prev = [
+    "004010ae2c64a649e302b56916d825886d0c926d7acdbb2ab50bd00bca8d737f",
+]
+version = "2dfa5e7185c2ffe8bdbda6c4e16ca5888ab8408822ae5e36ef132c54a2247d08"
+date = 2026-12-26T14:20:05Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Sort the requirement into the extended groups and labels"
+
+[entry.set]
+labels = ["format", "llr"]

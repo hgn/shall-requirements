@@ -1,0 +1,2 @@
+[content]
+text = "shall diff of snapshots reports a requirement as changed if it is in both states with a different content, different fields or different links. A custom field that only one configuration declares counts if the requirement has a value for it."

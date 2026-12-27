@@ -1,0 +1,12 @@
+id = "thxktzyzxjmwrhwm"
+status = "active"
+group = ["integrity", "recovery"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall recover --dry-run only shows what would happen."
+
+[[link]]
+type = "refines"
+target = "jknjqqqhpvhvvnyw"

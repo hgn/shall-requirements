@@ -1,0 +1,2 @@
+[content]
+text = "shall diff of snapshots reports requirements as new if they are only in the second state, and as missing if they are only in the first one."

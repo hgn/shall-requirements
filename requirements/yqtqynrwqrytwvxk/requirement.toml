@@ -1,0 +1,12 @@
+id = "yqtqynrwqrytwvxk"
+status = "active"
+group = ["attachments"]
+labels = ["format", "llr"]
+rationale = "The same attachments then always give the same version."
+
+[content]
+text = "Each list of attachments is sorted by name. A list in the content is never empty, it is left out instead."
+
+[[link]]
+type = "refines"
+target = "nsnqwrxyntgrmrkw"

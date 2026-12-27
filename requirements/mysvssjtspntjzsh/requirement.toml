@@ -1,0 +1,20 @@
+id = "mysvssjtspntjzsh"
+status = "active"
+group = ["commands", "compare"]
+labels = ["cli", "llr"]
+rationale = "What changed since a commit is the usual question of an implementation that follows the requirements. No snapshot has to be taken for that."
+
+[content]
+text = "shall diff compares two states. The first one is given with --since-snapshot <snapshot>, --since-commit <commit> or --since-branch <branch>, the second one with --until-snapshot <snapshot>, --until-commit <commit> or --until-branch <branch>. Without a second one, the first is compared with the commit that is checked out. States of different kinds can be compared. For each side, only one of the options can be given."
+
+[[link]]
+type = "refines"
+target = "sqzqzhznpgjzrrnk"
+
+[[link]]
+type = "refines"
+target = "whmwzxxrvzjxrgqk"
+
+[[link]]
+type = "refines"
+target = "yprmyrmnvvsgntqw"

@@ -1,0 +1,12 @@
+id = "sngrhtqptwnjxtzm"
+status = "active"
+group = ["interface", "text"]
+labels = ["llr"]
+rationale = "shall list hides what is no longer in force on purpose."
+
+[content]
+text = "Text output mentions what was left out, for example that there is a log. Only the table of shall list does not mention left out requirements."
+
+[[link]]
+type = "refines"
+target = "pxwqhryxrnzvnsgv"

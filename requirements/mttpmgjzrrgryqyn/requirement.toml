@@ -1,0 +1,24 @@
+id = "mttpmgjzrrgryqyn"
+status = "active"
+group = ["commands", "terms"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall term lists the own terms first, then those of the partners in the order in which partners are searched for requirements. shall term show outputs every match, the own term first."
+
+[[link]]
+type = "refines"
+target = "hwkknkknspkthsht"
+
+[[link]]
+type = "refines"
+target = "nhrzstmngzwqnvyq"
+
+[[link]]
+type = "refines"
+target = "wkshxvtwvxmvjxsx"
+
+[[link]]
+type = "refines"
+target = "wyspqxmrqqkkntqx"

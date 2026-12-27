@@ -1,0 +1,42 @@
+[[entry]]
+id = "518a18164b630a68df7dc69ebc90ef42a8234da038dcf8fdd72416410a40de5c"
+prev = []
+version = "ce06472341fbec966e4cd4dd783d2e649c0ad515d56b5e2115c0847daea69cc7"
+date = 2026-12-27T16:37:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Removing a term sets its status, the file stays"
+
+[entry.set]
+status = "active"
+group = ["terms"]
+labels = ["llr", "safety"]
+rationale = "Old requirements and snapshots still use the word, and the reason for the removal needs a place."
+
+[[entry]]
+id = "1cf23c8c94d7c5cb1824252556bd26796c10335f4d194a817586d7e71216670a"
+prev = [
+    "518a18164b630a68df7dc69ebc90ef42a8234da038dcf8fdd72416410a40de5c",
+]
+version = "ce06472341fbec966e4cd4dd783d2e649c0ad515d56b5e2115c0847daea69cc7"
+date = 2026-12-27T16:37:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines tppxxwsshrwntnxh",
+]
+
+[[entry]]
+id = "de62958bc6274d3e7a01ae202ba35eb8da4db1c423c8a7c051f366b61b1209b1"
+prev = [
+    "1cf23c8c94d7c5cb1824252556bd26796c10335f4d194a817586d7e71216670a",
+]
+version = "ce06472341fbec966e4cd4dd783d2e649c0ad515d56b5e2115c0847daea69cc7"
+date = 2026-12-27T16:37:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines vvmtmygnmxvgpqnq",
+]

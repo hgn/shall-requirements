@@ -1,0 +1,28 @@
+[[entry]]
+id = "5c02c35e849a6017dd3045e877f33924018df5519df45a2bf711a0ccff8acf3f"
+prev = []
+version = "b4bde57953040b4499be445be67d34e52dad359f0c02f7c90edaf98c48860e76"
+date = 2026-12-26T14:19:07Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the principles in the README"
+
+[entry.set]
+status = "draft"
+group = ["scope"]
+labels = ["hlr"]
+rationale = "A product is made of parts, and each part has its own requirements."
+
+[[entry]]
+id = "4351d962efe44d0e5313a0bdf36e61322eb3ef48f4780a835284511cf87be69f"
+prev = [
+    "5c02c35e849a6017dd3045e877f33924018df5519df45a2bf711a0ccff8acf3f",
+]
+version = "b4bde57953040b4499be445be67d34e52dad359f0c02f7c90edaf98c48860e76"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"

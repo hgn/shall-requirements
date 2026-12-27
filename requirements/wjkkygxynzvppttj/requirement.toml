@@ -1,0 +1,16 @@
+id = "wjkkygxynzvppttj"
+status = "active"
+group = ["exchange", "sync"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall sync never moves the recorded commit of a partner."
+
+[[link]]
+type = "refines"
+target = "kvhhmtngxnrqhvgn"
+
+[[link]]
+type = "refines"
+target = "nzwwxskzvzzqvwjz"

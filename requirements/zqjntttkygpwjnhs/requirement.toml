@@ -1,0 +1,8 @@
+id = "zqjntttkygpwjnhs"
+status = "active"
+group = ["scope"]
+labels = ["hlr"]
+rationale = "Branches, merges and conflicts are rare. Whoever needs them finds them, everybody else does not have to see them."
+
+[content]
+text = "Daily work needs only a few simple commands. Knowledge of Git is not needed."

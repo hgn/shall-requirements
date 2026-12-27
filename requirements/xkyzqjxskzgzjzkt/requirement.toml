@@ -1,0 +1,12 @@
+id = "xkyzqjxskzgzjzkt"
+status = "active"
+group = ["terms"]
+labels = ["llr"]
+rationale = ""
+
+[content]
+text = "A command that changes a term adds exactly one entry at the end of its log. A command that changes nothing adds none."
+
+[[link]]
+type = "refines"
+target = "kvtmjwnwtvjwknxq"

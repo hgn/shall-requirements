@@ -1,0 +1,16 @@
+id = "njystvhrvnnnxnvp"
+status = "active"
+group = ["commands", "read"]
+labels = ["check", "cli", "llr"]
+rationale = ""
+
+[content]
+text = "If the commit of a partner that a snapshot records is not present, reading the snapshot reports remote-missing and succeeds."
+
+[[link]]
+type = "refines"
+target = "pqnsqsxsxsknpjsh"
+
+[[link]]
+type = "refines"
+target = "qrpwwmgnmqnvspww"

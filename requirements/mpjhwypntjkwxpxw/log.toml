@@ -1,0 +1,42 @@
+[[entry]]
+id = "fe949d8bc13e14161508a4f92e95809f908cc716559abbde5e1c5e62be01f3b4"
+prev = []
+version = "13e34a0c7d79bd9bdac8827c6fac674b8ed30dec07bc9b467850271282aa6f30"
+date = 2026-12-26T17:50:55Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen: shall prime should say it, because agents create second sources most easily"
+
+[entry.set]
+status = "active"
+group = ["commands", "prime"]
+labels = ["cli", "llr"]
+rationale = "Agents like to write down rules in documents and comments, where nobody finds them when the requirement changes."
+
+[[entry]]
+id = "4f37bcb6729c2044b31c2e507bff728304834022ae8ff1d4639d471ef6b13509"
+prev = [
+    "fe949d8bc13e14161508a4f92e95809f908cc716559abbde5e1c5e62be01f3b4",
+]
+version = "13e34a0c7d79bd9bdac8827c6fac674b8ed30dec07bc9b467850271282aa6f30"
+date = 2026-12-26T17:50:55Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "shall prime makes the decision known to agents"
+link-add = [
+    "refines krqpszjmvphskqnk",
+]
+
+[[entry]]
+id = "f03f516339477fadd37404e1b5714663e47cf77ae80d20206908c125a3c0f3df"
+prev = [
+    "4f37bcb6729c2044b31c2e507bff728304834022ae8ff1d4639d471ef6b13509",
+]
+version = "13e34a0c7d79bd9bdac8827c6fac674b8ed30dec07bc9b467850271282aa6f30"
+date = 2026-12-26T17:50:55Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Part of what an agent has to know"
+link-add = [
+    "refines xyjwpwgmshkvmgrt",
+]

@@ -1,0 +1,24 @@
+id = "ryrkmwspxszhjvxv"
+status = "active"
+group = ["log"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "The attached files show a log and the canonical JSON of its first entry. The hashes are real."
+
+[[content.attachment]]
+name = "first-entry"
+type = "text/plain"
+hash = "69180946887ea2249196bc6400f051e84540f26d310df9a31a2e9c1a6dcf9e52"
+description = "The canonical JSON of the first entry. The line break at the end is not part of it."
+
+[[content.attachment]]
+name = "log"
+type = "application/toml"
+hash = "f39ab4dda5d6b4e606ad4b146a8e270d9cb4e73802560dd1d919094a69262f07"
+description = "A log with three entries, the second one made by an agent."
+
+[[link]]
+type = "refines"
+target = "nnhpgpwjnvmskkxk"

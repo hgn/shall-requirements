@@ -1,0 +1,16 @@
+id = "jssmwtnhmzrzvrpv"
+status = "active"
+group = ["scope"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "A later version of the standard says how to read repositories and snapshots of the earlier ones."
+
+[[link]]
+type = "refines"
+target = "qyqjmrjkkgpkzjzn"
+
+[[link]]
+type = "refines"
+target = "wrhppswwkrwysqjn"

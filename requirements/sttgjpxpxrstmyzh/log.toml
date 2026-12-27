@@ -1,0 +1,28 @@
+[[entry]]
+id = "8fce8127f4b59c9bcb656bec5a708b63aafc0ff254d4ee15ca5957d787101a6a"
+prev = []
+version = "0c39310300369db792bf368d7100f8ee291879eb7d24ebb4b1b735f971fa778b"
+date = 2026-12-27T16:37:56Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The form of the file is decided"
+
+[entry.set]
+status = "active"
+group = ["terms"]
+labels = ["format", "llr"]
+rationale = ""
+
+[[entry]]
+id = "dd0935fd9dc9801f68602f0d62b0abddb8b9092374d95616f654ec374c3e4318"
+prev = [
+    "8fce8127f4b59c9bcb656bec5a708b63aafc0ff254d4ee15ca5957d787101a6a",
+]
+version = "0c39310300369db792bf368d7100f8ee291879eb7d24ebb4b1b735f971fa778b"
+date = 2026-12-27T16:37:56Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines jyqswvxkwzssqsmm",
+]

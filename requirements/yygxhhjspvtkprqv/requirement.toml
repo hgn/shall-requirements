@@ -1,0 +1,12 @@
+id = "yygxhhjspvtkprqv"
+status = "active"
+group = ["exchange", "conflicts"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "In the editor, links and attachments appear as one line each and can only be kept or removed."
+
+[[link]]
+type = "refines"
+target = "kwgjvkjnmnrkmpmp"

@@ -1,0 +1,16 @@
+id = "vtmpqggnnzszpwnm"
+status = "active"
+group = ["commands", "prime"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall prime also works in an invalid repository and says that it is invalid."
+
+[[link]]
+type = "refines"
+target = "twwszyyjxrjrqtjr"
+
+[[link]]
+type = "refines"
+target = "xyjwpwgmshkvmgrt"

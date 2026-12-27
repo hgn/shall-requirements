@@ -1,0 +1,12 @@
+id = "xsggktjwthjtzwxx"
+status = "active"
+group = ["partners"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "A command that would change a requirement of a partner fails."
+
+[[link]]
+type = "refines"
+target = "rwnrhqqntmwkszsn"

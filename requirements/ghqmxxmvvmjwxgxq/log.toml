@@ -1,0 +1,55 @@
+[[entry]]
+id = "b34145154c8e26c6aec427784393ecd0091c8d39e8a1d1af1fb83eeb9c30f98f"
+prev = []
+version = "df98008de2241be7502c4dab219e8d5519ee28a2cc625105f3b224bc4d13e1a2"
+date = 2026-12-26T14:19:23Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Taken from the specification"
+
+[entry.set]
+status = "draft"
+group = ["integrity", "history"]
+labels = ["check", "llr"]
+rationale = "Whoever recomputes all hashes leaves a repository that looks valid on its own. Only the comparison with earlier states reveals it."
+
+[[entry]]
+id = "1153063ee8e648cf6437396c96fe98dc583570345e3ab56621bad4676269e0ca"
+prev = [
+    "b34145154c8e26c6aec427784393ecd0091c8d39e8a1d1af1fb83eeb9c30f98f",
+]
+version = "df98008de2241be7502c4dab219e8d5519ee28a2cc625105f3b224bc4d13e1a2"
+date = 2026-12-26T14:19:59Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with the goals and decisions it serves"
+link-add = [
+    "refines pqnphtwxrwvpztny",
+    "refines sqkgmpqnvxvqwhtr",
+    "refines yttwxzttvytnsqsx",
+]
+
+[[entry]]
+id = "8a90a921dfd0ec3e5a49d82ebdf23dc2ce31ca9480de219cfa3068766d646c55"
+prev = [
+    "1153063ee8e648cf6437396c96fe98dc583570345e3ab56621bad4676269e0ca",
+]
+version = "df98008de2241be7502c4dab219e8d5519ee28a2cc625105f3b224bc4d13e1a2"
+date = 2026-12-26T14:34:58Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules approved as a whole"
+
+[entry.set]
+status = "active"
+
+[[entry]]
+id = "7dde6d42b8d924dc74df4a8a3c2bf30691e4db0a15bce379693ebfc725ed0056"
+prev = [
+    "8a90a921dfd0ec3e5a49d82ebdf23dc2ce31ca9480de219cfa3068766d646c55",
+]
+version = "9ca41b91703a79c91c88209c0acde78422d7995251ca80d3a28ddc47b86f74c0"
+date = 2026-12-27T16:38:50Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "A term must not disappear without notice either"

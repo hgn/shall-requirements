@@ -1,0 +1,20 @@
+id = "wmxtmvsvhktvzptg"
+status = "active"
+group = ["commands", "plumbing"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "All operations of shall plumbing apply together make one commit and at most one log entry per requirement. If one of them fails, nothing is changed."
+
+[[link]]
+type = "refines"
+target = "gknnrshnyqtjqqkp"
+
+[[link]]
+type = "refines"
+target = "hjsrwkwkqhthszxz"
+
+[[link]]
+type = "refines"
+target = "mmrjtmwzzyxyhnzr"

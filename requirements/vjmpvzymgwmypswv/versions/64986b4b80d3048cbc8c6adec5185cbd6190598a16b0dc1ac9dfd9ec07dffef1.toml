@@ -1,0 +1,2 @@
+[content]
+text = "The ID of a requirement is a random UUID, version 4 according to RFC 9562, written in lowercase with hyphens."

@@ -1,0 +1,2 @@
+[content]
+text = "The error history is reported if log entries, requirements or snapshots are missing in the current commit that the nearest sound commits before it contain. It names them."

@@ -1,0 +1,12 @@
+id = "gykvmvyypvmgggzq"
+status = "active"
+group = ["attachments"]
+labels = ["llr"]
+rationale = "A picture always shows more than is required."
+
+[content]
+text = "The description of a binding attachment says which aspects of the file count."
+
+[[link]]
+type = "refines"
+target = "vgvrgzrjgkrtwtjm"

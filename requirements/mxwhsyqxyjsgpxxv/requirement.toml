@@ -1,0 +1,20 @@
+id = "mxwhsyqxyjsgpxxv"
+status = "active"
+group = ["integrity", "checks"]
+labels = ["check", "llr"]
+rationale = ""
+
+[content]
+text = "The error version-hash is reported if the hash of a file in versions does not match its name."
+
+[[link]]
+type = "refines"
+target = "hvpnvhnyzsyvnkwn"
+
+[[link]]
+type = "refines"
+target = "sqttjzkkntphqvvq"
+
+[[link]]
+type = "refines"
+target = "vwrmnpythxrmwtmn"

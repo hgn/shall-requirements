@@ -1,0 +1,28 @@
+[[entry]]
+id = "3dcae7b7cfd25e92c8cad12a0c31dd4affe4172a2661b3e17598a4d066811158"
+prev = []
+version = "aeced08ea90ad76e141e6512677c672085e137fe380e2b5dd4152542ac993762"
+date = 2026-12-26T17:48:06Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Question 10 of the first implementation: it was not clear when status is present"
+
+[entry.set]
+status = "active"
+group = ["interface", "json"]
+labels = ["json", "llr"]
+rationale = ""
+
+[[entry]]
+id = "8a0f40e692eef9169c5a793dbf7ab1caea8741c08fc5f6401c09ee9dcb5c5891"
+prev = [
+    "3dcae7b7cfd25e92c8cad12a0c31dd4affe4172a2661b3e17598a4d066811158",
+]
+version = "aeced08ea90ad76e141e6512677c672085e137fe380e2b5dd4152542ac993762"
+date = 2026-12-26T17:48:06Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The rule makes this requirement concrete"
+link-add = [
+    "refines hpjzxypshvmrxzsy",
+]

@@ -1,0 +1,16 @@
+id = "wzwjmsjxnyzxnhjy"
+status = "active"
+group = ["partners"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "A partner is a table in the list remote in shall.toml with the keys name, url and commit. The name is unique."
+
+[[link]]
+type = "refines"
+target = "ppqzzxwtgknjmxjw"
+
+[[link]]
+type = "refines"
+target = "xznmsgywhxpvsvyv"

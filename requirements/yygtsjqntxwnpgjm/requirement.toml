@@ -1,0 +1,12 @@
+id = "yygtsjqntxwnpgjm"
+status = "active"
+group = ["log"]
+labels = ["cli", "format", "llr"]
+rationale = ""
+
+[content]
+text = "message is the value of the option -m and is not empty."
+
+[[link]]
+type = "refines"
+target = "sqjhygyjzytrwxpr"

@@ -1,0 +1,12 @@
+id = "gyyyhjxkrzwnjsjp"
+status = "active"
+group = ["commands", "read"]
+labels = ["check", "cli", "llr"]
+rationale = "Reading has to work in an invalid repository, or nobody could find the problem."
+
+[content]
+text = "If a requirement that is output has errors, the command reports them and still succeeds."
+
+[[link]]
+type = "refines"
+target = "pqnphtwxrwvpztny"

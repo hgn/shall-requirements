@@ -1,0 +1,16 @@
+id = "pmjxnyvskzqrpsry"
+status = "active"
+group = ["integrity", "recovery"]
+labels = ["cli", "llr", "safety"]
+rationale = ""
+
+[content]
+text = "With --history, shall recover restores the newest sound commit instead of the newest one without errors."
+
+[[link]]
+type = "refines"
+target = "ghqmxxmvvmjwxgxq"
+
+[[link]]
+type = "refines"
+target = "jknjqqqhpvhvvnyw"

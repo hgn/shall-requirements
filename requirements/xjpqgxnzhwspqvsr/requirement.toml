@@ -1,0 +1,16 @@
+id = "xjpqgxnzhwspqvsr"
+status = "active"
+group = ["exchange", "conflicts"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall sync --mine <ids> takes the state of the current branch for the given requirements, --theirs <ids> the state at the origin. The IDs are separated by commas. Both need -m."
+
+[[link]]
+type = "refines"
+target = "pjtnzhhzznkvsmwq"
+
+[[link]]
+type = "refines"
+target = "vnmvyqrqthyxnvnz"

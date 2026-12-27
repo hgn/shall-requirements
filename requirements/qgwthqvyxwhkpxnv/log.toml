@@ -1,0 +1,28 @@
+[[entry]]
+id = "9f49add15b873135ffabbdff2e3293629e4007e80ea09f6cb6f8910a6fb31a31"
+prev = []
+version = "f375258b97bd98cb63383dc501950ecfdbc8ec41b475fbd5ed303e84f217f778"
+date = 2026-12-27T16:37:54Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen decided for one meaning per term"
+
+[entry.set]
+status = "active"
+group = ["terms"]
+labels = ["adr"]
+rationale = "A glossary is there to remove ambiguity. Rejected: a meaning per group, because the reader would have to find out first which one applies. Two meanings need two terms, for example radio channel and air channel."
+
+[[entry]]
+id = "4b4c75b6d3ae8c383a6685a9377178a8e6f81416cd5c5d3b87457edb1b83a910"
+prev = [
+    "9f49add15b873135ffabbdff2e3293629e4007e80ea09f6cb6f8910a6fb31a31",
+]
+version = "f375258b97bd98cb63383dc501950ecfdbc8ec41b475fbd5ed303e84f217f778"
+date = 2026-12-27T16:37:54Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines nnrvskjzyqrkpzmr",
+]

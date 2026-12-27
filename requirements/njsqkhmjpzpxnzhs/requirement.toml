@@ -1,0 +1,16 @@
+id = "njsqkhmjpzpxnzhs"
+status = "active"
+group = ["commands", "compare"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall outdated - reads the anchors from standard input, separated by whitespace."
+
+[[link]]
+type = "refines"
+target = "kpqtwnhhqxsvyzkg"
+
+[[link]]
+type = "refines"
+target = "txnmskzhphhxspsp"

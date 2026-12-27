@@ -1,0 +1,16 @@
+id = "qhktqymqmkpvkmmt"
+status = "active"
+group = ["exchange", "conflicts"]
+labels = ["cli", "llr"]
+rationale = "A term can contain a comma, so a list separated by commas is not possible. The abbreviation can differ between the sides."
+
+[content]
+text = "shall sync --mine-term <term> takes the state of the current branch for a term in conflict, --theirs-term <term> the state at the origin. Each option names one term, not its abbreviation, and can be given several times. Both need -m."
+
+[[link]]
+type = "refines"
+target = "tygqhgxqnmzhsjjv"
+
+[[link]]
+type = "refines"
+target = "yprmyrmnvvsgntqw"

@@ -1,0 +1,16 @@
+id = "jtpsjyysnsmxrkyx"
+status = "active"
+group = ["commands", "filter"]
+labels = ["cli", "llr", "safety"]
+rationale = ""
+
+[content]
+text = "An implementation may limit the length and the cost of a filter. If the limit is exceeded, the command fails and never outputs a part of the result."
+
+[[link]]
+type = "refines"
+target = "hpqvnzwzjvqvxkst"
+
+[[link]]
+type = "refines"
+target = "jytxznjsrxxsskpr"

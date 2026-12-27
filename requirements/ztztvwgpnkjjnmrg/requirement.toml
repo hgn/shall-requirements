@@ -1,0 +1,16 @@
+id = "ztztvwgpnkjjnmrg"
+status = "active"
+group = ["log"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "If the illustrations change, set contains the complete new list as attachment. A missing list is equal to an empty one."
+
+[[link]]
+type = "refines"
+target = "hkqktvpkgvwrztgy"
+
+[[link]]
+type = "refines"
+target = "nsnqwrxyntgrmrkw"

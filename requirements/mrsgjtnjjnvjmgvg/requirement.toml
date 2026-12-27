@@ -1,0 +1,12 @@
+id = "mrsgjtnjjnvjmgvg"
+status = "active"
+group = ["commands", "partners"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "shall remote add <name> <url> connects a partner at the newest commit of its default branch."
+
+[[link]]
+type = "refines"
+target = "nzwwxskzvzzqvwjz"

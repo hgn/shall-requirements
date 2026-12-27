@@ -1,0 +1,42 @@
+[[entry]]
+id = "3c10e917cd6bef4abf2b2982364e5fd28728745e3b0ed4769e44b41d3906a3c4"
+prev = []
+version = "5181163a7c85eb05207779a9cd1b2194666905e1b2fcb88eed87a8c9e6ca20a7"
+date = 2026-12-27T17:00:25Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The hooks of existing copies do not know the directory terms"
+
+[entry.set]
+status = "active"
+group = ["integrity", "recovery"]
+labels = ["git", "llr", "safety"]
+rationale = "Older copies otherwise do not protect files that were added to the standard later, such as terms. A hook that someone extended must not be lost."
+
+[[entry]]
+id = "1bedcc26b8ec7166beb90fbcf847e4286dd8a57e94b3fe71e64b888aa29d2564"
+prev = [
+    "3c10e917cd6bef4abf2b2982364e5fd28728745e3b0ed4769e44b41d3906a3c4",
+]
+version = "5181163a7c85eb05207779a9cd1b2194666905e1b2fcb88eed87a8c9e6ca20a7"
+date = 2026-12-27T17:00:25Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines vpsvrnkznzystgxr",
+]
+
+[[entry]]
+id = "104f1548faae8e5c1b7c26b25ac7fad459479039c742b629696c4256820b9539"
+prev = [
+    "1bedcc26b8ec7166beb90fbcf847e4286dd8a57e94b3fe71e64b888aa29d2564",
+]
+version = "5181163a7c85eb05207779a9cd1b2194666905e1b2fcb88eed87a8c9e6ca20a7"
+date = 2026-12-27T17:00:25Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Makes this requirement concrete"
+link-add = [
+    "refines vvmtmygnmxvgpqnq",
+]

@@ -1,0 +1,12 @@
+id = "nrxshgyxhygqpmth"
+status = "active"
+group = ["links"]
+labels = ["format", "llr"]
+rationale = ""
+
+[content]
+text = "A link is stored in requirement.toml of the requirement it starts from, as a table in the list link with the keys type and target."
+
+[[link]]
+type = "refines"
+target = "ywyhtpvyrjgvrhpp"

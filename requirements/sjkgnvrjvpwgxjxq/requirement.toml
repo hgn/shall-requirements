@@ -1,0 +1,12 @@
+id = "sjkgnvrjvpwgxjxq"
+status = "active"
+group = ["log"]
+labels = ["cli", "format", "llr"]
+rationale = ""
+
+[content]
+text = "agent is the value of the environment variable SHALL_AGENT. If it is not set or empty, the key is left out."
+
+[[link]]
+type = "refines"
+target = "sqjhygyjzytrwxpr"
