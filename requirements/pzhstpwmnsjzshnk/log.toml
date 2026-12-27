@@ -1,0 +1,14 @@
+[[entry]]
+id = "5aa446db04e1be4f89a491f0b94d7a51d6885f1df56c7e52fad10d98d1f48cf0"
+prev = []
+version = "ef4a53a5db9b2e48c51e21da9028897c448bd9daab0e87d2c69b7c0298c32dbd"
+date = 2026-12-27T19:12:47Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen approved shall graph after trying the mock-up"
+
+[entry.set]
+status = "active"
+group = ["commands", "graph"]
+labels = ["cli", "llr"]
+rationale = "A name of its own instead of shall info graph, since info would only contain this one thing."
