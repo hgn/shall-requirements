@@ -1,0 +1,8 @@
+id = "pynthvrmqjvmrwvw"
+status = "active"
+group = ["commands", "graph"]
+labels = ["cli", "json", "llr"]
+rationale = "Agents get the same data with shall list --full --json."
+
+[content]
+text = "shall graph always writes HTML. Together with --json it fails."
