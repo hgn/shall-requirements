@@ -1,0 +1,8 @@
+id = "tgrpgyjvwmvhnxvs"
+status = "active"
+group = ["commands", "graph"]
+labels = ["cli", "llr"]
+rationale = "Otherwise a requirement would look less connected than it is."
+
+[content]
+text = "If a link of a shown requirement leads to one that is not shown, because of the selection or because it belongs to a partner, the page of shall graph names it with ID and text in the details of the shown one."
