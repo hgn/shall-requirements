@@ -26,3 +26,14 @@ message = "Part of what shall graph has to do"
 link-add = [
     "refines pzhstpwmnsjzshnk",
 ]
+
+[[entry]]
+id = "20f331e181b35541e5bef6bf28a9e70b2ba202851d84b43d2698a7230c54d6b8"
+prev = [
+    "091004df5033457a9bcc887002b54ef75399ce908f012c2415a42011e93687ea",
+]
+version = "4294d70b542b3567c7cbc007863b6278c211efa2a88e4169cf5f8957c91d1cae"
+date = 2026-12-27T19:25:25Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen approved: only what the map contains can be selected, other ones are only named"

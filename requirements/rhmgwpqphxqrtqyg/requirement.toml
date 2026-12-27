@@ -5,7 +5,7 @@ labels = ["cli", "llr"]
 rationale = "One can follow the links from requirement to requirement."
 
 [content]
-text = "Selecting a requirement on the page of shall graph shows all its fields and lists its links in both directions with their type. Each requirement in this list can be selected too."
+text = "Selecting a requirement on the page of shall graph shows all its fields and lists its links in both directions with their type. Each requirement in this list that the map contains can be selected too."
 
 [[link]]
 type = "refines"
