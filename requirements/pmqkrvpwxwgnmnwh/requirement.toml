@@ -1,0 +1,8 @@
+id = "pmqkrvpwxwgnmnwh"
+status = "active"
+group = ["commands", "graph"]
+labels = ["cli", "llr"]
+rationale = "A requirement that takes the place of another one does not need it to hold."
+
+[content]
+text = "On the page of shall graph, a requirement builds on another one if it refines it or depends on it. Links of the type replaces are shown too, but separately."

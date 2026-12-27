@@ -1,0 +1,14 @@
+[[entry]]
+id = "b087f4fc3970ce70260f24c61814d64c0fd1195141a1810c3d2c834680540495"
+prev = []
+version = "d5dfce0697809130c905644e1474fe73989f55caffb4d294a0b8b06cdb82700c"
+date = 2026-12-27T19:25:23Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen approved: only refines and depends-on count as building on"
+
+[entry.set]
+status = "active"
+group = ["commands", "graph"]
+labels = ["cli", "llr"]
+rationale = "A requirement that takes the place of another one does not need it to hold."
