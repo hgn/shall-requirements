@@ -1,0 +1,14 @@
+[[entry]]
+id = "b63c2b0528889c7173bf1f1069b4333315f0b9d36f8130ed20488980b9ed8ba6"
+prev = []
+version = "e8ae7cd1f31534ecaeed88a56683b81e227ed38ead92d4f555b3feb29c658ae4"
+date = 2026-12-27T19:15:11Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen: outdated also covers partners, two implementations differed here"
+
+[entry.set]
+status = "active"
+group = ["commands", "compare"]
+labels = ["cli", "llr"]
+rationale = "Code can refer to a requirement of a partner that shall show finds. Moving the partner with shall remote update then shows which places have to be looked at."

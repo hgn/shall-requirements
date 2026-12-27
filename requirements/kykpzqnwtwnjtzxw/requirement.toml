@@ -1,0 +1,8 @@
+id = "kykpzqnwtwnjtzxw"
+status = "active"
+group = ["commands", "compare"]
+labels = ["cli", "llr"]
+rationale = "Code can refer to a requirement of a partner that shall show finds. Moving the partner with shall remote update then shows which places have to be looked at."
+
+[content]
+text = "shall outdated also examines anchors of requirements of partners. The commit of the partner that the compared state records counts."
