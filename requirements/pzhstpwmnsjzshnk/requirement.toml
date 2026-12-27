@@ -6,3 +6,7 @@ rationale = "A name of its own instead of shall info graph, since info would onl
 
 [content]
 text = "shall graph writes an interactive page to standard output that shows the requirements and the links between them."
+
+[[link]]
+type = "refines"
+target = "xtzvhkpmpmxvzrjx"
