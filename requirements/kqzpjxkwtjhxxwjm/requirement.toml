@@ -8,5 +8,9 @@ rationale = "Nobody has to learn a second way to select requirements."
 text = "shall graph selects requirements with the options --filter, --group, --labels, --snapshot and --all, which mean the same as for shall list."
 
 [[link]]
+type = "depends-on"
+target = "kzrmstwxtwyqygps"
+
+[[link]]
 type = "refines"
 target = "pzhstpwmnsjzshnk"

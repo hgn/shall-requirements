@@ -26,3 +26,17 @@ message = "Part of what shall graph has to do"
 link-add = [
     "refines pzhstpwmnsjzshnk",
 ]
+
+[[entry]]
+id = "fc2301bca6dbff3cbc7f897977ed783836a8e7824aadf2f40aa9d8c653917bc0"
+prev = [
+    "95d7e6c03faddd2cdd66ba11962c25c280a66e3060d72abca4b13518f032d1c8",
+]
+version = "a779c1fdacb168354ec7c5f868de91a065aa5140ab4df74231dd402ca9821707"
+date = 2026-12-27T19:12:48Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Without options the selection is the one of shall list"
+link-add = [
+    "depends-on kzrmstwxtwyqygps",
+]
