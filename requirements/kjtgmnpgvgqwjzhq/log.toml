@@ -12,3 +12,17 @@ status = "active"
 group = ["commands", "graph"]
 labels = ["cli", "llr"]
 rationale = "Reading a requirement and its surroundings takes no click."
+
+[[entry]]
+id = "7192f4febd2ffe17dfc1de6c43d6d0c065f90892d21491bf68d65904a60b6711"
+prev = [
+    "cf252b986c287ccd728e89001767d64d54a084e5f3b6d613b4862cccd8259145",
+]
+version = "39856c4be11b111f68eec1047b852c8fc375f91f25becb9a57d67dbbb5a19fd9"
+date = 2026-12-27T19:12:50Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Part of what shall graph has to do"
+link-add = [
+    "refines pzhstpwmnsjzshnk",
+]
