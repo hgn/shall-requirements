@@ -1,0 +1,8 @@
+id = "symrynnmjhxpmzvs"
+status = "active"
+group = ["commands", "graph"]
+labels = ["cli", "llr"]
+rationale = "It answers why a requirement exists and what a change affects first."
+
+[content]
+text = "For a selected requirement, the page of shall graph can show the chain alone: everything it builds on, directly or indirectly, and what builds directly on it, each with its full text."
