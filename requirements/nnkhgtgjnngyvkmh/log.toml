@@ -12,3 +12,17 @@ status = "active"
 group = ["commands", "graph"]
 labels = ["cli", "llr"]
 rationale = "With many requirements the overview has no space for metadata."
+
+[[entry]]
+id = "b6f7c666820937407fe3e0e4c96e3d5f6ca70cd0da610de89f223ea071e4ba7d"
+prev = [
+    "07dbe3b824463cab837b904615a630061a64f89f13acc11dd1292f53fe65ed4a",
+]
+version = "46a7778b42026271de8031ff71800797bac293c00edc269291ab76d143740d07"
+date = 2026-12-27T19:12:50Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Part of what shall graph has to do"
+link-add = [
+    "refines pzhstpwmnsjzshnk",
+]

@@ -6,3 +6,7 @@ rationale = "With many requirements the overview has no space for metadata."
 
 [content]
 text = "The map can be enlarged and moved. If there is enough space, a rectangle also shows ID, status, labels and the number of links in each direction."
+
+[[link]]
+type = "refines"
+target = "pzhstpwmnsjzshnk"
