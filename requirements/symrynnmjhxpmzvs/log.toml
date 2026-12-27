@@ -12,3 +12,17 @@ status = "active"
 group = ["commands", "graph"]
 labels = ["cli", "llr"]
 rationale = "It answers why a requirement exists and what a change affects first."
+
+[[entry]]
+id = "0fdf3698a90c3c25e0d55cbf431211c90a13db4321177dd1000595fbbf86882b"
+prev = [
+    "62dcf94cf0b26226bebf186c66b78f866c92c43888744152cb6c7689252f50fd",
+]
+version = "ce61bae2b36b27979c5e2758af3bfb81d6083b5cc39a723211dedcfc73caca72"
+date = 2026-12-27T19:12:51Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Part of what shall graph has to do"
+link-add = [
+    "refines pzhstpwmnsjzshnk",
+]
