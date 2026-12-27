@@ -1,0 +1,8 @@
+id = "tnmxqnykgzmyjwwv"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "llr", "safety"]
+rationale = "A swallowed error would leave the user with a changed repository and no hint what to do."
+
+[content]
+text = "If a write command fails and cannot restore the previous state, it reports this and names shall recover."
