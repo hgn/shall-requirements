@@ -1,0 +1,8 @@
+id = "wqqrtnsgmmphzjqj"
+status = "active"
+group = ["commands", "plumbing"]
+labels = ["cli", "git", "llr"]
+rationale = "Reporting success would hide that the partner is incomplete. In a project with Git submodules, a relative address leads to the submodule next to it, which may not have the commit on any branch. shall sync reports this only as a notice, because it has more to do than to fetch."
+
+[content]
+text = "If a partner cannot be fetched, or a commit at which the checked-out state uses a partner is still missing afterwards, shall plumbing fetch names these partners and fails. What was fetched is kept."
