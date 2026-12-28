@@ -1,0 +1,14 @@
+[[entry]]
+id = "7ba4a4d015d4f26606dcbd84844e438ffa434933d638bc17aedec89c7537d616"
+prev = []
+version = "9e675959892781c1796abb0255d5f09ef6954d5b6fd96d3b0027153e10872310"
+date = 2026-12-28T21:26:04Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen decided: readers never see half a change, found by the scenario agents"
+
+[entry.set]
+status = "active"
+group = ["commands", "read"]
+labels = ["cli", "llr", "safety"]
+rationale = "Several agents often work in the same directory. A reader that meets a change that is half written reports errors in a repository that is valid. How this is achieved is up to the implementation."

@@ -1,0 +1,8 @@
+id = "jzxtntzgyghnssmh"
+status = "active"
+group = ["commands", "read"]
+labels = ["cli", "llr", "safety"]
+rationale = "Several agents often work in the same directory. A reader that meets a change that is half written reports errors in a repository that is valid. How this is achieved is up to the implementation."
+
+[content]
+text = "While another command of shall changes the repository, a command that only reads shows the state before or after the change, never one in between, and does not fail because of it."
