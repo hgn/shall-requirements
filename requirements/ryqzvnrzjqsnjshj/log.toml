@@ -40,3 +40,14 @@ message = "Hagen agreed: Linux is enough for now"
 
 [entry.set]
 status = "active"
+
+[[entry]]
+id = "fdf94282e892b675532c859dec750b69dbc04c866b0a1331ae3e2e68b5f718c1"
+prev = [
+    "5484eff0653f5d12435ed811e8d2569e30dc76ec6f85079b683922100c222cfa",
+]
+version = "b7baa7df23955493cc65c5ab673b180faf5f1a15351c9c48887293a9d8e6e795"
+date = 2026-12-28T10:17:57Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "shall will be released for these three systems, Linux alone is no longer enough"

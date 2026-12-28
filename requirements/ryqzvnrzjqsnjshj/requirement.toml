@@ -5,7 +5,7 @@ labels = ["cli", "llr"]
 rationale = ""
 
 [content]
-text = "shall runs on Linux. Other systems are not required."
+text = "shall MUST run on Linux, macOS and Windows."
 
 [[link]]
 type = "refines"
