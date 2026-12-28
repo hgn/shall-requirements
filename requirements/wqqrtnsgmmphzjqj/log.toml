@@ -12,3 +12,13 @@ status = "active"
 group = ["commands", "plumbing"]
 labels = ["cli", "git", "llr"]
 rationale = "Reporting success would hide that the partner is incomplete. In a project with Git submodules, a relative address leads to the submodule next to it, which may not have the commit on any branch. shall sync reports this only as a notice, because it has more to do than to fetch."
+
+[[entry]]
+id = "d5d8aa419ad3b16eab452e1989b3d8b76f47c85d52e097912bde69456ea4280e"
+prev = ["b05eaafcad103e1ab15498c92de4da2e2c0b72a79f4e0f39eaed7ba77431521f"]
+version = "76e569041bfe3688157d70de460eb8b845c07fa125a698d443e51678a19c9bec"
+date = 2026-12-28T21:26:19Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Says when fetching has failed"
+link-add = ["refines wznjnmnmxmygxrsz"]

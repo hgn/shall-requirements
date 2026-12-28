@@ -6,3 +6,7 @@ rationale = "Reporting success would hide that the partner is incomplete. In a p
 
 [content]
 text = "If a partner cannot be fetched, or a commit at which the checked-out state uses a partner is still missing afterwards, shall plumbing fetch names these partners and fails. What was fetched is kept."
+
+[[link]]
+type = "refines"
+target = "wznjnmnmxmygxrsz"
