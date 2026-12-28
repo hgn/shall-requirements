@@ -9,4 +9,8 @@ text = "In a filter, the ID of a requirement has the same form as in JSON, with 
 
 [[link]]
 type = "refines"
+target = "gnykrqqtksgxgvxy"
+
+[[link]]
+type = "refines"
 target = "mvkqssjhszypxxwh"
