@@ -12,3 +12,17 @@ status = "active"
 group = ["commands", "filter"]
 labels = ["cli", "json", "llr"]
 rationale = "An expression compares strings, so there can only be one form. It is the one that can be copied from the output."
+
+[[entry]]
+id = "b34a6f0741227dcdba674756de770b3acba6c29c1c069f0eec00faaed1df096d"
+prev = [
+    "a51131586f09743e560879c68015cb1fe8c163934b28a7e3892305e7e4ef85d9",
+]
+version = "0d2c605854298f62685fbd4c6f18f58b93ce34c8bb01fe1f2359f768068dd4b7"
+date = 2026-12-28T20:46:18Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Says how an ID looks in a filter"
+link-add = [
+    "refines mvkqssjhszypxxwh",
+]
