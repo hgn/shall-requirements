@@ -1,0 +1,14 @@
+[[entry]]
+id = "faa1c93edf2cdd6308cc7eeea715efbf994cb8136d222bdf1c0184d950d563b8"
+prev = []
+version = "5a076446fcc6281143c74be1caa66697fe6090d4c8487a6b3ce835dd5dc89bef"
+date = 2026-12-28T20:46:09Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen decided: both forms are accepted as input"
+
+[entry.set]
+status = "active"
+group = ["identity"]
+labels = ["cli", "llr"]
+rationale = "The letter e never occurs in an ID, so req- cannot be the beginning of one. References that were written without req- stay valid."

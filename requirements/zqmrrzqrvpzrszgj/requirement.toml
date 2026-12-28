@@ -1,0 +1,8 @@
+id = "zqmrrzqrvpzrszgj"
+status = "active"
+group = ["identity"]
+labels = ["cli", "llr"]
+rationale = "The letter e never occurs in an ID, so req- cannot be the beginning of one. References that were written without req- stay valid."
+
+[content]
+text = "Wherever shall takes the ID of a requirement, alone, shortened or in an anchor, it accepts it with and without req- in front. Both mean the same. req- does not count when the length of a shortened ID matters."
