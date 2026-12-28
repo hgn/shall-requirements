@@ -1,0 +1,14 @@
+[[entry]]
+id = "39d180959f6c231f55a71cea09d572363eaee3a0d6cb338de57e9a7aa6fe6929"
+prev = []
+version = "11c0dbd045c6f965c8a74b3cc32b3274df96ab9b79c38180d370609714d04c33"
+date = 2026-12-28T20:41:03Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen decided: Ctrl-C and Ctrl-D leave the dialog like q"
+
+[entry.set]
+status = "active"
+group = ["exchange", "conflicts"]
+labels = ["cli", "llr", "safety"]
+rationale = "Whoever leaves the dialog in the usual ways of a terminal must not cause a change."

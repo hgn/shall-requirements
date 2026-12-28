@@ -1,0 +1,8 @@
+id = "gnpkkmvmysvpyynj"
+status = "active"
+group = ["exchange", "conflicts"]
+labels = ["cli", "llr", "safety"]
+rationale = "Whoever leaves the dialog in the usual ways of a terminal must not cause a change."
+
+[content]
+text = "If shall sync is interrupted with Ctrl-C or its input ends while it waits for an answer or a message, this means the same as the answer q."
