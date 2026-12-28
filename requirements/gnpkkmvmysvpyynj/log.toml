@@ -12,3 +12,17 @@ status = "active"
 group = ["exchange", "conflicts"]
 labels = ["cli", "llr", "safety"]
 rationale = "Whoever leaves the dialog in the usual ways of a terminal must not cause a change."
+
+[[entry]]
+id = "7f2e86d0d6e76b381b0532327fe8cb95fce4ac75778b18c412d4f35ad6ed9574"
+prev = [
+    "39d180959f6c231f55a71cea09d572363eaee3a0d6cb338de57e9a7aa6fe6929",
+]
+version = "11c0dbd045c6f965c8a74b3cc32b3274df96ab9b79c38180d370609714d04c33"
+date = 2026-12-28T20:41:03Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Says how else the dialog can be left"
+link-add = [
+    "refines pswqwyyhyyntthys",
+]
