@@ -1,0 +1,8 @@
+id = "vhjjwpstkptkqsxm"
+status = "active"
+group = ["exchange", "conflicts"]
+labels = ["cli", "llr"]
+rationale = "The same keys in every implementation, so that people do not have to learn them again and the dialog can be tested."
+
+[content]
+text = "In a terminal, a conflict is answered with one letter and Enter: m takes the own side, t takes the other side, e opens the editor and q quits. Upper and lower case mean the same. After any other answer, shall asks again."
