@@ -1,0 +1,14 @@
+[[entry]]
+id = "a0d9da53871f7d0ce4ffe706202eef8169d892153af782766cd62871d3af3295"
+prev = []
+version = "7183e00256dba98b67f4a7656e1acdca3e5a941267d74f19c6c120fbdf76d301"
+date = 2026-12-28T20:46:03Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen decided: IDs are always output with req- in front, in the same way everywhere"
+
+[entry.set]
+status = "active"
+group = ["identity"]
+labels = ["cli", "json", "llr"]
+rationale = "Everyone sees at once that a requirement is meant, and a search for req- finds every reference. The files are the common format of all implementations, so they stay the same, and so do all hashes."

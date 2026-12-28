@@ -1,0 +1,8 @@
+id = "gnykrqqtksgxgvxy"
+status = "active"
+group = ["identity"]
+labels = ["cli", "json", "llr"]
+rationale = "Everyone sees at once that a requirement is meant, and a search for req- finds every reference. The files are the common format of all implementations, so they stay the same, and so do all hashes."
+
+[content]
+text = "Wherever shall outputs the ID of a requirement, alone, in an anchor or in a link, it puts req- in front of it: in text, in JSON, on the page of shall graph and in messages. The files of a Shall repository contain the ID without req-."
