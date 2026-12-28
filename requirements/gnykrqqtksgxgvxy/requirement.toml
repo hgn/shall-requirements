@@ -6,3 +6,7 @@ rationale = "Everyone sees at once that a requirement is meant, and a search for
 
 [content]
 text = "Wherever shall outputs the ID of a requirement, alone, in an anchor or in a link, it puts req- in front of it: in text, in JSON, on the page of shall graph and in messages. The files of a Shall repository contain the ID without req-."
+
+[[link]]
+type = "refines"
+target = "qmtwtzrjyrnwvpnp"

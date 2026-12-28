@@ -12,3 +12,17 @@ status = "active"
 group = ["identity"]
 labels = ["cli", "json", "llr"]
 rationale = "Everyone sees at once that a requirement is meant, and a search for req- finds every reference. The files are the common format of all implementations, so they stay the same, and so do all hashes."
+
+[[entry]]
+id = "b331e6213c2856634949b5f9aaaa9c9f3e12cdbaa774e4dd9bf749f886b1cb6f"
+prev = [
+    "a0d9da53871f7d0ce4ffe706202eef8169d892153af782766cd62871d3af3295",
+]
+version = "7183e00256dba98b67f4a7656e1acdca3e5a941267d74f19c6c120fbdf76d301"
+date = 2026-12-28T20:46:06Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Says how an ID looks in the output"
+link-add = [
+    "refines qmtwtzrjyrnwvpnp",
+]
