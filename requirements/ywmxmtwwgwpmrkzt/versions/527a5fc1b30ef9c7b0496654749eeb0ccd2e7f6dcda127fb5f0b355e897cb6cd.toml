@@ -1,0 +1,2 @@
+[content]
+text = "To keep write commands apart, shall holds an exclusive flock on the file shall.lock in the Git directory that all worktrees share. It releases the lock while shall sync waits for an answer."

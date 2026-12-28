@@ -40,3 +40,14 @@ message = "The rule makes this requirement concrete"
 link-add = [
     "refines gqjszpqzsszpswxq",
 ]
+
+[[entry]]
+id = "a4e88d301e860154d7f4d55389ffea2bf42c6fc660d2a31d5fc881ce21a7f280"
+prev = [
+    "7e31ccd0e6034e063902d2dcf744117b6ceeeab14751107aae89133aca1495c1",
+]
+version = "4442007ed673cda9d2464d371b4592001b1f8f70942ebc012252485a583559a9"
+date = 2026-12-28T10:17:57Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "shall now has to run on Windows, which has no flock"
