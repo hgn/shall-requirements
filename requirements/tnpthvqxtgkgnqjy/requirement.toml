@@ -9,4 +9,8 @@ text = "A command that would create a commit fails if no branch is checked out, 
 
 [[link]]
 type = "refines"
+target = "jzzhmhrtqkjrswwt"
+
+[[link]]
+type = "refines"
 target = "vvmtmygnmxvgpqnq"

@@ -22,3 +22,13 @@ author = "Hagen Paul Pfeifer <hagen@jauu.net>"
 agent = "claude-code"
 message = "Says how work without a branch is protected"
 link-add = ["refines vvmtmygnmxvgpqnq"]
+
+[[entry]]
+id = "60e15a755fbb6a6da75d2502546830a66f020fc7bf8231cdfb2da686eda2a2d4"
+prev = ["3a5e697bbcd080dec2d754ca50f2669c28cee1a8ccffc0fdc1d4d7cb15b967fb"]
+version = "146ac5afd4855948889fa9ccf7b6086fe7fc4afcde3cc2bfc904963df70c7988"
+date = 2026-12-28T21:25:14Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Applies to every change of a requirement"
+link-add = ["refines jzzhmhrtqkjrswwt"]
