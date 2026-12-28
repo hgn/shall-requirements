@@ -1,0 +1,8 @@
+id = "yrnxxkwpjhpqnngy"
+status = "active"
+group = ["commands", "filter"]
+labels = ["cli", "json", "llr"]
+rationale = "An expression compares strings, so there can only be one form. It is the one that can be copied from the output."
+
+[content]
+text = "In a filter, the ID of a requirement has the same form as in JSON, with req- in front, for example req.id == \"req-kgtgtqkmhwrnzvpx\"."

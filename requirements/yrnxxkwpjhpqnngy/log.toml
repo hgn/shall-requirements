@@ -1,0 +1,14 @@
+[[entry]]
+id = "a51131586f09743e560879c68015cb1fe8c163934b28a7e3892305e7e4ef85d9"
+prev = []
+version = "0d2c605854298f62685fbd4c6f18f58b93ce34c8bb01fe1f2359f768068dd4b7"
+date = 2026-12-28T20:46:15Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Follows from the decision that IDs look the same everywhere in the output"
+
+[entry.set]
+status = "active"
+group = ["commands", "filter"]
+labels = ["cli", "json", "llr"]
+rationale = "An expression compares strings, so there can only be one form. It is the one that can be copied from the output."
