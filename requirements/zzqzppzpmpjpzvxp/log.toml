@@ -12,3 +12,17 @@ status = "active"
 group = ["exchange", "conflicts"]
 labels = ["cli", "llr"]
 rationale = "Every decision needs a reason, and nobody has to decide again because of a key pressed too early."
+
+[[entry]]
+id = "94b903f1e230b1774101f23bb0686bee9fd1ce98fb8ab6b6b167919b8a1c1fbd"
+prev = [
+    "af21e8fd2db30f1258f5f7551bc19c6c57fc7c1eeacc9884961cbb8c463f06fd",
+]
+version = "0d24f55d98b4d95a8b7743477a5eaf71418586de14630062f0afa29bd422a380"
+date = 2026-12-28T20:41:04Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Says what happens without a message"
+link-add = [
+    "refines whjhhgwpmzhkhnxs",
+]

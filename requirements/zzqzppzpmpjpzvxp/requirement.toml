@@ -6,3 +6,7 @@ rationale = "Every decision needs a reason, and nobody has to decide again becau
 
 [content]
 text = "If the message entered for a decision is empty, shall sync says so and asks for it again. The decision is kept."
+
+[[link]]
+type = "refines"
+target = "whjhhgwpmzhkhnxs"
