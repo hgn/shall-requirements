@@ -6,3 +6,7 @@ rationale = "In a Git submodule usually no branch is checked out. A commit made 
 
 [content]
 text = "A command that would create a commit fails if no branch is checked out, changes nothing, and names the command that switches to a branch. Commands that only read work without a branch."
+
+[[link]]
+type = "refines"
+target = "vvmtmygnmxvgpqnq"
