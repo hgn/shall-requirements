@@ -1,0 +1,8 @@
+id = "zzqzppzpmpjpzvxp"
+status = "active"
+group = ["exchange", "conflicts"]
+labels = ["cli", "llr"]
+rationale = "Every decision needs a reason, and nobody has to decide again because of a key pressed too early."
+
+[content]
+text = "If the message entered for a decision is empty, shall sync says so and asks for it again. The decision is kept."
