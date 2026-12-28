@@ -6,3 +6,7 @@ rationale = "The letter e never occurs in an ID, so req- cannot be the beginning
 
 [content]
 text = "Wherever shall takes the ID of a requirement, alone, shortened or in an anchor, it accepts it with and without req- in front. Both mean the same. req- does not count when the length of a shortened ID matters."
+
+[[link]]
+type = "refines"
+target = "yjzrnjwjhmyhvmkv"
