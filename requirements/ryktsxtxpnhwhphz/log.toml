@@ -51,3 +51,14 @@ date = 2026-12-27T17:16:20Z
 author = "Hagen Paul Pfeifer <hagen@jauu.net>"
 agent = "claude-code"
 message = "The example shows the new form of the ID"
+
+[[entry]]
+id = "115ea5963c6b1c2e7e2501bb1c2d8acecf496a91ee5ac3c973a1e7ac38b5488f"
+prev = [
+    "7cefcf82166244c63f7ed7a204e83336216828ea7772bc6282b946af8adde8ad",
+]
+version = "1c5138333896b611d65698cbc2b783c22c94ec132c2036216f4deb94e3e4f346"
+date = 2026-12-28T20:46:24Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "IDs are now output with req- in front"
