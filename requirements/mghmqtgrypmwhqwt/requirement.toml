@@ -7,6 +7,12 @@ rationale = ""
 [content]
 text = "The attached schema contains the definitions that the schemas of all commands share. They refer to it as common.json."
 
+[[content.attachment]]
+name = "common"
+type = "application/json"
+hash = "c0def7e7262d995d2cece3fcef544dec64ccba37f54ef57bd98db0353905d984"
+description = "JSON Schema (draft 2020-12) with the shared definitions."
+
 [[link]]
 type = "refines"
 target = "nzhhzhtxrvsghmgk"

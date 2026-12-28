@@ -85,3 +85,14 @@ date = 2026-12-28T20:46:27Z
 author = "Hagen Paul Pfeifer <hagen@jauu.net>"
 agent = "claude-code"
 message = "The schema is replaced, IDs now have req- in front"
+
+[[entry]]
+id = "ed99487634af09f03edc30fbdb941bd6305ab9c65e7e08c93f5ffa6b87f171f9"
+prev = [
+    "03b1ac2fc0b78d4a8cc08cc1b48eb362cc2f654070a97efae731bf951d9b9aa1",
+]
+version = "da5bbd3c0e355c31093151ef538d5d270133b3523890c803c9f743602c0b0a24"
+date = 2026-12-28T20:46:30Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "IDs, anchors and links in JSON now have req- in front"
