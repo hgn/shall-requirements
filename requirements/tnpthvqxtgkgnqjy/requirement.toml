@@ -1,0 +1,8 @@
+id = "tnpthvqxtgkgnqjy"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "git", "llr", "safety"]
+rationale = "In a Git submodule usually no branch is checked out. A commit made there belongs to no branch, cannot be sent, and disappears from the files with the next git submodule update."
+
+[content]
+text = "A command that would create a commit fails if no branch is checked out, changes nothing, and names the command that switches to a branch. Commands that only read work without a branch."

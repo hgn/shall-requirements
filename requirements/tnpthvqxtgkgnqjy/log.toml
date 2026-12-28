@@ -1,0 +1,14 @@
+[[entry]]
+id = "5d5843aa4328b0a06fde5c73007b9395f3fc4832aa5405539b8409f2475153c1"
+prev = []
+version = "146ac5afd4855948889fa9ccf7b6086fe7fc4afcde3cc2bfc904963df70c7988"
+date = 2026-12-28T21:25:04Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen decided: nobody should lose work unnoticed in a submodule"
+
+[entry.set]
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "git", "llr", "safety"]
+rationale = "In a Git submodule usually no branch is checked out. A commit made there belongs to no branch, cannot be sent, and disappears from the files with the next git submodule update."
