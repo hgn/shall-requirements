@@ -6,3 +6,7 @@ rationale = "The same keys in every implementation, so that people do not have t
 
 [content]
 text = "In a terminal, a conflict is answered with one letter and Enter: m takes the own side, t takes the other side, e opens the editor and q quits. Upper and lower case mean the same. After any other answer, shall asks again."
+
+[[link]]
+type = "refines"
+target = "pswqwyyhyyntthys"

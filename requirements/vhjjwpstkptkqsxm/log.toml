@@ -12,3 +12,17 @@ status = "active"
 group = ["exchange", "conflicts"]
 labels = ["cli", "llr"]
 rationale = "The same keys in every implementation, so that people do not have to learn them again and the dialog can be tested."
+
+[[entry]]
+id = "3c29e0bb30b14cce77ff4bc9f32e162ffd6465e5378e604e92a8f6c850875b68"
+prev = [
+    "cc2126ad8c0f57ed1f2e3cac524aa364df97bc5b76f3687beee5753471e595b3",
+]
+version = "99fc7b58ddb96cfb5757911cab4b4b29998be561093f2dccd6130900e9211f3d"
+date = 2026-12-28T09:49:19Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Says how the answers are given"
+link-add = [
+    "refines pswqwyyhyyntthys",
+]
