@@ -1,0 +1,8 @@
+id = "ykxyszswwxvjzwnr"
+status = "active"
+group = ["exchange", "conflicts"]
+labels = ["cli", "llr"]
+rationale = "The order is the same in every implementation, and the reason is given while the conflict is still in mind."
+
+[content]
+text = "In a terminal, shall sync asks about the conflicts between requirements first, sorted by ID, and then about those between terms, sorted by their lowercase form. The message of a decision is asked for right after the decision."

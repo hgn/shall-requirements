@@ -1,0 +1,14 @@
+[[entry]]
+id = "b47a285ca7c982ea001cf761b6877057b13cbc4d222944e16cdccaba0c9539c2"
+prev = []
+version = "613b3eb4c79e770e24b6eeb1c037ac12c76f0f9ad2c9489736616d23cdc0aad4"
+date = 2026-12-28T20:41:01Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen decided: fix the order of the questions, so that the dialog can be tested"
+
+[entry.set]
+status = "active"
+group = ["exchange", "conflicts"]
+labels = ["cli", "llr"]
+rationale = "The order is the same in every implementation, and the reason is given while the conflict is still in mind."
