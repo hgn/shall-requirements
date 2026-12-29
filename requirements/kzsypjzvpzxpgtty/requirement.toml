@@ -1,0 +1,8 @@
+id = "kzsypjzvpzxpgtty"
+status = "active"
+group = ["scope"]
+labels = ["adr", "format"]
+rationale = "A project has to know from the number alone whether an update is safe. Until 1.0 the format can still be corrected with what real projects show."
+
+[content]
+text = "The standard follows Semantic Versioning. From version 1.0 on, only a new major version can break compatibility. Before 1.0, a new minor version can do so as well."
