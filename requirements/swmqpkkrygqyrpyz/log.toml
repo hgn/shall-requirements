@@ -22,3 +22,13 @@ author = "Hagen Paul Pfeifer <hagen@jauu.net>"
 agent = "claude-code"
 message = "Part of bringing two copies together"
 link-add = ["refines vpwnvmvshshxtrmn"]
+
+[[entry]]
+id = "aad057aa9554fc292081e243aabff3a496a753357337e42161707a675242e6cb"
+prev = ["13264c77a9f2127ae9e6e704eed6e4957f545f0a8a27ecd37f501eb6a7a8908f"]
+version = "d0f0f96473a05da915cdbf2f8a5f7eb17813a3714da75f90f88f082f69847f4a"
+date = 2026-12-29T20:04:50Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Decides what happens if the lines break a rule"
+link-add = ["depends-on ggtwgzmmgqshyznz"]

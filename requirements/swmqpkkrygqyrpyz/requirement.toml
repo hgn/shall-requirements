@@ -8,5 +8,9 @@ rationale = "Nobody loses a line without noticing it. Git does not merge the fil
 text = "After a merge, .gitattributes consists of its lines on the current branch, followed by the lines that only the other side has, in their order there."
 
 [[link]]
+type = "depends-on"
+target = "ggtwgzmmgqshyznz"
+
+[[link]]
 type = "refines"
 target = "vpwnvmvshshxtrmn"
