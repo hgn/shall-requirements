@@ -1,0 +1,14 @@
+[[entry]]
+id = "dc30b5cd2fee97ea6f533a94d9119b11c30715d1c52d2a071d6de7c78fdbdcd7"
+prev = []
+version = "3e8a361d9624d482feabca5ad752c96f4564c301d581b49974294fde04d6e008"
+date = 2026-12-29T21:06:00Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen decided on 2026-12-29: new entries are compatible"
+
+[entry.set]
+status = "active"
+group = ["scope"]
+labels = ["format", "llr"]
+rationale = "Code and tests name anchors. If an update of the standard changed them, all of them would be reported as outdated although nothing was decided anew."

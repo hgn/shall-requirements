@@ -1,0 +1,8 @@
+id = "hmqqwszntrpmhmkh"
+status = "active"
+group = ["scope"]
+labels = ["format", "llr"]
+rationale = "Code and tests name anchors. If an update of the standard changed them, all of them would be reported as outdated although nothing was decided anew."
+
+[content]
+text = "New entries in the files, new commands, new options and new keys in the JSON output are compatible. A repository of an earlier compatible version stays valid without a conversion, and its IDs, versions and anchors stay the same."
