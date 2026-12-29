@@ -1,0 +1,8 @@
+id = "gszhwrpzqpvkpnxp"
+status = "active"
+group = ["commands", "plumbing"]
+labels = ["cli", "git", "llr"]
+rationale = "A partner that was removed long ago and no longer exists would otherwise make every fetch fail."
+
+[content]
+text = "If a partner that only snapshots use cannot be fetched, or a commit that only snapshots name is missing afterwards, shall plumbing fetch reports the partner with the notice remote-unreachable and does not fail because of it."

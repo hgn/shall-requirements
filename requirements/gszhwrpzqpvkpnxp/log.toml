@@ -1,0 +1,14 @@
+[[entry]]
+id = "8743bfb209f7b434ff0256f9e1468d2e6b397a5bd296d3af4753dd3e598af017"
+prev = []
+version = "2837439b7cf0ba121fa05f52b98580b6fa9872cdc01e98f47855613acf5e0e8a"
+date = 2026-12-29T20:04:10Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen decided: an old snapshot must not make every fetch fail, question from the implementation"
+
+[entry.set]
+status = "active"
+group = ["commands", "plumbing"]
+labels = ["cli", "git", "llr"]
+rationale = "A partner that was removed long ago and no longer exists would otherwise make every fetch fail."
