@@ -1,0 +1,14 @@
+[[entry]]
+id = "89d32eff3e78eb95cf243c7f9623470e87863b7523cdb31baca80346bd5e4532"
+prev = []
+version = "d0f0f96473a05da915cdbf2f8a5f7eb17813a3714da75f90f88f082f69847f4a"
+date = 2026-12-29T20:04:30Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Hagen decided: a merge keeps the lines of both sides, question from the implementation"
+
+[entry.set]
+status = "active"
+group = ["exchange", "merge"]
+labels = ["git", "llr", "safety"]
+rationale = "Nobody loses a line without noticing it. Git does not merge the file, since it is a Shall file, and a line rarely changes. If the lines contradict the rules for this file, the merge fails like with every other error."

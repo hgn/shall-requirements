@@ -1,0 +1,8 @@
+id = "swmqpkkrygqyrpyz"
+status = "active"
+group = ["exchange", "merge"]
+labels = ["git", "llr", "safety"]
+rationale = "Nobody loses a line without noticing it. Git does not merge the file, since it is a Shall file, and a line rarely changes. If the lines contradict the rules for this file, the merge fails like with every other error."
+
+[content]
+text = "After a merge, .gitattributes consists of its lines on the current branch, followed by the lines that only the other side has, in their order there."
