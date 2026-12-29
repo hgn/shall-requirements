@@ -12,3 +12,13 @@ status = "active"
 group = ["scope"]
 labels = ["adr", "format"]
 rationale = "A project has to know from the number alone whether an update is safe. Until 1.0 the format can still be corrected with what real projects show."
+
+[[entry]]
+id = "49b4898c329b283ee9b892a35a2e9021c8699f5dc3628f602abc6140e1393a43"
+prev = ["a6c4c15b4d307f5ba890bc36e49b95fa43c11ec638b235ff7909727020f10ec1"]
+version = "f39408920e9a644b58c510f800fa873d4a30d78da9a1b86982d54c73a0127ee2"
+date = 2026-12-29T21:07:00Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Whoever implements the standard has to know which versions fit together"
+link-add = ["refines nzhhzhtxrvsghmgk"]

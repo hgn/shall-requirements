@@ -6,3 +6,7 @@ rationale = "A project has to know from the number alone whether an update is sa
 
 [content]
 text = "The standard follows Semantic Versioning. From version 1.0 on, only a new major version can break compatibility. Before 1.0, a new minor version can do so as well."
+
+[[link]]
+type = "refines"
+target = "nzhhzhtxrvsghmgk"
