@@ -12,3 +12,13 @@ status = "active"
 group = ["scope"]
 labels = ["format", "llr"]
 rationale = "Code and tests name anchors. If an update of the standard changed them, all of them would be reported as outdated although nothing was decided anew."
+
+[[entry]]
+id = "c3a96ebda7df2c7d2afe0455a1fcd72bcfa86214c5f989c64c578f555255327c"
+prev = ["dc30b5cd2fee97ea6f533a94d9119b11c30715d1c52d2a071d6de7c78fdbdcd7"]
+version = "3e8a361d9624d482feabca5ad752c96f4564c301d581b49974294fde04d6e008"
+date = 2026-12-29T21:08:00Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Says what compatible means"
+link-add = ["refines kzsypjzvpzxpgtty"]
