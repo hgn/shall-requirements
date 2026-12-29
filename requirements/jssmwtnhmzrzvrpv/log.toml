@@ -15,24 +15,17 @@ rationale = ""
 
 [[entry]]
 id = "c6ce2d55cc6a56da7102d40b98f278d5ce1e2d944f0a85488ef2057e3c05484b"
-prev = [
-    "28113c346aa65b0d4c6c0fa71bece14166c81698bc03e6249a3b9dae74de0e00",
-]
+prev = ["28113c346aa65b0d4c6c0fa71bece14166c81698bc03e6249a3b9dae74de0e00"]
 version = "fcb00f41afd063c5e26e1ada276f0560a36084167b6eb48238c58b23dae57152"
 date = 2026-12-26T14:37:00Z
 author = "Hagen Paul Pfeifer <hagen@jauu.net>"
 agent = "claude-code"
 message = "Connect the requirement with what it makes concrete"
-link-add = [
-    "refines qyqjmrjkkgpkzjzn",
-    "refines wrhppswwkrwysqjn",
-]
+link-add = ["refines qyqjmrjkkgpkzjzn", "refines wrhppswwkrwysqjn"]
 
 [[entry]]
 id = "026108f47506c2d7a19a94c7d53ca920450761a81d229347694f12b69ed59f92"
-prev = [
-    "c6ce2d55cc6a56da7102d40b98f278d5ce1e2d944f0a85488ef2057e3c05484b",
-]
+prev = ["c6ce2d55cc6a56da7102d40b98f278d5ce1e2d944f0a85488ef2057e3c05484b"]
 version = "fcb00f41afd063c5e26e1ada276f0560a36084167b6eb48238c58b23dae57152"
 date = 2026-12-26T14:38:17Z
 author = "Hagen Paul Pfeifer <hagen@jauu.net>"
@@ -41,3 +34,13 @@ message = "Hagen approved the additions from the comparison with the specificati
 
 [entry.set]
 status = "active"
+
+[[entry]]
+id = "8fe447309254f8b9a6fe2cc161765fe4205266f9e65dc2a1b4d4df089384d1af"
+prev = ["026108f47506c2d7a19a94c7d53ca920450761a81d229347694f12b69ed59f92"]
+version = "fcb00f41afd063c5e26e1ada276f0560a36084167b6eb48238c58b23dae57152"
+date = 2026-12-29T21:09:00Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Also a version that breaks compatibility has to say how to read the earlier ones"
+link-add = ["refines kzsypjzvpzxpgtty"]
