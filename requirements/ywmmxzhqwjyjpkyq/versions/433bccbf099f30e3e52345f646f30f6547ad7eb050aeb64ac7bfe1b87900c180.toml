@@ -1,0 +1,2 @@
+[content]
+text = "A requirement in JSON always has the keys id, version, status, modified, group, labels, content and omitted. Empty lists are output."

@@ -5,7 +5,7 @@ labels = ["json", "llr"]
 rationale = ""
 
 [content]
-text = "A requirement in JSON always has the keys id, version, status, modified, group, labels, content and omitted. Empty lists are output."
+text = "A requirement in JSON always has the keys id, version, status, modified, group, labels, content and omitted. Empty lists are output. Only modified may be missing, namely if the log does not yield the date."
 
 [[link]]
 type = "refines"
