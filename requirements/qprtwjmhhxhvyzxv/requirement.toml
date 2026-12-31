@@ -1,0 +1,8 @@
+id = "qprtwjmhhxhvyzxv"
+status = "active"
+group = ["commands", "skill"]
+labels = ["cli", "llr"]
+rationale = "The same as for shall prime."
+
+[content]
+text = "shall skill prints plain text, inside and outside of a Shall repository. Together with --json it fails."

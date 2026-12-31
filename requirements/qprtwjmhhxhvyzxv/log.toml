@@ -1,0 +1,14 @@
+[[entry]]
+id = "a8cad09d64810b6e6bb02fab3ceb36f59baadf3f2fbfa1537410e1db3ef95bf6"
+prev = []
+version = "323c4b51906bef506943ffe43ae3bb0d6f9b701a8569655bccff185ec223ed4d"
+date = 2026-12-31T20:23:00Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Says how shall skill behaves"
+
+[entry.set]
+status = "active"
+group = ["commands", "skill"]
+labels = ["cli", "llr"]
+rationale = "The same as for shall prime."
