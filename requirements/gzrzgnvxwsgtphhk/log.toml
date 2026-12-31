@@ -1,0 +1,14 @@
+[[entry]]
+id = "8da28d2002699317e3909704e9e75e5166de50c5e7f9456fcdf165f5029b34aa"
+prev = []
+version = "7b85c3159c2ac9b98d5c0faf585b0e2285bd270a07c16c7d05562d17b74a2342"
+date = 2026-12-31T20:28:00Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The rules have to reach every agent"
+
+[entry.set]
+status = "active"
+group = ["commands", "prime"]
+labels = ["cli", "llr"]
+rationale = "This also reaches agents that do not support skills."
