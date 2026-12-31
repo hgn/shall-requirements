@@ -6,3 +6,7 @@ rationale = "Many agents look for skills in .agents/skills, Claude Code in .clau
 
 [content]
 text = "shall skill install [<directory>] writes the same file SKILL.md to .agents/skills/shall-writing and to .claude/skills/shall-writing in the directory, by default the current one. It creates missing directories."
+
+[[link]]
+type = "refines"
+target = "gzwhngzvxrthhvkw"

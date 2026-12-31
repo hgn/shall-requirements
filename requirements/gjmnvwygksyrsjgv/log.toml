@@ -12,3 +12,13 @@ status = "active"
 group = ["commands", "skill"]
 labels = ["cli", "llr"]
 rationale = "Many agents look for skills in .agents/skills, Claude Code in .claude/skills. A symbolic link instead of the second file was rejected, because it often does not work on Windows. shall init does not write the files: it creates the repository of the requirements, while agents are mostly started in the project with the code."
+
+[[entry]]
+id = "4b149d034c3a02ffe5c8c310855b2e6ec167f119ac19184b848e7d9ca80daafd"
+prev = ["28ee2ac497211bd652e081b0144b2de8ea6d5b8ec2506ecee2adadf634a71a34"]
+version = "f533d88e8a0e5ebbb13bc4f1cc964dbd33da3ddecf9ee053e1836411a05a277d"
+date = 2026-12-31T20:33:00Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with what it serves"
+link-add = ["refines gzwhngzvxrthhvkw"]
