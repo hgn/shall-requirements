@@ -1,0 +1,8 @@
+id = "ywhzhjhnjxntnmkh"
+status = "active"
+group = ["commands", "skill"]
+labels = ["cli", "json", "llr"]
+rationale = ""
+
+[content]
+text = "The JSON output of shall skill install has the key written, a list with the paths of the files it wrote, relative to the directory, with / between the parts and in ascending order. The list is empty if both files were already right."
