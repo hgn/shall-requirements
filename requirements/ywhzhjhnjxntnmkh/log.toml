@@ -12,3 +12,13 @@ status = "active"
 group = ["commands", "skill"]
 labels = ["cli", "json", "llr"]
 rationale = ""
+
+[[entry]]
+id = "0d41f20f6e717d0147fef5e62d6121fa0d1448ce77dabfa8c490ce1082f0dc60"
+prev = ["40cd3d161ae215a9f229a7e81721f38217047dc407c84e30d6ad1187e2e04902"]
+version = "794ef8560a20c70745d0ec03bd0e2f018588c701874a4cccd866446d4289d877"
+date = 2026-12-31T20:36:00Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with what it serves"
+link-add = ["refines gjmnvwygksyrsjgv"]
