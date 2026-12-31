@@ -15,24 +15,17 @@ rationale = ""
 
 [[entry]]
 id = "4da8732f5894a95bf0b2861ac32ddb43c5894c580a4e333b008541fbd2190426"
-prev = [
-    "df2f55945e3754e2a1708a003c0e6bc30026cc8b509d32dd88259d86d339a93a",
-]
+prev = ["df2f55945e3754e2a1708a003c0e6bc30026cc8b509d32dd88259d86d339a93a"]
 version = "61f0a4955e2c75452fb197784d85db8e94ed3c65badd830f439a2305941df894"
 date = 2026-12-26T14:19:59Z
 author = "Hagen Paul Pfeifer <hagen@jauu.net>"
 agent = "claude-code"
 message = "Connect the requirement with the goals and decisions it serves"
-link-add = [
-    "refines gqgjqvjgvyjzkgzt",
-    "refines ywmmxzhqwjyjpkyq",
-]
+link-add = ["refines gqgjqvjgvyjzkgzt", "refines ywmmxzhqwjyjpkyq"]
 
 [[entry]]
 id = "63e9a05af98bbaf89e79391c7e9e45c9e67e05ea3ba6b3e25947a490c6bd790b"
-prev = [
-    "4da8732f5894a95bf0b2861ac32ddb43c5894c580a4e333b008541fbd2190426",
-]
+prev = ["4da8732f5894a95bf0b2861ac32ddb43c5894c580a4e333b008541fbd2190426"]
 version = "61f0a4955e2c75452fb197784d85db8e94ed3c65badd830f439a2305941df894"
 date = 2026-12-26T14:34:58Z
 author = "Hagen Paul Pfeifer <hagen@jauu.net>"
@@ -41,3 +34,15 @@ message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules 
 
 [entry.set]
 status = "active"
+
+[[entry]]
+id = "bef0fff0187ea1eeb792da01ef1bcffe9a7d2240526bf550f56f0f5a654f6388"
+prev = ["63e9a05af98bbaf89e79391c7e9e45c9e67e05ea3ba6b3e25947a490c6bd790b"]
+version = "f8806dffae0e06a8e051d6e3526f867f7b7d84a0f53ece16d6c768556d8a9db0"
+date = 2026-12-31T20:01:00Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "A damaged log led to a made-up date in the output"
+
+[entry.set]
+rationale = "A made-up date looks like a real one, and whoever sorts by it gets a wrong order. The log does not yield the date if it is missing, is no TOML, or its last entry has no valid date. In a filter, modified is an empty string then, as every missing text."

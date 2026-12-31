@@ -2,10 +2,10 @@ id = "kvqqvvrtrqgwpyxh"
 status = "active"
 group = ["interface", "json"]
 labels = ["json", "llr"]
-rationale = ""
+rationale = "A made-up date looks like a real one, and whoever sorts by it gets a wrong order. The log does not yield the date if it is missing, is no TOML, or its last entry has no valid date. In a filter, modified is an empty string then, as every missing text."
 
 [content]
-text = "modified is the date of the head of the log, that is, of the last change of any kind."
+text = "modified is the date of the head of the log, that is, of the last change of any kind. If the log does not yield this date, modified is left out and named in omitted."
 
 [[link]]
 type = "refines"
