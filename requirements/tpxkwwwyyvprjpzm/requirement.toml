@@ -6,3 +6,7 @@ rationale = "Somebody may have changed the file on purpose. Whoever wants the ne
 
 [content]
 text = "If one of the two files exists with a different content, shall skill install fails, names every such file and changes nothing. A file that already has the right content is left as it is."
+
+[[link]]
+type = "refines"
+target = "gjmnvwygksyrsjgv"

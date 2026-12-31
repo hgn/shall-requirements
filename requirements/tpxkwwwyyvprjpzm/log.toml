@@ -12,3 +12,13 @@ status = "active"
 group = ["commands", "skill"]
 labels = ["cli", "llr", "safety"]
 rationale = "Somebody may have changed the file on purpose. Whoever wants the new one deletes it first."
+
+[[entry]]
+id = "1a38954205f3c2c5be490d584f72ebf749922e78118d0b153b235a96aa6d3646"
+prev = ["913d3621153c0a2b7a15bd79b904e45a3ae775a3cef631ffcc54c7b0015d73bb"]
+version = "c6a4661d45c0d3373f72659d3f8387d4950b36be36efc600543c714db88cbd56"
+date = 2026-12-31T20:35:00Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with what it serves"
+link-add = ["refines gjmnvwygksyrsjgv"]
