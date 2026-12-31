@@ -1,0 +1,8 @@
+id = "gzvgnxqggvrvrvzt"
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "llr"]
+rationale = ""
+
+[content]
+text = "If shall init creates a repository, its text output names shall skill install as the command to run in the project."

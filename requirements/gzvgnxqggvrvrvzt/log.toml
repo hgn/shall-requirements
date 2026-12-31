@@ -1,0 +1,14 @@
+[[entry]]
+id = "27c32952c1cc0ab1a49fa5675807fda14dbf270175a2d9fa87e318d70c79cd6e"
+prev = []
+version = "6182cef060e693171f7314ddb1db7a010548d2bea46672c43874853475790966"
+date = 2026-12-31T20:29:00Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Whoever starts with Shall learns about the skill"
+
+[entry.set]
+status = "active"
+group = ["commands", "write"]
+labels = ["cli", "llr"]
+rationale = ""
