@@ -6,3 +6,7 @@ rationale = ""
 
 [content]
 text = "If shall init creates a repository, its text output names shall skill install as the command to run in the project."
+
+[[link]]
+type = "refines"
+target = "gjmnvwygksyrsjgv"
