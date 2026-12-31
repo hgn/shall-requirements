@@ -1,0 +1,8 @@
+id = "vyvvnyztvtwzrwjj"
+status = "active"
+group = ["commands", "skill"]
+labels = ["cli", "llr"]
+rationale = "A copy of the rules in every project would become outdated."
+
+[content]
+text = "The file SKILL.md that shall skill install writes has the format of Agent Skills (https://agentskills.io/specification). It says when the skill is to be used, and refers to shall skill for the rules instead of containing them."
