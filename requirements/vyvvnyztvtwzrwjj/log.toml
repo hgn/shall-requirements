@@ -12,3 +12,13 @@ status = "active"
 group = ["commands", "skill"]
 labels = ["cli", "llr"]
 rationale = "A copy of the rules in every project would become outdated."
+
+[[entry]]
+id = "6d061cbb2d787046aca01651032d456be872723fa54cf27adc72330275b4e450"
+prev = ["c578eb6f8f518f06ea9d94c7966b7b1096e1e9545a1ea918fc556de90781ab6f"]
+version = "b218201f552b5c4dcb61e8c52d98c8421f88838ac5c0fabef2b3ed9b168022e6"
+date = 2026-12-31T20:34:00Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with what it serves"
+link-add = ["refines gjmnvwygksyrsjgv"]
