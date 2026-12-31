@@ -6,3 +6,7 @@ rationale = "Good requirements are hard to write, and an AI agent guesses where 
 
 [content]
 text = "shall comes with rules for writing and reviewing requirements. shall skill prints them."
+
+[[link]]
+type = "refines"
+target = "xyjwpwgmshkvmgrt"

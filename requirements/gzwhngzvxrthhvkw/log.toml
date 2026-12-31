@@ -12,3 +12,13 @@ status = "active"
 group = ["commands", "skill"]
 labels = ["adr", "cli"]
 rationale = "Good requirements are hard to write, and an AI agent guesses where a person would ask. The rules come with the program, so they always fit its version and every agent gets them. The standard does not say what the rules are, since they can improve without a new version of the standard. Rejected: findings of shall check about the wording, because they would be a matter of judgment. Rejected: a repository of their own, because it would have to be installed and updated separately."
+
+[[entry]]
+id = "6efd5e07ada77ac05023d3af40445b1d64d3d79c621ceb19e0a8c975591d0a11"
+prev = ["880a2bccffa79c5606409315b590786bd0057841608252eb0ab682b02e164b96"]
+version = "d71baa2a998952f5d0d88a34ebd0d3c4707f6ce7f9893d3552e00ad8ce007157"
+date = 2026-12-31T20:30:00Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Connect the requirement with what it serves"
+link-add = ["refines xyjwpwgmshkvmgrt"]
