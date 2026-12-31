@@ -6,3 +6,7 @@ rationale = "This also reaches agents that do not support skills."
 
 [content]
 text = "shall prime tells agents to run shall skill before they write, change or review the text of a requirement."
+
+[[link]]
+type = "refines"
+target = "gzwhngzvxrthhvkw"
