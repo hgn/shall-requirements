@@ -1,0 +1,8 @@
+id = "tpxkwwwyyvprjpzm"
+status = "active"
+group = ["commands", "skill"]
+labels = ["cli", "llr", "safety"]
+rationale = "Somebody may have changed the file on purpose. Whoever wants the new one deletes it first."
+
+[content]
+text = "If one of the two files exists with a different content, shall skill install fails, names every such file and changes nothing. A file that already has the right content is left as it is."
