@@ -1,0 +1,8 @@
+id = "gzwhngzvxrthhvkw"
+status = "active"
+group = ["commands", "skill"]
+labels = ["adr", "cli"]
+rationale = "Good requirements are hard to write, and an AI agent guesses where a person would ask. The rules come with the program, so they always fit its version and every agent gets them. The standard does not say what the rules are, since they can improve without a new version of the standard. Rejected: findings of shall check about the wording, because they would be a matter of judgment. Rejected: a repository of their own, because it would have to be installed and updated separately."
+
+[content]
+text = "shall comes with rules for writing and reviewing requirements. shall skill prints them."
