@@ -1,0 +1,8 @@
+id = "gjmnvwygksyrsjgv"
+status = "active"
+group = ["commands", "skill"]
+labels = ["cli", "llr"]
+rationale = "Many agents look for skills in .agents/skills, Claude Code in .claude/skills. A symbolic link instead of the second file was rejected, because it often does not work on Windows. shall init does not write the files: it creates the repository of the requirements, while agents are mostly started in the project with the code."
+
+[content]
+text = "shall skill install [<directory>] writes the same file SKILL.md to .agents/skills/shall-writing and to .claude/skills/shall-writing in the directory, by default the current one. It creates missing directories."
