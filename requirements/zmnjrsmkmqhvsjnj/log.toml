@@ -15,25 +15,17 @@ rationale = ""
 
 [[entry]]
 id = "35fe5381459fa23bd49bb2b00ded284bdf5578f3523166877fb5fe5a437013f4"
-prev = [
-    "f298bdedb0a2e9ab3a9bb048ae6ec0e7c0729bbcc24c467359c0979f10a7e9b7",
-]
+prev = ["f298bdedb0a2e9ab3a9bb048ae6ec0e7c0729bbcc24c467359c0979f10a7e9b7"]
 version = "a2b66176a514baf83d474ac016f05602e713e6ed9d6c79e8322b6d5a131965fc"
 date = 2026-12-26T14:19:59Z
 author = "Hagen Paul Pfeifer <hagen@jauu.net>"
 agent = "claude-code"
 message = "Connect the requirement with the goals and decisions it serves"
-link-add = [
-    "refines hrqntysgmvpqmjwt",
-    "refines stnxnwqpmpnqykjv",
-    "refines xyjwpwgmshkvmgrt",
-]
+link-add = ["refines hrqntysgmvpqmjwt", "refines stnxnwqpmpnqykjv", "refines xyjwpwgmshkvmgrt"]
 
 [[entry]]
 id = "3b6815fba6c3d081f36002294dc9f63ae7c1ec8c3655bbf1cc8789aa7fb62fcf"
-prev = [
-    "35fe5381459fa23bd49bb2b00ded284bdf5578f3523166877fb5fe5a437013f4",
-]
+prev = ["35fe5381459fa23bd49bb2b00ded284bdf5578f3523166877fb5fe5a437013f4"]
 version = "a2b66176a514baf83d474ac016f05602e713e6ed9d6c79e8322b6d5a131965fc"
 date = 2026-12-26T14:34:58Z
 author = "Hagen Paul Pfeifer <hagen@jauu.net>"
@@ -42,3 +34,12 @@ message = "Approved by Hagen on 2026-12-26: goals and decisions reviewed, rules 
 
 [entry.set]
 status = "active"
+
+[[entry]]
+id = "05356cf041be92cbe91db40714ec6080f207b6df3ece8b9210fd3de04d893905"
+prev = ["3b6815fba6c3d081f36002294dc9f63ae7c1ec8c3655bbf1cc8789aa7fb62fcf"]
+version = "077690b58cb8dcb07e93d8c81feaadb0d3e553ab27f0d4fea76dabae90d210c4"
+date = 2026-12-31T20:41:00Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "shall skill prints plain text only"
