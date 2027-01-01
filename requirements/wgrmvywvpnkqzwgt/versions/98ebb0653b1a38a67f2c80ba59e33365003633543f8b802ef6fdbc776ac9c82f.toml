@@ -1,0 +1,2 @@
+[content]
+text = "shall init [<directory>] [--object-format sha1|sha256] creates a repository with an empty configuration, by default in the current directory."

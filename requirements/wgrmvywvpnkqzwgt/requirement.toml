@@ -5,7 +5,7 @@ labels = ["cli", "llr"]
 rationale = ""
 
 [content]
-text = "shall init [<directory>] [--object-format sha1|sha256] creates a repository with an empty configuration, by default in the current directory."
+text = "shall init [<directory>] [--object-format sha1|sha256] creates a repository, by default in the current directory. Its configuration declares the label assumption, but no other label, no group, no custom field and no partner."
 
 [[link]]
 type = "refines"
