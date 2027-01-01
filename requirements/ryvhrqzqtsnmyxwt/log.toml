@@ -15,37 +15,27 @@ rationale = "Clear keywords lead projects to a clean language and make them thin
 
 [[entry]]
 id = "563d2fb3b3ce98b5b5dd6104f399beef2a2809d8b134f4db9424f37caf7cb2f3"
-prev = [
-    "081df2483c784f9044dcf22284e01f8724f4f6ffc202ddaccca570ac416b019c",
-]
+prev = ["081df2483c784f9044dcf22284e01f8724f4f6ffc202ddaccca570ac416b019c"]
 version = "b6d50c7c011c87e0c822d887944b2927c0bd3e18b56ee854e82ce3ca92213e69"
 date = 2026-12-27T16:42:11Z
 author = "Hagen Paul Pfeifer <hagen@jauu.net>"
 agent = "claude-code"
 message = "Makes this requirement concrete"
-link-add = [
-    "refines nnrvskjzyqrkpzmr",
-]
+link-add = ["refines nnrvskjzyqrkpzmr"]
 
 [[entry]]
 id = "17179c02b31f8abcb172870c7a84653ea6aacf4d86614c99c721c56978dd62d0"
-prev = [
-    "563d2fb3b3ce98b5b5dd6104f399beef2a2809d8b134f4db9424f37caf7cb2f3",
-]
+prev = ["563d2fb3b3ce98b5b5dd6104f399beef2a2809d8b134f4db9424f37caf7cb2f3"]
 version = "b6d50c7c011c87e0c822d887944b2927c0bd3e18b56ee854e82ce3ca92213e69"
 date = 2026-12-27T16:42:11Z
 author = "Hagen Paul Pfeifer <hagen@jauu.net>"
 agent = "claude-code"
 message = "Makes this requirement concrete"
-link-add = [
-    "refines wnyhkrhypqrtjwwr",
-]
+link-add = ["refines wnyhkrhypqrtjwwr"]
 
 [[entry]]
 id = "0af3d75c4aff39e034f6f043fea818e6436dcf3331e5282060953c73ead82ec8"
-prev = [
-    "17179c02b31f8abcb172870c7a84653ea6aacf4d86614c99c721c56978dd62d0",
-]
+prev = ["17179c02b31f8abcb172870c7a84653ea6aacf4d86614c99c721c56978dd62d0"]
 version = "b6d50c7c011c87e0c822d887944b2927c0bd3e18b56ee854e82ce3ca92213e69"
 date = 2026-12-27T16:47:14Z
 author = "Hagen Paul Pfeifer <hagen@jauu.net>"
@@ -54,3 +44,15 @@ message = "Hagen: a keyword counts in its context, and no other standard is ment
 
 [entry.set]
 rationale = "Clear keywords lead projects to a clean language and make them think about how binding a statement is. That also makes requirements easier to test. The capital letters tell a keyword from the ordinary word. A keyword counts for the statement it is used in, since a requirement can contain several statements."
+
+[[entry]]
+id = "0ce16ebf8b6405864d6b20e4e68614b9436809b9a891761d66f080c2f062f4c6"
+prev = ["0af3d75c4aff39e034f6f043fea818e6436dcf3331e5282060953c73ead82ec8"]
+version = "ed19223f22ac41cf361e4cbf36d4aaf091f77d0061a202df7078059424762431"
+date = 2027-01-01T20:24:00Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "The meaning of the label assumption has to be found in the repository"
+
+[entry.set]
+rationale = "Clear keywords lead projects to a clean language and make them think about how binding a statement is. That also makes requirements easier to test. The capital letters tell a keyword from the ordinary word. A keyword counts for the statement it is used in, since a requirement can contain several statements. The term assumption explains the label of the same name, since a label has no description."

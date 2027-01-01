@@ -2,10 +2,10 @@ id = "ryvhrqzqtsnmyxwt"
 status = "active"
 group = ["terms"]
 labels = ["adr"]
-rationale = "Clear keywords lead projects to a clean language and make them think about how binding a statement is. That also makes requirements easier to test. The capital letters tell a keyword from the ordinary word. A keyword counts for the statement it is used in, since a requirement can contain several statements."
+rationale = "Clear keywords lead projects to a clean language and make them think about how binding a statement is. That also makes requirements easier to test. The capital letters tell a keyword from the ordinary word. A keyword counts for the statement it is used in, since a requirement can contain several statements. The term assumption explains the label of the same name, since a label has no description."
 
 [content]
-text = "A new repository already contains the terms MUST, MUST NOT, SHOULD, SHOULD NOT and MAY."
+text = "A new repository already contains the terms MUST, MUST NOT, SHOULD, SHOULD NOT, MAY and assumption."
 
 [[link]]
 type = "refines"
