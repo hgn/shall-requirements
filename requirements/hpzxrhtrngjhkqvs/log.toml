@@ -12,3 +12,13 @@ status = "active"
 group = ["fields"]
 labels = ["adr"]
 rationale = "Agents rely on things that nobody has confirmed, and do not say so. As a requirement, an assumption has an ID, a history and links, so that shall names everything that depends on it when it turns out to be wrong. Rejected: a field or a status of its own, since the standard would grow without a gain. Rejected: only a sentence in the rationale, since nobody finds it and nothing is reported."
+
+[[entry]]
+id = "82fdad03b0171a751a803e4a620ac4f7030417a3a81395ae6e297959837b5f1c"
+prev = ["f8ada6929da88ec8c07afb118308becacca340dc11e00e85c7c8b5d7f31e2e8e"]
+version = "68132e4f80ecb1156b50d90b653bd1b3797e46becc31058885621ee5c842a060"
+date = 2027-01-01T20:21:00Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "What depends on a wrong assumption has to be found"
+link-add = ["refines sqzqzhznpgjzrrnk"]

@@ -6,3 +6,7 @@ rationale = "Agents rely on things that nobody has confirmed, and do not say so.
 
 [content]
 text = "A requirement with the label assumption states something that has to be true but that the project cannot control. It is relied on, not built. No project has to use this label."
+
+[[link]]
+type = "refines"
+target = "sqzqzhznpgjzrrnk"
