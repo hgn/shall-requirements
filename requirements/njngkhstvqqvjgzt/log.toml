@@ -12,3 +12,13 @@ status = "active"
 group = ["commands", "prime"]
 labels = ["cli", "llr"]
 rationale = "An agent that writes code reads shall prime, and must not try to build an assumption. Whoever removed the label does not want to read about it."
+
+[[entry]]
+id = "0196bf3b9c8c70bf2010960016012ff08037c2a2102ff1ef177c3c5d5aac42e1"
+prev = ["a9affe0a85cf54717bf7ce72b4239cdc7be323c5c388ed913d94e4592f93f718"]
+version = "474ceb5ab8aab1199c07d706262668409645c6147d40916d1be180e3fbeac713"
+date = 2027-01-01T20:26:00Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Explains the label"
+link-add = ["refines hpzxrhtrngjhkqvs"]
