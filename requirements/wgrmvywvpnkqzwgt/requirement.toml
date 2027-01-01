@@ -9,6 +9,10 @@ text = "shall init [<directory>] [--object-format sha1|sha256] creates a reposit
 
 [[link]]
 type = "refines"
+target = "hpzxrhtrngjhkqvs"
+
+[[link]]
+type = "refines"
 target = "vwjsxvnnmsmkgkqz"
 
 [[link]]
