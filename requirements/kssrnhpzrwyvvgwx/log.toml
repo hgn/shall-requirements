@@ -15,37 +15,27 @@ rationale = ""
 
 [[entry]]
 id = "33cf5bec419286f3da98af5521c2a3f6fb22633e5e9f2197e3f285588165790c"
-prev = [
-    "83e2b2fd57ce4026062cd79de7cff2bb0dc21ff21fe0f2e168ea581e5db1e286",
-]
+prev = ["83e2b2fd57ce4026062cd79de7cff2bb0dc21ff21fe0f2e168ea581e5db1e286"]
 version = "0e3733cd6f3158576b516b3e579f297526332f5938b5d6edabe093d659a6b004"
 date = 2026-12-27T16:42:11Z
 author = "Hagen Paul Pfeifer <hagen@jauu.net>"
 agent = "claude-code"
 message = "Makes this requirement concrete"
-link-add = [
-    "refines ryvhrqzqtsnmyxwt",
-]
+link-add = ["refines ryvhrqzqtsnmyxwt"]
 
 [[entry]]
 id = "5745658a650fee6bb87fd40fa362e4c76daa4a9e1589d6eeb8b477c867402426"
-prev = [
-    "33cf5bec419286f3da98af5521c2a3f6fb22633e5e9f2197e3f285588165790c",
-]
+prev = ["33cf5bec419286f3da98af5521c2a3f6fb22633e5e9f2197e3f285588165790c"]
 version = "0e3733cd6f3158576b516b3e579f297526332f5938b5d6edabe093d659a6b004"
 date = 2026-12-27T16:42:12Z
 author = "Hagen Paul Pfeifer <hagen@jauu.net>"
 agent = "claude-code"
 message = "Makes this requirement concrete"
-link-add = [
-    "refines wgrmvywvpnkqzwgt",
-]
+link-add = ["refines wgrmvywvpnkqzwgt"]
 
 [[entry]]
 id = "1d59051cf1075fbafc86a089e5acd066b454c86ca5b749ec1629bb30938c9463"
-prev = [
-    "5745658a650fee6bb87fd40fa362e4c76daa4a9e1589d6eeb8b477c867402426",
-]
+prev = ["5745658a650fee6bb87fd40fa362e4c76daa4a9e1589d6eeb8b477c867402426"]
 version = "68c7bdf4f90fadfa6246c6c2f065882e34e73d5369dd492200e5baf93ac30374"
 date = 2026-12-27T16:42:12Z
 author = "Hagen Paul Pfeifer <hagen@jauu.net>"
@@ -54,9 +44,7 @@ message = "The texts of the default terms"
 
 [[entry]]
 id = "ed1e0765cc1bee0081f22194991e703d989451549aaa93d3e9f28fa13fb6aea4"
-prev = [
-    "1d59051cf1075fbafc86a089e5acd066b454c86ca5b749ec1629bb30938c9463",
-]
+prev = ["1d59051cf1075fbafc86a089e5acd066b454c86ca5b749ec1629bb30938c9463"]
 version = "c28dedc53b3031b6ddb71ff3ee2db9f89626bf244064c7e6c34b3c9cd275d4a5"
 date = 2026-12-27T16:47:14Z
 author = "Hagen Paul Pfeifer <hagen@jauu.net>"
@@ -65,11 +53,18 @@ message = "Hagen: a keyword counts for its statement, not for the whole requirem
 
 [[entry]]
 id = "aec1fae03c89bdaac87a173b6b7daf5b0f166442479a70b925514f7b0f224464"
-prev = [
-    "ed1e0765cc1bee0081f22194991e703d989451549aaa93d3e9f28fa13fb6aea4",
-]
+prev = ["ed1e0765cc1bee0081f22194991e703d989451549aaa93d3e9f28fa13fb6aea4"]
 version = "7ecd889328179214340e97b3297c95c9836410b8b28f9092b473eb4b482aec18"
 date = 2026-12-27T16:52:11Z
 author = "Hagen Paul Pfeifer <hagen@jauu.net>"
 agent = "claude-code"
 message = "Hagen: show the word in capital letters, so that it is clear what is meant"
+
+[[entry]]
+id = "ced57f07b0cd7b40a9c435a8babf5234834cee83987637f90d86317d1ae3fa22"
+prev = ["aec1fae03c89bdaac87a173b6b7daf5b0f166442479a70b925514f7b0f224464"]
+version = "8cc7f77999281d2319ad714213c36a7d45c7d821fe04b9acd303a4572d639371"
+date = 2027-01-01T20:28:00Z
+author = "Hagen Paul Pfeifer <hagen@jauu.net>"
+agent = "claude-code"
+message = "Add the term assumption"

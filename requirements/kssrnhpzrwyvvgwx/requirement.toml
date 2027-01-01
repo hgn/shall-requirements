@@ -10,7 +10,7 @@ text = "shall init adds the terms in the attached file, a JSON object with the t
 [[content.attachment]]
 name = "default-terms"
 type = "application/json"
-hash = "24498820a696dc7c8948451590f73ea50824b4840da72d09acbd73e2c77ae04f"
+hash = "56c19ab8b4b8879b7a43ac72b6d53c362a127eaf0480b378e5079088f0c91f42"
 description = "The default terms with their descriptions."
 
 [[link]]
