@@ -1,0 +1,8 @@
+id = "njngkhstvqqvjgzt"
+status = "active"
+group = ["commands", "prime"]
+labels = ["cli", "llr"]
+rationale = "An agent that writes code reads shall prime, and must not try to build an assumption. Whoever removed the label does not want to read about it."
+
+[content]
+text = "If the repository declares the label assumption, shall prime explains what an assumption is, that it is never built, how to propose, link and list assumptions, and what to do if one is wrong. Otherwise shall prime does not mention assumptions."
