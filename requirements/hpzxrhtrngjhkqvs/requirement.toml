@@ -1,0 +1,8 @@
+id = "hpzxrhtrngjhkqvs"
+status = "active"
+group = ["fields"]
+labels = ["adr"]
+rationale = "Agents rely on things that nobody has confirmed, and do not say so. As a requirement, an assumption has an ID, a history and links, so that shall names everything that depends on it when it turns out to be wrong. Rejected: a field or a status of its own, since the standard would grow without a gain. Rejected: only a sentence in the rationale, since nobody finds it and nothing is reported."
+
+[content]
+text = "A requirement with the label assumption states something that has to be true but that the project cannot control. It is relied on, not built. No project has to use this label."
